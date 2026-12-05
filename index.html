@@ -1,0 +1,319 @@
+<!DOCTYPE html>
+<html lang="ja" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>noisy-gate — Bilingual Lyrics Archive &amp; Portfolio (2024–2026)</title>
+  <meta name="description" content="Complete bilingual (Japanese / English) lyrics archive and portfolio for noisy-gate (@noisy-gate) — 65 philosophical Synthesizer V works featuring Kasane Teto, Miyamai Moca, SynthV Mai, and Eleanor Forte." />
+  <meta property="og:title" content="noisy-gate — Bilingual Lyrics Archive &amp; Portfolio" />
+  <meta property="og:description" content="65 philosophical Synthesizer V songs with full stanza-aligned English translations, liner notes, and thematic lexicon." />
+  <meta property="og:type" content="website" />
+  <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,400&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Noto+Sans+JP:wght@400;500;600&family=Shippori+Mincho:wght@500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <a href="#archive" class="skip-link">Skip to archive / アーカイブへ移動</a>
+
+  <!-- Sticky Top Navigation -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#" class="brand" id="brandHome" aria-label="noisy-gate home">
+        <span class="brand-mark" aria-hidden="true"></span>
+        <span class="brand-name">noisy-gate</span>
+        <span class="brand-sub" data-i18n="brandSub">LYRICS ARCHIVE</span>
+      </a>
+
+      <nav class="header-nav" aria-label="Primary navigation">
+        <a href="#featured" class="nav-link" data-i18n="navFeatured">入口 / Featured</a>
+        <a href="#archive" class="nav-link" data-i18n="navArchive">全65曲 / Catalog</a>
+        <a href="#lexicon" class="nav-link" data-i18n="navLexicon">用語集 / Lexicon</a>
+      </nav>
+
+      <div class="header-controls">
+        <div class="segmented" role="group" aria-label="Interface language">
+          <button type="button" class="seg-btn" data-lang-btn="ja">JA</button>
+          <button type="button" class="seg-btn" data-lang-btn="both">BI</button>
+          <button type="button" class="seg-btn" data-lang-btn="en">EN</button>
+        </div>
+        <button type="button" class="icon-btn" id="themeToggle" aria-label="Toggle color theme" title="Toggle Dark / Light theme">
+          <span class="theme-icon" aria-hidden="true">◐</span>
+        </button>
+        <a href="https://www.youtube.com/@noisy-gate" target="_blank" rel="noopener noreferrer" class="yt-pill">
+          <svg viewBox="0 0 24 24" width="15" height="15" fill="currentColor" aria-hidden="true"><path d="M23.5 6.2a3 3 0 0 0-2.1-2.1C19.5 3.6 12 3.6 12 3.6s-7.5 0-9.4.5A3 3 0 0 0 .5 6.2 31.3 31.3 0 0 0 0 12a31.3 31.3 0 0 0 .5 5.8 3 3 0 0 0 2.1 2.1c1.9.5 9.4.5 9.4.5s7.5 0 9.4-.5a3 3 0 0 0 2.1-2.1A31.3 31.3 0 0 0 24 12a31.3 31.3 0 0 0-.5-5.8zM9.6 15.6V8.4l6.3 3.6-6.3 3.6z"/></svg>
+          <span>YouTube</span>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero Section with Generative Damped Sine-Wave Oscilloscope -->
+    <section class="hero" aria-labelledby="hero-title">
+      <canvas id="waveCanvas" class="hero-canvas" aria-hidden="true"></canvas>
+      <div class="container hero-inner">
+        <div class="hero-meta">
+          <span class="mono-tag">ARCHIVE 2024.05 — 2026.05</span>
+          <span class="meta-sep">•</span>
+          <span class="mono-tag">65 WORKS</span>
+          <span class="meta-sep">•</span>
+          <span class="mono-tag">JA / EN BILINGUAL</span>
+        </div>
+
+        <h1 id="hero-title" class="hero-title">
+          <span class="hero-title-main">noisy-gate</span>
+          <span class="hero-title-sub" data-i18n="heroSubtitle">存在・ノイズ・循環する宇宙をめぐる65の歌詞アーカイブ</span>
+        </h1>
+
+        <p class="hero-lead" data-i18n="heroLead">
+          Synthesizer V（重音テト・宮舞モカ・SynthV Mai・Eleanor Forte）の声によって紡がれた全65曲の詩と翻訳アーカイブ。随伴現象説、決定論、情報とAI、社会構造、そして「ただ在ること」まで——日本語原文と英語対訳・解説ノートを並べて辿ることができます。
+        </p>
+
+        <div class="hero-actions">
+          <a href="#archive" class="btn btn-primary" data-i18n="ctaExplore">全65曲を読む / Explore All 65 Works</a>
+          <button type="button" class="btn btn-ghost" id="randomTrackBtn" data-i18n="ctaRandom">ランダムに1曲開く / Surprise Me</button>
+          <a href="#lexicon" class="btn btn-ghost" data-i18n="ctaLexicon">キーワード解説 / Motif Lexicon</a>
+        </div>
+
+        <dl class="hero-stats" aria-label="Archive statistics">
+          <div class="stat-item">
+            <dt class="stat-label" data-i18n="statWorks">収録楽曲 / Works</dt>
+            <dd class="stat-value mono">65</dd>
+          </div>
+          <div class="stat-item">
+            <dt class="stat-label" data-i18n="statVocalists">ボーカル / Vocalists</dt>
+            <dd class="stat-value mono">4 <span class="stat-note">Teto / Moca / Mai / Eleanor</span></dd>
+          </div>
+          <div class="stat-item">
+            <dt class="stat-label" data-i18n="statSpan">公開期間 / Span</dt>
+            <dd class="stat-value mono">2024–2026</dd>
+          </div>
+          <div class="stat-item">
+            <dt class="stat-label" data-i18n="statFormula">象徴式 / Signal</dt>
+            <dd class="stat-value mono stat-formula">exp(-WILL·t)·sin(2πt)</dd>
+          </div>
+        </dl>
+      </div>
+    </section>
+
+    <!-- Featured Gateway Tracks -->
+    <section id="featured" class="section featured-section" aria-labelledby="featured-heading">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <p class="section-kicker mono">01 / CURATED GATEWAYS</p>
+            <h2 id="featured-heading" class="section-title" data-i18n="featuredTitle">世界観への入り口 / Where to Begin</h2>
+          </div>
+          <p class="section-desc" data-i18n="featuredDesc">
+            noisy-gateの思想的変遷を辿る代表的な5作品。随伴現象説からAIの痛み、そして「ただ在ること」へ。
+          </p>
+        </div>
+        <div class="featured-grid" id="featuredGrid"></div>
+      </div>
+    </section>
+
+    <!-- Main Catalog & Filter Controls -->
+    <section id="archive" class="section archive-section" aria-labelledby="archive-heading">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <p class="section-kicker mono">02 / COMPLETE DISCOGRAPHY &amp; LYRICS</p>
+            <h2 id="archive-heading" class="section-title" data-i18n="archiveTitle">全65曲アーカイブ / Complete Catalog</h2>
+          </div>
+          <div class="view-switcher" role="group" aria-label="Catalog layout">
+            <button type="button" class="view-btn active" data-view="grid" aria-pressed="true">
+              <span aria-hidden="true">▦</span> <span data-i18n="viewGrid">カード / Grid</span>
+            </button>
+            <button type="button" class="view-btn" data-view="list" aria-pressed="false">
+              <span aria-hidden="true">☰</span> <span data-i18n="viewList">年表 / Index</span>
+            </button>
+          </div>
+        </div>
+
+        <!-- Filter Bar -->
+        <div class="filter-panel">
+          <div class="search-row">
+            <div class="search-box">
+              <svg class="search-icon" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+              <input type="search" id="searchInput" class="search-input" placeholder="Search titles, Japanese/English lyrics, motifs... (Press /)" autocomplete="off" />
+              <button type="button" class="search-clear" id="searchClear" aria-label="Clear search" hidden>×</button>
+            </div>
+
+            <div class="select-group">
+              <label class="select-wrap">
+                <span class="sr-only">Vocalist</span>
+                <select id="vocalistFilter" class="filter-select">
+                  <option value="all" data-i18n-opt="optAllVocalists">All Vocalists / 全ボーカル</option>
+                  <option value="teto">Kasane Teto / 重音テト</option>
+                  <option value="moca">Miyamai Moca / 宮舞モカ</option>
+                  <option value="mai">SynthV Mai</option>
+                  <option value="eleanor">Eleanor Forte</option>
+                </select>
+              </label>
+
+              <label class="select-wrap">
+                <span class="sr-only">Year</span>
+                <select id="yearFilter" class="filter-select">
+                  <option value="all" data-i18n-opt="optAllYears">All Years / 全年</option>
+                  <option value="2024">2024 (48)</option>
+                  <option value="2025">2025 (13)</option>
+                  <option value="2026">2026 (4)</option>
+                </select>
+              </label>
+
+              <label class="select-wrap">
+                <span class="sr-only">Original Language</span>
+                <select id="langFilter" class="filter-select">
+                  <option value="all" data-i18n-opt="optAllLangs">All Originals / 全言語</option>
+                  <option value="ja">Japanese Original (54)</option>
+                  <option value="en">English Original (9)</option>
+                  <option value="bilingual">Bilingual Original (2)</option>
+                </select>
+              </label>
+
+              <label class="select-wrap">
+                <span class="sr-only">Sort order</span>
+                <select id="sortOrder" class="filter-select">
+                  <option value="asc" data-i18n-opt="optSortAsc">Oldest → Newest (公開順)</option>
+                  <option value="desc" data-i18n-opt="optSortDesc">Newest → Oldest (新着順)</option>
+                  <option value="title" data-i18n-opt="optSortTitle">Title A–Z (英語タイトル順)</option>
+                </select>
+              </label>
+            </div>
+          </div>
+
+          <div class="theme-pills" id="themePills" role="group" aria-label="Filter by philosophical theme"></div>
+
+          <div class="results-bar">
+            <span id="resultsCount" class="mono results-count">Showing 65 of 65 works</span>
+            <button type="button" id="resetFiltersBtn" class="text-btn" hidden data-i18n="resetFilters">条件をリセット / Reset filters</button>
+          </div>
+        </div>
+
+        <!-- Catalog Output Container -->
+        <div id="catalogContainer" class="catalog-grid"></div>
+        <div id="emptyState" class="empty-state" hidden>
+          <p class="empty-title" data-i18n="emptyTitle">一致する楽曲が見つかりませんでした / No matching songs found.</p>
+          <p class="empty-sub" data-i18n="emptySub">キーワードやテーマフィルターを変更してみてください。</p>
+          <button type="button" class="btn btn-ghost" id="emptyResetBtn" data-i18n="resetFilters">条件をリセット / Reset filters</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Motif Lexicon Section -->
+    <section id="lexicon" class="section lexicon-section" aria-labelledby="lexicon-heading">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <p class="section-kicker mono">03 / CONCEPTUAL GLOSSARY</p>
+            <h2 id="lexicon-heading" class="section-title" data-i18n="lexiconTitle">キーワード解説 / Lexicon of noisy-gate</h2>
+          </div>
+          <p class="section-desc" data-i18n="lexiconDesc">
+            65曲を貫く固有のモチーフや造語・哲学的概念を日英で解説。英語圏のリスナーにも歌詞の背後にある世界観が伝わるよう整理しました。
+          </p>
+        </div>
+        <div class="lexicon-grid" id="lexiconGrid"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <span class="brand-mark" aria-hidden="true"></span>
+        <div>
+          <p class="footer-title">noisy-gate — Bilingual Lyrics Archive</p>
+          <p class="footer-sub" data-i18n="footerNote">
+            全65曲（2024-05-26 〜 2026-05-08）・原詞収録・英語対訳および解説付きポートフォリオ
+          </p>
+        </div>
+      </div>
+      <div class="footer-links">
+        <a href="https://www.youtube.com/@noisy-gate" target="_blank" rel="noopener noreferrer">YouTube @noisy-gate ↗</a>
+        <a href="#archive" data-i18n="backToTop">一覧へ戻る / Back to Catalog</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Song Detail Modal / Reader -->
+  <div id="songModal" class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle" hidden>
+    <div class="modal-backdrop" id="modalBackdrop"></div>
+    <div class="modal-dialog" tabindex="-1">
+      <header class="modal-topbar">
+        <div class="modal-nav-group">
+          <button type="button" class="icon-btn" id="prevSongBtn" aria-label="Previous song" title="Previous track (←)">←</button>
+          <span class="mono modal-catalog-no" id="modalCatalogNo">NG-001</span>
+          <button type="button" class="icon-btn" id="nextSongBtn" aria-label="Next song" title="Next track (→)">→</button>
+        </div>
+        <div class="modal-top-actions">
+          <button type="button" class="chip-btn" id="shareSongBtn" title="Copy direct link">
+            <span data-i18n="copyLink">リンクをコピー / Share</span>
+          </button>
+          <button type="button" class="icon-btn modal-close" id="closeModalBtn" aria-label="Close reader" title="Close (Esc)">✕</button>
+        </div>
+      </header>
+
+      <div class="modal-scroll" id="modalScroll">
+        <div class="modal-hero">
+          <div class="modal-info">
+            <div class="modal-badges" id="modalBadges"></div>
+            <h2 id="modalTitle" class="modal-title-ja"></h2>
+            <p id="modalTitleEn" class="modal-title-en"></p>
+            <div class="modal-themes" id="modalThemes"></div>
+
+            <div class="liner-note" id="linerNoteBox">
+              <div class="liner-note-label mono" data-i18n="linerNoteLabel">LINER NOTE / 解説・翻訳ノート</div>
+              <p class="liner-note-en" id="modalSummaryEn"></p>
+              <p class="liner-note-ja" id="modalSummaryJa"></p>
+              <p class="author-trans-badge" id="authorTransBadge" hidden></p>
+            </div>
+          </div>
+
+          <div class="modal-media">
+            <div class="yt-player-wrap" id="ytPlayerWrap"></div>
+            <a href="#" id="modalYtLink" target="_blank" rel="noopener noreferrer" class="yt-external-link">
+              <svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor" aria-hidden="true"><path d="M23.5 6.2a3 3 0 0 0-2.1-2.1C19.5 3.6 12 3.6 12 3.6s-7.5 0-9.4.5A3 3 0 0 0 .5 6.2 31.3 31.3 0 0 0 0 12a31.3 31.3 0 0 0 .5 5.8 3 3 0 0 0 2.1 2.1c1.9.5 9.4.5 9.4.5s7.5 0 9.4-.5a3 3 0 0 0 2.1-2.1A31.3 31.3 0 0 0 24 12a31.3 31.3 0 0 0-.5-5.8zM9.6 15.6V8.4l6.3 3.6-6.3 3.6z"/></svg>
+              <span data-i18n="watchOnYoutube">YouTubeで聴く / Watch on YouTube ↗</span>
+            </a>
+          </div>
+        </div>
+
+        <!-- Lyrics Controls -->
+        <div class="lyrics-toolbar">
+          <div class="segmented" role="group" aria-label="Lyrics display mode">
+            <button type="button" class="seg-btn active" data-lyrics-mode="parallel" data-i18n="modeParallel">対訳 / Parallel</button>
+            <button type="button" class="seg-btn" data-lyrics-mode="interleaved" data-i18n="modeInterleaved">交互 / Stacked</button>
+            <button type="button" class="seg-btn" data-lyrics-mode="en">English</button>
+            <button type="button" class="seg-btn" data-lyrics-mode="orig" data-i18n="modeOrig">原文 / Original</button>
+          </div>
+
+          <div class="lyrics-utils">
+            <div class="font-size-group" role="group" aria-label="Lyrics font size">
+              <button type="button" class="chip-btn" id="fontDecBtn" aria-label="Decrease font size">A−</button>
+              <button type="button" class="chip-btn" id="fontIncBtn" aria-label="Increase font size">A+</button>
+            </div>
+            <button type="button" class="chip-btn" id="copyLyricsBtn" data-i18n="copyLyrics">歌詞をコピー / Copy</button>
+          </div>
+        </div>
+
+        <!-- Lyrics Body -->
+        <div id="lyricsBody" class="lyrics-body mode-parallel" data-font-scale="1"></div>
+
+        <!-- Bottom Prev/Next Navigation -->
+        <nav class="modal-footer-nav" aria-label="Track navigation">
+          <button type="button" class="track-nav-card" id="footerPrevBtn"></button>
+          <button type="button" class="track-nav-card align-right" id="footerNextBtn"></button>
+        </nav>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div id="toast" class="toast" role="status" aria-live="polite" hidden></div>
+
+  <script src="./data/songs.js"></script>
+  <script src="./app.js"></script>
+</body>
+</html>

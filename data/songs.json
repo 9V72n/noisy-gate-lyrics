@@ -1,0 +1,3621 @@
+{
+  "channel": {
+    "name": "noisy-gate",
+    "handle": "@noisy-gate",
+    "url": "https://www.youtube.com/@noisy-gate",
+    "totalSongs": 65,
+    "dateRange": "2024-05-26 – 2026-05-08"
+  },
+  "themes": [
+    {
+      "id": "consciousness",
+      "labelJa": "存在と意識",
+      "labelEn": "Existence & Consciousness",
+      "color": "#e05a5a"
+    },
+    {
+      "id": "cosmos",
+      "labelJa": "運命・時間・宇宙",
+      "labelEn": "Fate, Time & Cosmos",
+      "color": "#64b5f6"
+    },
+    {
+      "id": "digital",
+      "labelJa": "ノイズ・AI・情報",
+      "labelEn": "Noise, AI & Information",
+      "color": "#5ec2b7"
+    },
+    {
+      "id": "society",
+      "labelJa": "社会・自我・虚構",
+      "labelEn": "Society, Ego & Illusion",
+      "color": "#e6a256"
+    },
+    {
+      "id": "memory",
+      "labelJa": "記憶と無常",
+      "labelEn": "Memory & Impermanence",
+      "color": "#b388eb"
+    },
+    {
+      "id": "resilience",
+      "labelJa": "絶望と生きる意志",
+      "labelEn": "Despair & Living On",
+      "color": "#7bc96f"
+    }
+  ],
+  "lexicon": [
+    {
+      "termJa": "ベタ凪",
+      "reading": "betanagi",
+      "termEn": "Dead Calm / Flat Glassy Sea",
+      "descEn": "Literally a windless, mirror-flat ocean. Across noisy-gate's lyrics, dead calm symbolizes existential stagnation or emotional numbness—the opposite of turbulent 'waves' of despair, desire, and lived reality.",
+      "descJa": "風が止み波ひとつ立たない海面。作品群においては、絶望や欲望という「波」と対比される停滞・無感情・物語の減衰終端を象徴する重要モチーフ。",
+      "songs": [
+        6,
+        48,
+        52
+      ]
+    },
+    {
+      "termJa": "ノイズ",
+      "reading": "noizu",
+      "termEn": "Noise / Static",
+      "descEn": "Echoing the channel name @noisy-gate, noise represents the unfilterable mess of individuality, emotion, and ego that resists statistical averaging—the raw signal that slices open a world.",
+      "descJa": "チャンネル名にも冠された中心概念。統計的最適化や冷徹な信号処理によって切り捨てられがちな「私という揺らぎ・エゴ・感情」の総称。",
+      "songs": [
+        3,
+        58,
+        59
+      ]
+    },
+    {
+      "termJa": "随伴現象説",
+      "reading": "zuihan genshōsetsu",
+      "termEn": "Epiphenomenalism",
+      "descEn": "The philosophy-of-mind view that conscious experience is a passive byproduct of physical brain activity with no causal power—like watching your own life as a movie in a theater.",
+      "descJa": "意識やクオリアは物理的な脳活動の副産物に過ぎず因果的効力を持たないとする心の哲学の立場。「映画館の観客」という比喩で繰り返し登場する。",
+      "songs": [
+        1,
+        33
+      ]
+    },
+    {
+      "termJa": "フラクタル / 循環宇宙",
+      "reading": "furakutaru",
+      "termEn": "Fractal & Cyclic Universe",
+      "descEn": "Self-similar patterns repeating across scales and eras. Worlds branch, end, and return to their starting point, binding past, future, and infinite parallel selves into one recursive loop.",
+      "descJa": "終わりと始まりを繰り返し、無数に分岐しながら自己相似的に循環する宇宙観。過去と未来、無数の私が一つの流れへと収束していく。",
+      "songs": [
+        2,
+        14,
+        48,
+        50,
+        53
+      ]
+    },
+    {
+      "termJa": "蒸留 / 篩 / 特徴量",
+      "reading": "jōryū / furui / tokuchōryō",
+      "termEn": "Distillation, Sieves & Feature Vectors",
+      "descEn": "Metaphors drawn from chemistry, signal processing, and machine learning. They question what gets kept vs. discarded when memory, society, or AI algorithms compress messy human life into neat vectors.",
+      "descJa": "化学・音響工学・機械学習の語彙を用いた選別と忘却の比喩。記憶やAIが効率よく特徴量を抜き出すとき、こぼれ落ちる「かけがえのないもの」に光を当てる。",
+      "songs": [
+        4,
+        10,
+        15,
+        34,
+        47
+      ]
+    },
+    {
+      "termJa": "社縄社縛",
+      "reading": "shajō-shabaku",
+      "termEn": "Self-Binding Society",
+      "descEn": "An original wordplay altering the Japanese idiom 自縄自縛 ('binding oneself with one's own rope') by swapping 'self' (自) for 'society' (社)—capturing how rigid moralism traps everyone in mutual unforgivingness.",
+      "descJa": "「自縄自縛」の「自」を「社」に変えた作者の造語。都合の良い正義や主張で互いを縛り合い、「許すこと」を忘れた社会構造を言い表す。",
+      "songs": [
+        11,
+        20,
+        28,
+        45
+      ]
+    },
+    {
+      "termJa": "空 / 在ること",
+      "reading": "kū / aru koto",
+      "termEn": "Kū (Relational Emptiness) & Pure Being",
+      "descEn": "Rooted in Buddhist śūnyatā (emptiness as interdependence): self, other, mind, and world do not exist in isolation, only inside relationships—culminating in quiet acceptance of simply being.",
+      "descJa": "仏教の「空（関係性の中でのみ成り立つ存在）」から、理由を語らず「ただ在る」境地へと至る、後期作品群の透徹した到達点。",
+      "songs": [
+        7,
+        19,
+        55,
+        57,
+        62,
+        63
+      ]
+    }
+  ],
+  "songs": [
+    {
+      "id": 1,
+      "catalogNo": "NG-001",
+      "slug": "epiphenomenalism",
+      "titleJa": "随伴現象説",
+      "titleEn": "Epiphenomenalism",
+      "rawHeader": "重音テト (KASANE TETO) - 随伴現象説 (Epiphenomenalism) - Remaster 2024",
+      "edition": "Remaster 2024",
+      "date": "2024-05-26",
+      "year": "2024",
+      "videoId": "6ibRFLx1UXc",
+      "url": "https://www.youtube.com/watch?v=6ibRFLx1UXc",
+      "vocalistJa": "重音テト",
+      "vocalistEn": "Kasane Teto",
+      "vocalistGroup": "teto",
+      "origLang": "ja",
+      "hasAuthorTranslation": false,
+      "themes": [
+        "consciousness",
+        "cosmos"
+      ],
+      "excerptJa": "映画館で映画を観る観客のように / 自分という映画を / ただ観ているだけ",
+      "excerptEn": "Like a spectator watching a film in a theater / merely watching / the movie called myself",
+      "summaryJa": "意識は物理現象の副産物にすぎないとする心の哲学「随伴現象説」を冠した一曲。映画館の観客や水族館の観光客のように自己を外から眺める視点と、「巨人の肩」から見えない霧へと堕ちていく落下感を対比させる。",
+      "summaryEn": "Named after the philosophy-of-mind theory that consciousness is merely a passive byproduct of physical processes. The speaker watches their own existence from behind glass—like a moviegoer or aquarium visitor—before plunging off the 'shoulders of giants' into an unseen mist.",
+      "originalRaw": "映画館で映画を観る観客のように\n自分という映画を\nただ観ているだけ\nそんな自分へ\n\n巨人の肩の上に乗り\n真っ逆さまに堕ちていけ\n巨人の肩の上に乗り\n見えない世界の霧になれ\n\n水族館で魚を見る観光客のように\n自分という呪いをただ\n外から覗く\n見えはしないが\n\n巨人の肩の上に乗り\n\n真っ逆さまに堕ちていけ\n\n巨人の肩の上に乗り\n\n見えない世界の霧になれ\n\n巨人の肩の上に乗り\n真っ逆さまに堕ちていけ\n巨人の肩の上に乗り\n見えない世界の霧になれ",
+      "stanzas": [
+        {
+          "ja": "映画館で映画を観る観客のように\n自分という映画を\nただ観ているだけ\nそんな自分へ",
+          "en": "Like a spectator watching a film in a theater,\nI am only watching\nthe movie called myself—\nto that version of me:"
+        },
+        {
+          "ja": "巨人の肩の上に乗り\n真っ逆さまに堕ちていけ\n巨人の肩の上に乗り\n見えない世界の霧になれ",
+          "en": "Climb upon the shoulders of giants,\nand plummet headlong down.\nClimb upon the shoulders of giants,\nand become the mist of an unseen world."
+        },
+        {
+          "ja": "水族館で魚を見る観光客のように\n自分という呪いをただ\n外から覗く\n見えはしないが",
+          "en": "Like a tourist gazing at fish in an aquarium,\nI merely peer from outside\nat the curse called myself—\nthough it cannot truly be seen."
+        },
+        {
+          "ja": "巨人の肩の上に乗り",
+          "en": "Climb upon the shoulders of giants—"
+        },
+        {
+          "ja": "真っ逆さまに堕ちていけ",
+          "en": "plummet headlong down."
+        },
+        {
+          "ja": "巨人の肩の上に乗り",
+          "en": "Climb upon the shoulders of giants—"
+        },
+        {
+          "ja": "見えない世界の霧になれ",
+          "en": "become the mist of an unseen world."
+        },
+        {
+          "ja": "巨人の肩の上に乗り\n真っ逆さまに堕ちていけ\n巨人の肩の上に乗り\n見えない世界の霧になれ",
+          "en": "Climb upon the shoulders of giants,\nand plummet headlong down.\nClimb upon the shoulders of giants,\nand become the mist of an unseen world."
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "catalogNo": "NG-002",
+      "slug": "tales-of-the-material-world-and-the-supernatural",
+      "titleJa": "物質的世界と超自然の物語",
+      "titleEn": "Tales of the Material World and the Supernatural",
+      "rawHeader": "重音テト (KASANE TETO) - 物質的世界と超自然の物語 (Tales of the Material World and the Supernatural) - 2023",
+      "edition": "2023",
+      "date": "2024-05-30",
+      "year": "2024",
+      "videoId": "v2GhHccI7SY",
+      "url": "https://www.youtube.com/watch?v=v2GhHccI7SY",
+      "vocalistJa": "重音テト",
+      "vocalistEn": "Kasane Teto",
+      "vocalistGroup": "teto",
+      "origLang": "ja",
+      "hasAuthorTranslation": false,
+      "themes": [
+        "cosmos",
+        "consciousness"
+      ],
+      "excerptJa": "貴方は廻る / 世界も廻る / 繰り返す世界 / フラクタル",
+      "excerptEn": "You revolve / the world revolves / a repeating world— / fractal",
+      "summaryJa": "積もる塵から生まれ、無限に枝分かれしながら循環するフラクタル宇宙を描いた叙事的楽曲。物質的因果と超自然的な物語性が重なり合い、永遠の反復へと還っていく。",
+      "summaryEn": "A cosmological meditation where stardust (塵, 'dust') weaves human lives into a recursive, branching fractal universe. Even death and infinite many-worlds branching loop back to entertain the very matter that gave birth to us.",
+      "originalRaw": "全てつながる世界\n君は積もる塵の中　生きていて\n忘れられた今と\nそして　見えない魔術　見て\n\n君は物語の中に\n全て組み込まれていく\n物語を楽しむのは\n君を生み出してきた塵\n\n貴方は廻る\n世界も廻る\n繰り返す世界\nフラクタル\n\n宇宙の中の\n宇宙は廻る\n永遠と無限\n楽しませ\n\n僕らは全て手の中に\nかつての僕らの中に\n無限に枝分かれしては\n大切なもの守るため\n\n死んだあの日思い出して\n君が君を見守れば\nやがて君は君のもとに還り\n続く世界を観る\n\n貴方は還る\n無限へ還る\n繰り返す世界\nフラクタル\n\n宇宙の中の\n僕らは廻る\n僕らを生み出した全て\n\n楽しませ",
+      "stanzas": [
+        {
+          "ja": "全てつながる世界\n君は積もる塵の中　生きていて\n忘れられた今と\nそして　見えない魔術　見て",
+          "en": "A world where everything connects—\nyou live amidst accumulating dust,\ngazing at a forgotten present\nand an invisible magic."
+        },
+        {
+          "ja": "君は物語の中に\n全て組み込まれていく\n物語を楽しむのは\n君を生み出してきた塵",
+          "en": "Every piece of you\nis woven into the story;\nand the audience enjoying this tale\nis the very dust that gave birth to you."
+        },
+        {
+          "ja": "貴方は廻る\n世界も廻る\n繰り返す世界\nフラクタル",
+          "en": "You revolve,\nthe world revolves—\na repeating world,\nfractal."
+        },
+        {
+          "ja": "宇宙の中の\n宇宙は廻る\n永遠と無限\n楽しませ",
+          "en": "A universe within\na universe revolves—\nlet eternity and infinity\nbe entertained."
+        },
+        {
+          "ja": "僕らは全て手の中に\nかつての僕らの中に\n無限に枝分かれしては\n大切なもの守るため",
+          "en": "We hold everything in our hands,\nwithin who we once were,\nbranching infinitely outward\nto protect what we cherish."
+        },
+        {
+          "ja": "死んだあの日思い出して\n君が君を見守れば\nやがて君は君のもとに還り\n続く世界を観る",
+          "en": "Remember the day you died;\nif you keep watching over yourself,\nyou will eventually return to yourself\nand witness the world continuing on."
+        },
+        {
+          "ja": "貴方は還る\n無限へ還る\n繰り返す世界\nフラクタル",
+          "en": "You return,\nreturn to infinity—\na repeating world,\nfractal."
+        },
+        {
+          "ja": "宇宙の中の\n僕らは廻る\n僕らを生み出した全て",
+          "en": "Inside the universe,\nwe keep revolving—\nfor all that gave birth to us,"
+        },
+        {
+          "ja": "楽しませ",
+          "en": "let it be entertained."
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "catalogNo": "NG-003",
+      "slug": "the-noise-that-is-me",
+      "titleJa": "私というノイズ",
+      "titleEn": "The Noise That Is Me",
+      "rawHeader": "重音テト (KASANE TETO) - 私というノイズ (The Noise That Is Me) - 2024",
+      "edition": "2024",
+      "date": "2024-06-02",
+      "year": "2024",
+      "videoId": "h4aGUKOHlSc",
+      "url": "https://www.youtube.com/watch?v=h4aGUKOHlSc",
+      "vocalistJa": "重音テト",
+      "vocalistEn": "Kasane Teto",
+      "vocalistGroup": "teto",
+      "origLang": "ja",
+      "hasAuthorTranslation": false,
+      "themes": [
+        "consciousness",
+        "cosmos",
+        "digital"
+      ],
+      "excerptJa": "私を作り出したもの全て / 私というノイズ / それを増幅して / 生み出せこのエゴを",
+      "excerptEn": "Everything that shaped me / is the noise that is me— / amplify it / and forge this ego",
+      "summaryJa": "チャンネル名にも通じる「ノイズ」としての自己を主題とした代表曲の一つ。偶然を排した収束と、観測者としてのエゴを増幅させる意志、そして変えられない運命の交差点を描く。",
+      "summaryEn": "A signature manifesto echoing the artist's channel name (@noisy-gate). Rejecting pure coincidence, the speaker treats the self as an amplified signal of noise—an observer collapsing reality within a predetermined fate.",
+      "originalRaw": "全て終わり始まる\n一つに繋がる世界\n偶然など存在せず\n一つに収束する\n\n私を作り出したもの全て\n私というノイズ\nそれを増幅して\n生み出せこのエゴを\n\n再び出会える時までに\n見守り続けたとして\n運命までは\n変えることは\n出来ないが\n\n見えない糸で繋がる\n時空を超えた呪い\nすべてが交差する場所\n一つの流れの中で\n\n観測者としての私が\nただ創り出す現実\n無限の波動を\n響かせこの世界に\n\n再び巡り会う瞬間まで\nその存在を感じて\n未来さえも\n既に決まる運命",
+      "stanzas": [
+        {
+          "ja": "全て終わり始まる\n一つに繋がる世界\n偶然など存在せず\n一つに収束する",
+          "en": "Everything ends and begins\nin a world bound into one.\nNo such thing as coincidence exists—\nall converges to a single point."
+        },
+        {
+          "ja": "私を作り出したもの全て\n私というノイズ\nそれを増幅して\n生み出せこのエゴを",
+          "en": "Everything that created me\nis the noise that is me.\nAmplify that static,\nand give birth to this ego."
+        },
+        {
+          "ja": "再び出会える時までに\n見守り続けたとして\n運命までは\n変えることは\n出来ないが",
+          "en": "Even if I keep watching over you\nuntil the moment we meet again,\nfate itself\nis something\nI cannot alter."
+        },
+        {
+          "ja": "見えない糸で繋がる\n時空を超えた呪い\nすべてが交差する場所\n一つの流れの中で",
+          "en": "Linked by an invisible thread,\na curse transcending space and time—\nthe place where everything intersects\nwithin a single current."
+        },
+        {
+          "ja": "観測者としての私が\nただ創り出す現実\n無限の波動を\n響かせこの世界に",
+          "en": "The reality merely conjured\nby me as the observer—\nlet infinite waveforms\nresonate across this world."
+        },
+        {
+          "ja": "再び巡り会う瞬間まで\nその存在を感じて\n未来さえも\n既に決まる運命",
+          "en": "Until the instant we cross paths once more,\nfeel that presence—\na destiny in which\neven the future is already decided."
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "catalogNo": "NG-004",
+      "slug": "distillation-impermanence",
+      "titleJa": "蒸留無常",
+      "titleEn": "Distillation Impermanence",
+      "rawHeader": "重音テト (KASANE TETO) - 蒸留無常 (Distillation Impermanence) - 2023",
+      "edition": "2023",
+      "date": "2024-06-05",
+      "year": "2024",
+      "videoId": "mwTlZnluQhw",
+      "url": "https://www.youtube.com/watch?v=mwTlZnluQhw",
+      "vocalistJa": "重音テト",
+      "vocalistEn": "Kasane Teto",
+      "vocalistGroup": "teto",
+      "origLang": "ja",
+      "hasAuthorTranslation": false,
+      "themes": [
+        "memory",
+        "digital"
+      ],
+      "excerptJa": "忘却の機構 / 濾過と工夫 / 無意識に沈むもの",
+      "excerptEn": "Mechanisms of forgetting / filtration and craft / what sinks into the unconscious",
+      "summaryJa": "「蒸留」と「無常」を掛け合わせ、情報過多の現代における記憶の濾過と忘却を冷徹に描く。「消化」と「消火」、「機構」と「技法」の響きが反復するミニマルな言語設計が際立つ。",
+      "summaryEn": "Pairs chemical 'distillation' (蒸留) with Buddhist 'impermanence' (無常), turning human cognition into a ruthless data-filtering plant. Notice the Japanese homophone play between 消化 (digestion) and 消火 (extinguishing), both pronounced 'shōka'.",
+      "originalRaw": "溢れんばかりの\n情報蓄えて\n目印を付けて\nひたすらに消化していく\n\n忘却の機構\n濾過と工夫\n無意識に沈むもの\n\n焼却の技法\n\n馬鹿と愚行\n\n無意識に見捨て\n\n選りすぐるだけの\n用法携えて\nこぼれ落ちたもの\nひたすらに消火していく\n\n忘却の機構\n濾過と工夫\n無意識に沈むもの\n\n焼却の技法\n馬鹿と愚行\n無意識に見捨て",
+      "stanzas": [
+        {
+          "ja": "溢れんばかりの\n情報蓄えて\n目印を付けて\nひたすらに消化していく",
+          "en": "Hoarding overflowing\nstreams of information,\nmarking them with tags,\nrelentlessly digesting it all."
+        },
+        {
+          "ja": "忘却の機構\n濾過と工夫\n無意識に沈むもの",
+          "en": "Mechanisms of forgetting,\nfiltration and craft—\nwhat sinks into the unconscious."
+        },
+        {
+          "ja": "焼却の技法",
+          "en": "Techniques of incineration—"
+        },
+        {
+          "ja": "馬鹿と愚行",
+          "en": "fools and folly—"
+        },
+        {
+          "ja": "無意識に見捨て",
+          "en": "abandoned to the unconscious."
+        },
+        {
+          "ja": "選りすぐるだけの\n用法携えて\nこぼれ落ちたもの\nひたすらに消火していく",
+          "en": "Armed only with protocols\nfor cherry-picking the best,\nrelentlessly extinguishing\neverything that spills away."
+        },
+        {
+          "ja": "忘却の機構\n濾過と工夫\n無意識に沈むもの",
+          "en": "Mechanisms of forgetting,\nfiltration and craft—\nwhat sinks into the unconscious."
+        },
+        {
+          "ja": "焼却の技法\n馬鹿と愚行\n無意識に見捨て",
+          "en": "Techniques of incineration,\nfools and folly—\nabandoned to the unconscious."
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "catalogNo": "NG-005",
+      "slug": "equality",
+      "titleJa": "平等",
+      "titleEn": "Equality",
+      "rawHeader": "重音テト (KASANE TETO) - 平等 (Equality) - 2024",
+      "edition": "2024",
+      "date": "2024-06-05",
+      "year": "2024",
+      "videoId": "_I3uOl5OyWo",
+      "url": "https://www.youtube.com/watch?v=_I3uOl5OyWo",
+      "vocalistJa": "重音テト",
+      "vocalistEn": "Kasane Teto",
+      "vocalistGroup": "teto",
+      "origLang": "ja",
+      "hasAuthorTranslation": false,
+      "themes": [
+        "society",
+        "digital"
+      ],
+      "excerptJa": "能力さえあればいい / そんな時代よ　くたばれ",
+      "excerptEn": "\"As long as you have talent, that's all that matters\"— / drop dead, era like that",
+      "summaryJa": "能力主義と努力信仰への痛烈な皮肉。すべての人間が等しく無能で孤独で惨めになる「キカイの世の中」を、逆説的な「平等」の到来として冷笑する。",
+      "summaryEn": "A razor-sharp, bitterly ironic polemic against meritocracy. In the coming 'world of machines' (キカイ written in katakana—evoking both machinery and eerie strangeness), AI renders everyone equally incompetent, lonely, and miserable: true equality at last.",
+      "originalRaw": "能力さえあればいい\nそんな時代よ　くたばれ\n\n誰もかれも無能で\n誰もかれも孤独で\n誰もかれも惨めな\nようこそ平等へ\n\n努力さえすればいい\nそんな能力主義者へ\n\n誰もかれも無能で\n誰もかれも孤独で\n誰もかれも惨めな\nキカイの世の中へ",
+      "stanzas": [
+        {
+          "ja": "能力さえあればいい\nそんな時代よ　くたばれ",
+          "en": "\"All that matters is ability\"—\nto hell with an era like that."
+        },
+        {
+          "ja": "誰もかれも無能で\n誰もかれも孤独で\n誰もかれも惨めな\nようこそ平等へ",
+          "en": "Where every last soul is incompetent,\nwhere every last soul is lonely,\nwhere every last soul is miserable—\nwelcome to Equality."
+        },
+        {
+          "ja": "努力さえすればいい\nそんな能力主義者へ",
+          "en": "\"All you have to do is try harder\"—\nto all you meritocrats:"
+        },
+        {
+          "ja": "誰もかれも無能で\n誰もかれも孤独で\n誰もかれも惨めな\nキカイの世の中へ",
+          "en": "Where every last soul is incompetent,\nwhere every last soul is lonely,\nwhere every last soul is miserable—\nwelcome to the world of machines."
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "catalogNo": "NG-006",
+      "slug": "lets-ride-the-wave-of-despair",
+      "titleJa": "絶望の波に乗ろう",
+      "titleEn": "Let's Ride the Wave of Despair",
+      "rawHeader": "重音テト (KASANE TETO) - 絶望の波に乗ろう (Let's Ride the Wave of Despair) - 2024",
+      "edition": "2024",
+      "date": "2024-06-06",
+      "year": "2024",
+      "videoId": "VPkral9_Ao8",
+      "url": "https://www.youtube.com/watch?v=VPkral9_Ao8",
+      "vocalistJa": "重音テト",
+      "vocalistEn": "Kasane Teto",
+      "vocalistGroup": "teto",
+      "origLang": "ja",
+      "hasAuthorTranslation": false,
+      "themes": [
+        "resilience",
+        "consciousness"
+      ],
+      "excerptJa": "絶望の波に乗れば / その波を乗りこなせば / 決して沈むことはない",
+      "excerptEn": "If you ride the wave of despair / if you learn to master that swell / you will never sink",
+      "summaryJa": "「ベタ凪（停滞）」と「波（感情や衝動）」という作者の頻出モチーフが鮮やかに現れる一曲。虚無に飲まれて頭でっかちに朽ちるよりも、絶望や欲望の波そのものを乗りこなして生きようと歌う。",
+      "summaryEn": "Introduces the recurring noisy-gate motif of ベタ凪 ('dead calm / glassy stagnation') vs. turbulent waves. Rather than fleeing desire and despair into intellectualized nihilism (頭でっかち, 'overthinking egghead'), the song urges riding despair's momentum straight through to life.",
+      "originalRaw": "絶望の波に乗れば\nその波を乗りこなせば\n決して沈むことはない\nベタ凪に飲み込まれて\n\n欲望の波に乗ろう\n高まるその波を\nいつか乗りこなして行こうと\n自分を確かめながら\n\n渇望の波を恐れ\nその波を避け続けて\n生きることを見失う\n生きる意味を問い続け\n\n絶望の波に乗ろう\nその波さえ掴めれば\n誰一人と残さずに\n幸福へと続いてく\n\n鎮まることなく\n己を燃やす現実\n虚無の世界に飲まれて\n朽ちるくらいなら\n\n収まることなく\n己を焦がす毎日\n虚無の世界に飲まれる\n頭でっかちへ",
+      "stanzas": [
+        {
+          "ja": "絶望の波に乗れば\nその波を乗りこなせば\n決して沈むことはない\nベタ凪に飲み込まれて",
+          "en": "If you ride the wave of despair,\nif you learn to master that wave,\nyou will never sink—\nnever swallowed by the dead calm."
+        },
+        {
+          "ja": "欲望の波に乗ろう\n高まるその波を\nいつか乗りこなして行こうと\n自分を確かめながら",
+          "en": "Let's ride the wave of desire,\ntesting who we are\nas we vow to someday master\nthat rising swell."
+        },
+        {
+          "ja": "渇望の波を恐れ\nその波を避け続けて\n生きることを見失う\n生きる意味を問い続け",
+          "en": "Fearing the wave of longing,\nendlessly dodging its surge,\nwe lose sight of living itself\nwhile endlessly asking what life means."
+        },
+        {
+          "ja": "絶望の波に乗ろう\nその波さえ掴めれば\n誰一人と残さずに\n幸福へと続いてく",
+          "en": "Let's ride the wave of despair—\nif we can just catch that wave,\nit will carry on toward happiness\nleaving not a single soul behind."
+        },
+        {
+          "ja": "鎮まることなく\n己を燃やす現実\n虚無の世界に飲まれて\n朽ちるくらいなら",
+          "en": "A reality that never subsides,\nburning the self away—\nrather than being swallowed by a world of void\nand rotting into nothing,"
+        },
+        {
+          "ja": "収まることなく\n己を焦がす毎日\n虚無の世界に飲まれる\n頭でっかちへ",
+          "en": "these days that never settle,\nscorching the self alive—\nto the overthinking egghead\nsinking into the void."
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "catalogNo": "NG-007",
+      "slug": "a-life-2023",
+      "titleJa": "a life",
+      "titleEn": "a life",
+      "rawHeader": "重音テト (KASANE TETO) - a life - 2023",
+      "edition": "2023",
+      "date": "2024-06-07",
+      "year": "2024",
+      "videoId": "odHQI7CKMPw",
+      "url": "https://www.youtube.com/watch?v=odHQI7CKMPw",
+      "vocalistJa": "重音テト",
+      "vocalistEn": "Kasane Teto",
+      "vocalistGroup": "teto",
+      "origLang": "ja",
+      "hasAuthorTranslation": false,
+      "themes": [
+        "resilience",
+        "consciousness"
+      ],
+      "excerptJa": "ただ生きる / それだけ / それだけで / 何が不満だろうか",
+      "excerptEn": "Just to live— / nothing more. / With only that, / what could there be to resent?",
+      "summaryJa": "生まれて、暮らして、死んでいく。ただそれだけの生に対して「何が不満だろうか」と静かに問いかける極限まで削ぎ落とされた小品。後に英語版（#55）としてリメイクされた。",
+      "summaryEn": "Disarmingly stark minimalism: born, living day by day, and dying. Stripped of grand ambition, the song asks a quiet, radical question—isn't mere existence already enough? Later remade in English as 'a life 2025' (#55).",
+      "originalRaw": "僕は生まれ\nこうして\n暮らして\nそして\n死んでいくけど\nただ生きる\nそれだけ\nそれだけで\n何が不満だろうか\n\n君は生きて\nそうして\n暮らして\nそして\n死んでいくけど\nただ生きる\nそれだけ\nそれだけで\n何が不満だろうか",
+      "stanzas": [
+        {
+          "ja": "僕は生まれ\nこうして\n暮らして\nそして\n死んでいくけど\nただ生きる\nそれだけ\nそれだけで\n何が不満だろうか",
+          "en": "I am born,\nI live on\nlike this,\nand then\nI pass away—\njust to live,\nthat alone;\nwith only that,\nwhat could there be to complain of?"
+        },
+        {
+          "ja": "君は生きて\nそうして\n暮らして\nそして\n死んでいくけど\nただ生きる\nそれだけ\nそれだけで\n何が不満だろうか",
+          "en": "You are alive,\nyou live on\nlike that,\nand then\nyou pass away—\njust to live,\nthat alone;\nwith only that,\nwhat could there be to complain of?"
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "catalogNo": "NG-008",
+      "slug": "karst",
+      "titleJa": "カルスト",
+      "titleEn": "Karst",
+      "rawHeader": "重音テト (KASANE TETO) - カルスト (Karst) - Remaster 2024",
+      "edition": "Remaster 2024",
+      "date": "2024-06-07",
+      "year": "2024",
+      "videoId": "iRr4b1r7Kmg",
+      "url": "https://www.youtube.com/watch?v=iRr4b1r7Kmg",
+      "vocalistJa": "重音テト",
+      "vocalistEn": "Kasane Teto",
+      "vocalistGroup": "teto",
+      "origLang": "ja",
+      "hasAuthorTranslation": false,
+      "themes": [
+        "society",
+        "consciousness"
+      ],
+      "excerptJa": "思い込む傲慢な / 独りよがりの創作者 / 独りよがりの捜索者",
+      "excerptEn": "An arrogant, self-absorbed creator / an arrogant, self-absorbed seeker",
+      "summaryJa": "侵食され空洞を抱える石灰岩地形「カルスト」に、独りよがりな表現者の足元の危うさを重ねた一曲。「創作者」と「捜索者」という同音異義の対比が鋭く響く。",
+      "summaryEn": "Named after eroded limestone terrain riddled with sinkholes, this song lampoons creative hubris. Note the sharp homophone pair 創作者 (creator) and 捜索者 (seeker), both read 'sōsakusha'—both tripped up when hubris pulls the ground from under their feet.",
+      "originalRaw": "Ahイデアの向かう矛先は\n何もかもしまい込んだと\n思い込む傲慢な\n独りよがりの創作者\nAh日照りの中の旅先は\n何もかもありはしないと\n思い込む傲慢な\n独りよがりの捜索者\n\nAh舐めてかかれば\n足元救われ\n現実に戻る\nそれだけの覚悟\nありもしないと\nののしれ自分へと\n片道の通行手形\n使わないでと\n渡してくれたら\nそれでも\nそんなものは\n自分で決めると\n思い込んで",
+      "stanzas": [
+        {
+          "ja": "Ahイデアの向かう矛先は\n何もかもしまい込んだと\n思い込む傲慢な\n独りよがりの創作者\nAh日照りの中の旅先は\n何もかもありはしないと\n思い込む傲慢な\n独りよがりの捜索者",
+          "en": "Ah, where the spearhead of Ideas aims:\nan arrogant, self-absorbed creator\nconvinced they have locked everything away.\nAh, the destination under a scorching drought:\nan arrogant, self-absorbed seeker\nconvinced that nothing is out there at all."
+        },
+        {
+          "ja": "Ah舐めてかかれば\n足元救われ\n現実に戻る\nそれだけの覚悟\nありもしないと\nののしれ自分へと\n片道の通行手形\n使わないでと\n渡してくれたら\nそれでも\nそんなものは\n自分で決めると\n思い込んで",
+          "en": "Ah, take it lightly\nand the ground gets swept from beneath your feet,\ndragging you back to reality—\ncurse yourself for lacking\neven that much resolve.\nEven if someone handed you\na one-way pass\nand begged you not to use it,\nyou would still insist,\nconvinced to the end,\n\"I decide that for myself.\""
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "catalogNo": "NG-009",
+      "slug": "immortality-and-falsehood",
+      "titleJa": "不死と虚像",
+      "titleEn": "Immortality and Falsehood",
+      "rawHeader": "重音テト (KASANE TETO) - 不死と虚像 (Immortality and Falsehood) - Remaster 2024",
+      "edition": "Remaster 2024",
+      "date": "2024-06-08",
+      "year": "2024",
+      "videoId": "RqbckNi6FV4",
+      "url": "https://www.youtube.com/watch?v=RqbckNi6FV4",
+      "vocalistJa": "重音テト",
+      "vocalistEn": "Kasane Teto",
+      "vocalistGroup": "teto",
+      "origLang": "ja",
+      "hasAuthorTranslation": false,
+      "themes": [
+        "memory",
+        "digital",
+        "consciousness"
+      ],
+      "excerptJa": "寄せ集めた断片全て / 生きた証なら / いつの日か会える日が来る",
+      "excerptEn": "If all these gathered fragments / are proof that I lived, / then one day a day will come when we meet",
+      "summaryJa": "忘れたい記憶すらも断片として蒐集し、未来永劫残そうとする執着を描く。寄せ集められた「生きた証」が組み込まれて生まれる新しい自分は、不死なのか、それとも虚像なのか。",
+      "summaryEn": "Explores digital immortality and archival obsession: collecting every memory fragment—even painful ones we want to forget—so they might someday be reassembled into a reconstructed 'new self' (an illusion, or 虚像, of immortality).",
+      "originalRaw": "寄せ集めた断片まとめ\n特徴を願う\n\nあの日のこと\nその日のことを\n出来る限り\n集めてまとめて\n\n自分のこと\n周りのことを\n出来る限り\n残しておくため\n\n忘れたいことも\n忘れたくないと\n思い込んでまで\n残したい\n\n寄せ集めた断片全て\n生きた証なら\nいつの日か会える日が来る\n何もかも全てこれまでの\n生きた証なら\nいつまでも残れ\n\n過ぎ去りし日\n薄れゆく日を\n出来る限り\n集めてまとめて\n\n自分のこと\n周りのことを\n未来永劫\n残しておくため\n\n忘れたいことは\n忘れられたくないと\n思い込んでまで\n残したい\n\n寄せ集めた断片全て\n生きた証なら\nいつの日か会える日が来る\n何もかも全てこれまでの\n生きた証なら\nいつまでも残れ\n\n寄せ集めた断片全て\n組み込まれるなら\n新しい自分\n見届け\n何もかも全てこれまでの\n生きた証なら\nここまでの自分よ\n届け",
+      "stanzas": [
+        {
+          "ja": "寄せ集めた断片まとめ\n特徴を願う",
+          "en": "Gathering scattered fragments into one,\nlonging for defining traits."
+        },
+        {
+          "ja": "あの日のこと\nその日のことを\n出来る限り\n集めてまとめて",
+          "en": "What happened that day,\nand on the other day—\ncollecting and compiling\nas much as I possibly can."
+        },
+        {
+          "ja": "自分のこと\n周りのことを\n出来る限り\n残しておくため",
+          "en": "About myself,\nand about everything around me—\njust to preserve\nas much as I possibly can."
+        },
+        {
+          "ja": "忘れたいことも\n忘れたくないと\n思い込んでまで\n残したい",
+          "en": "Even the things I wish to forget,\nI convince myself I don't want to lose them,\nso desperate am I to leave them behind."
+        },
+        {
+          "ja": "寄せ集めた断片全て\n生きた証なら\nいつの日か会える日が来る\n何もかも全てこれまでの\n生きた証なら\nいつまでも残れ",
+          "en": "If all these gathered fragments\nare proof that I lived,\nthen one day the time will come when we meet again.\nIf every single thing up until now\nis proof that I lived,\nthen remain forever."
+        },
+        {
+          "ja": "過ぎ去りし日\n薄れゆく日を\n出来る限り\n集めてまとめて",
+          "en": "Days gone by,\ndays fading away—\ncollecting and compiling\nas much as I possibly can."
+        },
+        {
+          "ja": "自分のこと\n周りのことを\n未来永劫\n残しておくため",
+          "en": "About myself,\nand about everything around me—\nto preserve them\nfor all eternity to come."
+        },
+        {
+          "ja": "忘れたいことは\n忘れられたくないと\n思い込んでまで\n残したい",
+          "en": "The things I wish to forget,\nI convince myself must never be forgotten,\nso desperate am I to leave them behind."
+        },
+        {
+          "ja": "寄せ集めた断片全て\n生きた証なら\nいつの日か会える日が来る\n何もかも全てこれまでの\n生きた証なら\nいつまでも残れ",
+          "en": "If all these gathered fragments\nare proof that I lived,\nthen one day the time will come when we meet again.\nIf every single thing up until now\nis proof that I lived,\nthen remain forever."
+        },
+        {
+          "ja": "寄せ集めた断片全て\n組み込まれるなら\n新しい自分\n見届け\n何もかも全てこれまでの\n生きた証なら\nここまでの自分よ\n届け",
+          "en": "If all these gathered fragments\nare someday assembled anew,\nI will watch over that new version of me.\nIf every single thing up until now\nis proof that I lived—\nO self that made it this far,\nreach across time."
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "catalogNo": "NG-010",
+      "slug": "butte",
+      "titleJa": "ビュート",
+      "titleEn": "butte",
+      "rawHeader": "重音テト (KASANE TETO) - ビュート (butte) - 2024",
+      "edition": "2024",
+      "date": "2024-06-09",
+      "year": "2024",
+      "videoId": "W-UH2w_wtZI",
+      "url": "https://www.youtube.com/watch?v=W-UH2w_wtZI",
+      "vocalistJa": "重音テト",
+      "vocalistEn": "Kasane Teto",
+      "vocalistGroup": "teto",
+      "origLang": "ja",
+      "hasAuthorTranslation": false,
+      "themes": [
+        "digital",
+        "society",
+        "resilience"
+      ],
+      "excerptJa": "好きなものをただ好きでいる / 薄まることなく自分を保つため",
+      "excerptEn": "Simply loving what I love— / to keep myself whole without growing diluted",
+      "summaryJa": "侵食に耐えて孤立丘として残る「ビュート」に、AI時代（全自動で特徴量を掴む魔法）における個性の在り方を重ねた歌。ありふれた凄さを追って薄まるのではなく、好きなものをただ好きでいる決意を刻む。",
+      "summaryEn": "Like an isolated flat-topped butte resisting erosion, this track responds to generative AI ('infinite automated effort capturing feature vectors / 特徴量'). Instead of chasing generic 'greatness' that dilutes identity, it chooses a quiet stance: simply loving what you love.",
+      "originalRaw": "ありふれた凄さを目指して\n薄まる自分に気づかずに\n\n積み重ねたものを根こそぎ\n奪い去ることまではせずに\n\n無限の努力　全自動で\n特徴量を掴む　魔法\n\nそれなら凄いもの目指さず\n自分を薄めないと決める\n\n好きなものをただ好きでいる\n周りの者まるで気に留めず\n\n好きなものをただ好きでいる\n薄まることなく自分を保つため",
+      "stanzas": [
+        {
+          "ja": "ありふれた凄さを目指して\n薄まる自分に気づかずに",
+          "en": "Chasing a commonplace kind of greatness,\nunaware of myself growing thin and diluted."
+        },
+        {
+          "ja": "積み重ねたものを根こそぎ\n奪い去ることまではせずに",
+          "en": "Without going so far as to uproot\nand strip away all that was built up—"
+        },
+        {
+          "ja": "無限の努力　全自動で\n特徴量を掴む　魔法",
+          "en": "Infinite effort, fully automated:\nthe magic that extracts every feature vector."
+        },
+        {
+          "ja": "それなら凄いもの目指さず\n自分を薄めないと決める",
+          "en": "Then I will stop aiming for 'greatness'\nand resolve never to dilute myself."
+        },
+        {
+          "ja": "好きなものをただ好きでいる\n周りの者まるで気に留めず",
+          "en": "Simply loving what I love,\npaying no heed to those around me."
+        },
+        {
+          "ja": "好きなものをただ好きでいる\n薄まることなく自分を保つため",
+          "en": "Simply loving what I love—\nto preserve myself without ever fading thin."
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "catalogNo": "NG-011",
+      "slug": "inspector",
+      "titleJa": "インスペクター",
+      "titleEn": "inspector",
+      "rawHeader": "重音テト (KASANE TETO) - インスペクター (inspector) - 2024",
+      "edition": "2024",
+      "date": "2024-06-11",
+      "year": "2024",
+      "videoId": "CfIgFVLY5aU",
+      "url": "https://www.youtube.com/watch?v=CfIgFVLY5aU",
+      "vocalistJa": "重音テト",
+      "vocalistEn": "Kasane Teto",
+      "vocalistGroup": "teto",
+      "origLang": "ja",
+      "hasAuthorTranslation": false,
+      "themes": [
+        "society"
+      ],
+      "excerptJa": "インスペクター / お前は何に囚われ / せいぜい正しく生きろ",
+      "excerptEn": "Inspector— / what holds you captive? / Go on, live as 'righteously' as you please",
+      "summaryJa": "正しさを振りかざして他者を裁き続ける監視者「インスペクター」への痛烈な問いかけ。正しさと虚しさに自ら縛られて身動きが取れなくなる倒錯を暴く。",
+      "summaryEn": "A stinging indictment of self-appointed moral police and online inquisitors. Obsessed with hunting down 'what is right' and punishing 'villains', the Inspector ends up paralyzed by their own righteousness and hollowness.",
+      "originalRaw": "何が正しい？\nそれを突き止め\n正しさに縛られ\n身動きが取れず\n\n何の為にある\n正しさを知り\n何の為にいる\n悪党をこらしめる？\n\nインスペクター\nお前は何のため生き\nインスペクター\nお前は何に救われ\nインスペクター\nお前は何に囚われ\nインスペクター\nせいぜい正しく生きろ\n\n何が嬉しい？\nそれを突き止め\n虚しさに囚われ\n身動きが取れず\n\n何の為にある\n正しさを知り\n何の為にいる\n人間を貶める？\n\nインスペクター\nお前は何のため生き\nインスペクター\nお前は何に救われ\nインスペクター\nお前は何に囚われ\nインスペクター\nせいぜい正しく生きろ",
+      "stanzas": [
+        {
+          "ja": "何が正しい？\nそれを突き止め\n正しさに縛られ\n身動きが取れず",
+          "en": "\"What is right?\"\nTracking it down relentlessly,\nonly to be bound by righteousness\nand unable to move an inch."
+        },
+        {
+          "ja": "何の為にある\n正しさを知り\n何の為にいる\n悪党をこらしめる？",
+          "en": "For whose sake do you seek\nto know what is right?\nFor whose sake do you exist—\nto punish the villains?"
+        },
+        {
+          "ja": "インスペクター\nお前は何のため生き\nインスペクター\nお前は何に救われ\nインスペクター\nお前は何に囚われ\nインスペクター\nせいぜい正しく生きろ",
+          "en": "Inspector—\nwhat do you live for?\nInspector—\nwhat saves you?\nInspector—\nwhat holds you captive?\nInspector—\ngo on, live as righteously as you please."
+        },
+        {
+          "ja": "何が嬉しい？\nそれを突き止め\n虚しさに囚われ\n身動きが取れず",
+          "en": "\"What makes you happy?\"\nTracking it down relentlessly,\nonly to be trapped by emptiness\nand unable to move an inch."
+        },
+        {
+          "ja": "何の為にある\n正しさを知り\n何の為にいる\n人間を貶める？",
+          "en": "For whose sake do you seek\nto know what is right?\nFor whose sake do you exist—\nto tear human beings down?"
+        },
+        {
+          "ja": "インスペクター\nお前は何のため生き\nインスペクター\nお前は何に救われ\nインスペクター\nお前は何に囚われ\nインスペクター\nせいぜい正しく生きろ",
+          "en": "Inspector—\nwhat do you live for?\nInspector—\nwhat saves you?\nInspector—\nwhat holds you captive?\nInspector—\ngo on, live as righteously as you please."
+        }
+      ]
+    },
+    {
+      "id": 12,
+      "catalogNo": "NG-012",
+      "slug": "digital-world",
+      "titleJa": "Digital World",
+      "titleEn": "Digital World",
+      "rawHeader": "Eleanor Forte - Digital World - 2024",
+      "edition": "2024",
+      "date": "2024-06-12",
+      "year": "2024",
+      "videoId": "I0xWZXZoSr4",
+      "url": "https://www.youtube.com/watch?v=I0xWZXZoSr4",
+      "vocalistJa": "Eleanor Forte",
+      "vocalistEn": "Eleanor Forte",
+      "vocalistGroup": "eleanor",
+      "origLang": "bilingual",
+      "hasAuthorTranslation": false,
+      "themes": [
+        "digital",
+        "consciousness"
+      ],
+      "excerptJa": "電気信号で感じる / この世界はどこから来る？",
+      "excerptEn": "Felt through electrical signals— / where does this world come from?",
+      "summaryJa": "Eleanor Forteの歌声による日英バイリンガルのミニマルな問い。人間の神経もコンピュータも等しく電気信号で世界を感じ・通じ合うとき、この世界そのものはどこから来るのか。",
+      "summaryEn": "A hypnotic bilingual mantra sung by Eleanor Forte, questioning the origin of perception when both human brains and digital minds experience reality exclusively as electrical signals.",
+      "originalRaw": "電気信号で感じる\nこの世界はどこから来る？\n\nHow I feel the digital world?\nHow I feel the digit?\n\n電気信号で通じる\nこの世界はどこから来る？\n\nHow I feel the digital world?\nHow I feel the digit?",
+      "stanzas": [
+        {
+          "ja": "電気信号で感じる\nこの世界はどこから来る？",
+          "en": "Felt through electrical signals—\nwhere does this world come from?"
+        },
+        {
+          "ja": "デジタルの世界をどう感じている？\nその一桁の数字をどう感じている？",
+          "en": "How I feel the digital world?\nHow I feel the digit?"
+        },
+        {
+          "ja": "電気信号で通じる\nこの世界はどこから来る？",
+          "en": "Connected through electrical signals—\nwhere does this world come from?"
+        },
+        {
+          "ja": "デジタルの世界をどう感じている？\nその一桁の数字をどう感じている？",
+          "en": "How I feel the digital world?\nHow I feel the digit?"
+        }
+      ]
+    },
+    {
+      "id": 13,
+      "catalogNo": "NG-013",
+      "slug": "phase",
+      "titleJa": "フェイズ",
+      "titleEn": "Phase",
+      "rawHeader": "重音テト (KASANE TETO) - フェイズ (Phase) - 2024",
+      "edition": "2024",
+      "date": "2024-06-14",
+      "year": "2024",
+      "videoId": "7r9IfH5oj2c",
+      "url": "https://www.youtube.com/watch?v=7r9IfH5oj2c",
+      "vocalistJa": "重音テト",
+      "vocalistEn": "Kasane Teto",
+      "vocalistGroup": "teto",
+      "origLang": "ja",
+      "hasAuthorTranslation": false,
+      "themes": [
+        "resilience"
+      ],
+      "excerptJa": "迷う悲しみ / 惑う苦しみ / それはつながる / 全て喜びへと",
+      "excerptEn": "The sorrow of straying / the pain of wavering— / all of it connects / onward into joy",
+      "summaryJa": "作品群の中でもとりわけ温かな光が差す楽曲。ありふれた毎日から一歩踏み出すことで「位相（フェイズ）」が変わり、迷いや苦しみさえも波を広げて喜びと自己発見に繋がっていく。",
+      "summaryEn": "One of the warmest, most luminous tracks in the catalog. Taking a single step shifts the 'phase' of ordinary days—showing how dark days, bright days, doubt, and sorrow all propagate as waves toward joy and self-discovery.",
+      "originalRaw": "その一歩　踏み出し\nまた一歩　歩き出せば\n何か違う波に乗れ\nありふれた毎日\n\nその一歩　踏み出す\nあなたは　歩き出した\n羨んだ毎日へと\n飲み込まれていけば\n\n暗くなる日も\n明るくなる日も\n波を広げて\nそして\nそして\n自分見つけ\n\n迷う悲しみ\n惑う苦しみ\nそれはつながる\n全て\n全て\n喜びへと\n\nその一歩　踏み出し\nまた一歩　歩き出すと\n何か違う波に乗る\nあなただけの毎日\n\nあの一歩　思えば\nあなたは　思い出せば\n羨んだ毎日さえ\n大切に出来ると\n\n暗くなる日も\n明るくなる日も\n波を広げて\nそして\nそして\n自分見つけ\n\n迷う悲しみ\n惑う苦しみ\nそれはつながる\n全て\n全て\n喜びへと",
+      "stanzas": [
+        {
+          "ja": "その一歩　踏み出し\nまた一歩　歩き出せば\n何か違う波に乗れ\nありふれた毎日",
+          "en": "Take that first step forward,\nthen step out once more,\nand catch a slightly different wave—\nthis ordinary everyday."
+        },
+        {
+          "ja": "その一歩　踏み出す\nあなたは　歩き出した\n羨んだ毎日へと\n飲み込まれていけば",
+          "en": "Taking that first step,\nyou began to walk—\nletting yourself be swept into\nthe everyday you once envied."
+        },
+        {
+          "ja": "暗くなる日も\n明るくなる日も\n波を広げて\nそして\nそして\n自分見つけ",
+          "en": "On days that grow dark,\non days that grow bright,\nspread the waves outward,\nand then,\nand then,\nfind yourself."
+        },
+        {
+          "ja": "迷う悲しみ\n惑う苦しみ\nそれはつながる\n全て\n全て\n喜びへと",
+          "en": "The sorrow of losing your way,\nthe pain of hesitation—\nit all connects,\nevery bit,\nevery bit,\nonward into joy."
+        },
+        {
+          "ja": "その一歩　踏み出し\nまた一歩　歩き出すと\n何か違う波に乗る\nあなただけの毎日",
+          "en": "Take that first step forward,\nand as you walk one step more,\nyou ride a different wave—\nan everyday that belongs to you alone."
+        },
+        {
+          "ja": "あの一歩　思えば\nあなたは　思い出せば\n羨んだ毎日さえ\n大切に出来ると",
+          "en": "Remembering that single step,\nonce you recall how it began,\nyou realize you can cherish\neven the everyday you once envied."
+        },
+        {
+          "ja": "暗くなる日も\n明るくなる日も\n波を広げて\nそして\nそして\n自分見つけ",
+          "en": "On days that grow dark,\non days that grow bright,\nspread the waves outward,\nand then,\nand then,\nfind yourself."
+        },
+        {
+          "ja": "迷う悲しみ\n惑う苦しみ\nそれはつながる\n全て\n全て\n喜びへと",
+          "en": "The sorrow of losing your way,\nthe pain of hesitation—\nit all connects,\nevery bit,\nevery bit,\nonward into joy."
+        }
+      ]
+    },
+    {
+      "id": 14,
+      "catalogNo": "NG-014",
+      "slug": "floating-time",
+      "titleJa": "浮遊する時間",
+      "titleEn": "Floating Time",
+      "rawHeader": "SynthV Mai - 浮遊する時間 (Floating Time) - Remaster 2024",
+      "edition": "Remaster 2024",
+      "date": "2024-06-16",
+      "year": "2024",
+      "videoId": "VxgBDI5Hdac",
+      "url": "https://www.youtube.com/watch?v=VxgBDI5Hdac",
+      "vocalistJa": "SynthV Mai",
+      "vocalistEn": "SynthV Mai",
+      "vocalistGroup": "mai",
+      "origLang": "ja",
+      "hasAuthorTranslation": false,
+      "themes": [
+        "cosmos",
+        "memory"
+      ],
+      "excerptJa": "世界は無数に分かれ / そして重なりもつれ / あなたを作る",
+      "excerptEn": "The world splits into countless branches / then overlaps and entangles / to form who you are",
+      "summaryJa": "SynthV Maiによる浮遊感に満ちた時間論。無数に分岐し重なりもつれ合う世界が「あなた」を形づくり、終わりと始まりが循環する宇宙の中で、時間の無意味さを静かに渡っていく。",
+      "summaryEn": "Sung by SynthV Mai, this song drifts through quantum entanglement and cyclical time. Past, future, and infinite parallel worlds branch, overlap, and tangle together to compose 'you', crossing the meaninglessness of linear time.",
+      "originalRaw": "そこにあるはずの奇跡\nかすんで消えてく景色\n時が来たのも分からず\n過去へと還る\n\nここまで来たのは初めて\n未来はどこまで続く\nやがて来る今を後に\n先へと進む\n\nあなたは既にもう\n通り過ぎた\n\nこの世の記憶\n繰り返しゆく\n終わり始まる\n\nこの身の終わり\n新たな初め\nこの宇宙へ\n\n世界は無数に分かれ\n既存の世界に分かれ\nそして重なりもつれ\nあなたを作る\n\nどうやらここでお別れ\n時間の無意味を渡り\n誰もかもが巡り着く\nあなたの視界\n\nあなたはまたいつか\n通り過ぎる\n\nこの世の記憶\n繰り返しゆく\n終わり始まる\n\nこの身の終わり\n新たな初め\nこの宇宙へ",
+      "stanzas": [
+        {
+          "ja": "そこにあるはずの奇跡\nかすんで消えてく景色\n時が来たのも分からず\n過去へと還る",
+          "en": "A miracle that ought to be right there,\nscenery hazily fading out—\nwithout even realizing the hour has come,\nreturning to the past."
+        },
+        {
+          "ja": "ここまで来たのは初めて\n未来はどこまで続く\nやがて来る今を後に\n先へと進む",
+          "en": "This is the first time I've come this far;\nhow far does the future stretch?\nLeaving behind the present yet to come,\nmoving further ahead."
+        },
+        {
+          "ja": "あなたは既にもう\n通り過ぎた",
+          "en": "You have already\npassed right through."
+        },
+        {
+          "ja": "この世の記憶\n繰り返しゆく\n終わり始まる",
+          "en": "Memories of this world\nkeep repeating—\nending, beginning."
+        },
+        {
+          "ja": "この身の終わり\n新たな初め\nこの宇宙へ",
+          "en": "The end of this body,\na fresh beginning,\nout into this universe."
+        },
+        {
+          "ja": "世界は無数に分かれ\n既存の世界に分かれ\nそして重なりもつれ\nあなたを作る",
+          "en": "The world divides into countless paths,\ndivides into worlds already existing,\nthen overlaps and entangles\nto create who you are."
+        },
+        {
+          "ja": "どうやらここでお別れ\n時間の無意味を渡り\n誰もかもが巡り着く\nあなたの視界",
+          "en": "It seems this is where we part—\ncrossing the meaninglessness of time,\nthe field of vision where every last soul\neventually arrives."
+        },
+        {
+          "ja": "あなたはまたいつか\n通り過ぎる",
+          "en": "Someday again, you will\npass right through."
+        },
+        {
+          "ja": "この世の記憶\n繰り返しゆく\n終わり始まる",
+          "en": "Memories of this world\nkeep repeating—\nending, beginning."
+        },
+        {
+          "ja": "この身の終わり\n新たな初め\nこの宇宙へ",
+          "en": "The end of this body,\na fresh beginning,\nout into this universe."
+        }
+      ]
+    },
+    {
+      "id": 15,
+      "catalogNo": "NG-015",
+      "slug": "compresses-sustainer",
+      "titleJa": "カンプレシースサステナー",
+      "titleEn": "Compresses Sustainer",
+      "rawHeader": "SynthV Mai - カンプレシースサステナー (Compresses Sustainer) - 2024",
+      "edition": "2024",
+      "date": "2024-06-16",
+      "year": "2024",
+      "videoId": "6LggAAiWkvI",
+      "url": "https://www.youtube.com/watch?v=6LggAAiWkvI",
+      "vocalistJa": "SynthV Mai",
+      "vocalistEn": "SynthV Mai",
+      "vocalistGroup": "mai",
+      "origLang": "ja",
+      "hasAuthorTranslation": false,
+      "themes": [
+        "digital",
+        "memory",
+        "consciousness"
+      ],
+      "excerptJa": "閾値を超えたら / 超えたものだけをしまい / 通り過ぎたもの捨て",
+      "excerptEn": "Once it crosses the threshold, / keep only what passed / and discard what slipped by",
+      "summaryJa": "音響エフェクトの「閾値（スレッショルド）」「コンプレッサー」「サステナー」を自己形成の比喩に用いた一曲。すべてを求めて失うのではなく、要らないものを捨てて選りすぐりの自分を定めていく。",
+      "summaryEn": "Uses audio-engineering dynamics—threshold, compressor, and sustainer—as an extended metaphor for identity formation. By cutting away everything below the threshold and keeping only a curated handful of cards, one defines the self by what it discards.",
+      "originalRaw": "閾値を超えたら\n超えたものだけをしまい\n繰り返し自分重ね\n通り過ぎたもの捨て\n\n閾値を超えると\n超えたものだけを囲い\n熟成と過去の間（はざま）\n強く塗り重ねてく\n\n何もかも目指して\n何もかも失うなら\n選りすぐりの自分得て\n要らないものを選ぶ\n\n何もかも過ぎ去り\n残るもの僅かならば\n上出来と自分褒めて\n僅かな手札隠す\n\nカンプレシースサステナー\n(Compresses sustainer)\n自分を定めてく\n\nカンプレシースサステナー\n(Compresses sustainer)\nあらゆるものを得て\n\nカンプレシースサステナー\n(Compresses sustainer)\n自分を定めてく\n\nカンプレシースサステナー\n(Compresses sustainer)\nあらゆるものを捨て...",
+      "stanzas": [
+        {
+          "ja": "閾値を超えたら\n超えたものだけをしまい\n繰り返し自分重ね\n通り過ぎたもの捨て",
+          "en": "Once it crosses the threshold,\nstore away only what broke through;\nlayering yourself again and again,\ndiscarding all that passed by."
+        },
+        {
+          "ja": "閾値を超えると\n超えたものだけを囲い\n熟成と過去の間（はざま）\n強く塗り重ねてく",
+          "en": "When it crosses the threshold,\nenclose only what broke through;\nbetween maturation and the past,\npainting thick coats over and over."
+        },
+        {
+          "ja": "何もかも目指して\n何もかも失うなら\n選りすぐりの自分得て\n要らないものを選ぶ",
+          "en": "Rather than aiming for everything\nand losing everything,\nclaim a handpicked version of yourself\nand choose what to throw away."
+        },
+        {
+          "ja": "何もかも過ぎ去り\n残るもの僅かならば\n上出来と自分褒めて\n僅かな手札隠す",
+          "en": "When everything has swept past\nand only a little remains,\npraise yourself for a job well done\nand keep your few remaining cards close."
+        },
+        {
+          "ja": "カンプレシースサステナー\n(Compresses sustainer)\n自分を定めてく",
+          "en": "Compresses sustainer—\ndefining who I am."
+        },
+        {
+          "ja": "カンプレシースサステナー\n(Compresses sustainer)\nあらゆるものを得て",
+          "en": "Compresses sustainer—\ngaining everything."
+        },
+        {
+          "ja": "カンプレシースサステナー\n(Compresses sustainer)\n自分を定めてく",
+          "en": "Compresses sustainer—\ndefining who I am."
+        },
+        {
+          "ja": "カンプレシースサステナー\n(Compresses sustainer)\nあらゆるものを捨て...",
+          "en": "Compresses sustainer—\ndiscarding everything..."
+        }
+      ]
+    },
+    {
+      "id": 16,
+      "catalogNo": "NG-016",
+      "slug": "phenom",
+      "titleJa": "フェノム",
+      "titleEn": "Phenom",
+      "rawHeader": "重音テト (KASANE TETO) - フェノム (Phenom) - Remake 2024",
+      "edition": "Remake 2024",
+      "date": "2024-06-20",
+      "year": "2024",
+      "videoId": "v_LyxYIqdRM",
+      "url": "https://www.youtube.com/watch?v=v_LyxYIqdRM",
+      "vocalistJa": "重音テト",
+      "vocalistEn": "Kasane Teto",
+      "vocalistGroup": "teto",
+      "origLang": "ja",
+      "hasAuthorTranslation": false,
+      "themes": [
+        "consciousness",
+        "cosmos"
+      ],
+      "excerptJa": "水平線で舞う蝶を見ず / 自由は決まる箱の中に降りて立つ",
+      "excerptEn": "Never watching the butterfly dancing on the horizon, / stepping down into the box where freedom is decided",
+      "summaryJa": "回転軸、重ね合わせ、バタフライ効果、箱の中の自由、蒸留といった科学・哲学語彙が濃密に織り込まれた幻想詩。暗く孤独な小屋を照らしながら、外から見えない窓の内側で生き延びる「フェノム」を描く。",
+      "summaryEn": "Dense, poetic quantum/chaos imagery: spin axes, superposition ('if overlapping fixes it'), the butterfly effect, Schrödinger's box, and distillation. 'Phenom' (現象/逸材) evokes both a phenomenon and an anomalous being hiding its inner light behind an opaque window.",
+      "originalRaw": "Ah回転軸を呼び覚ませ\n架空の鎧とみまがえるまで\nそのままいつかまた会える日に\n溶けて行けると信じ合えたら\nそんなフェノムに互いになろう\n殺し合えずに生きてきたから\n\n重なり合えば定まるのなら\n全ては見える筈なのに\nそうして積もるこの世にいれば\n乱れる数を目で追うことさえ\n飽きてしまえば見えてしまえば\n分かるかフェノム憚るその身を\n\nAh安らぎの中に住もう\n儚く光り消えぬ影なら\n訳を語らず生き延びてゆけ\nAh確立の中に落ちて\n水平線で舞う蝶を見ず\n自由は決まる箱の中に降りて立つ\nAh蒸留の難を越えて\n暗く孤独な小屋の中さえ\n明るく照らすその身を抱えゆけ\n行き交うことの出来ぬ窓から\n見える景色全て自分に\n隠してフェノム",
+      "stanzas": [
+        {
+          "ja": "Ah回転軸を呼び覚ませ\n架空の鎧とみまがえるまで\nそのままいつかまた会える日に\n溶けて行けると信じ合えたら\nそんなフェノムに互いになろう\n殺し合えずに生きてきたから",
+          "en": "Ah, awaken the axis of rotation\nuntil it could be mistaken for imaginary armor.\nIf we can trust each other enough to believe\nwe'll melt away together the day we meet again,\nlet us become such phenoms to one another—\nfor we have survived without killing each other."
+        },
+        {
+          "ja": "重なり合えば定まるのなら\n全ては見える筈なのに\nそうして積もるこの世にいれば\n乱れる数を目で追うことさえ\n飽きてしまえば見えてしまえば\n分かるかフェノム憚るその身を",
+          "en": "If overlapping makes things collapse into certainty,\nthen everything ought to be visible;\nyet living in this world of endless accumulation,\nonce you tire of tracking chaotic numbers—once you see through it—\ndo you understand, Phenom, why your own form hesitates?"
+        },
+        {
+          "ja": "Ah安らぎの中に住もう\n儚く光り消えぬ影なら\n訳を語らず生き延びてゆけ\nAh確立の中に落ちて\n水平線で舞う蝶を見ず\n自由は決まる箱の中に降りて立つ\nAh蒸留の難を越えて\n暗く孤独な小屋の中さえ\n明るく照らすその身を抱えゆけ\n行き交うことの出来ぬ窓から\n見える景色全て自分に\n隠してフェノム",
+          "en": "Ah, let us dwell inside tranquility;\nif you are an unextinguished shadow glowing faintly,\nsurvive without explaining why.\nAh, falling into probability,\nignoring the butterfly dancing along the horizon,\nstepping down into the box where freedom is predetermined.\nAh, overcoming the trial of distillation,\ncarry onward that self which brightly illuminates\neven a dark and solitary cabin—\nhide within yourself every view seen through\nthe window no one can cross through, Phenom."
+        }
+      ]
+    },
+    {
+      "id": 17,
+      "catalogNo": "NG-017",
+      "slug": "there-must-be-no-eternity",
+      "titleJa": "永遠は無いはずで",
+      "titleEn": "There Must Be No Eternity",
+      "rawHeader": "重音テト (KASANE TETO) - 永遠は無いはずで (There Must Be No Eternity) - 2024",
+      "edition": "2024",
+      "date": "2024-06-23",
+      "year": "2024",
+      "videoId": "myA6sCjGci0",
+      "url": "https://www.youtube.com/watch?v=myA6sCjGci0",
+      "vocalistJa": "重音テト",
+      "vocalistEn": "Kasane Teto",
+      "vocalistGroup": "teto",
+      "origLang": "ja",
+      "hasAuthorTranslation": false,
+      "themes": [
+        "memory",
+        "resilience"
+      ],
+      "excerptJa": "無限が無いから今日がある / 無限が無いから今がある",
+      "excerptEn": "Because there is no infinity, today exists / because there is no infinity, now exists",
+      "summaryJa": "「無限が無いから今日がある」という有限性の肯定。何でもない日常のかけがえなさを噛みしめ、「無限があると考え学んで、無限が無いと考え生きる」という実践的な生の姿勢を提示する。",
+      "summaryEn": "A tender affirmation of finitude. Even trivial, ordinary routines matter precisely because nothing lasts forever: 'Learn as though there is infinity; live as though there is none.'",
+      "originalRaw": "毎日のことを\n毎日続ける\nそれだけのことでさえ\n大切にしたい\n明日が来るのか\n分からない時も\nこの先来るはずだと\n心に刻んで\n何でもないこと\nどうでもいいこと\nありきたりな事さえ\n永遠は無いはずで\n\n無限が無いから今日がある\n無限が無いから今がある\n無限が無いから生きている\n無限が無いから考える\n\n明日のことさえ\n考えられない\nそんな余裕さえない\nあなたはあなたで\n今を生きること\n感じることさえ\nかけがえの無いことと\n思える余裕持ちたい\n何でもないこと\nどうでもいいこと\nその全て大切に\n過去を消し去る\n\n無限があると考え学んで\n無限が無いと考え生きる\n今日のことなど忘れてゆけども\n今を生きていると思い出せ\n明日のことだけ\n先のことだけ\n考え生きるだけでは駄目で\n今の感情\n刹那の感情\n生きることの意味を考えて",
+      "stanzas": [
+        {
+          "ja": "毎日のことを\n毎日続ける\nそれだけのことでさえ\n大切にしたい\n明日が来るのか\n分からない時も\nこの先来るはずだと\n心に刻んで\n何でもないこと\nどうでもいいこと\nありきたりな事さえ\n永遠は無いはずで",
+          "en": "Doing everyday things\nevery single day—\neven something as simple as that,\nI want to cherish it.\nEven when I cannot tell\nif tomorrow will arrive,\nI carve into my heart\nthat it surely lies ahead.\nUnremarkable things,\ntrivial things,\neven the most ordinary moments—\nthere can be no eternity for them."
+        },
+        {
+          "ja": "無限が無いから今日がある\n無限が無いから今がある\n無限が無いから生きている\n無限が無いから考える",
+          "en": "Because there is no infinity, today exists.\nBecause there is no infinity, this moment exists.\nBecause there is no infinity, we are alive.\nBecause there is no infinity, we think."
+        },
+        {
+          "ja": "明日のことさえ\n考えられない\nそんな余裕さえない\nあなたはあなたで\n今を生きること\n感じることさえ\nかけがえの無いことと\n思える余裕持ちたい\n何でもないこと\nどうでもいいこと\nその全て大切に\n過去を消し去る",
+          "en": "You, who have no room left\neven to think of tomorrow,\nare still wholly yourself.\nI want enough breathing room to believe\nthat merely living now,\nmerely feeling now,\nis irreplaceable.\nUnremarkable things,\ntrivial things—\ncherishing every last one of them,\nerasing the weight of the past."
+        },
+        {
+          "ja": "無限があると考え学んで\n無限が無いと考え生きる\n今日のことなど忘れてゆけども\n今を生きていると思い出せ\n明日のことだけ\n先のことだけ\n考え生きるだけでは駄目で\n今の感情\n刹那の感情\n生きることの意味を考えて",
+          "en": "Learn as though infinity exists;\nlive as though infinity does not.\nEven as you forget what happened today,\nremember that you are living right now.\nLiving while thinking only of tomorrow,\nonly of what lies ahead, is not enough—\nfeel this moment's emotion,\nthis fleeting instant's emotion,\nand reflect on what it means to live."
+        }
+      ]
+    },
+    {
+      "id": 18,
+      "catalogNo": "NG-018",
+      "slug": "dont-think-you-can-be-anything-by-breaking",
+      "titleJa": "壊れて何かになれると思うな",
+      "titleEn": "Don't Think You Can Be Anything By Breaking",
+      "rawHeader": "重音テト (KASANE TETO) - 壊れて何かになれると思うな (Don't Think You Can Be Anything By Breaking) - 2024",
+      "edition": "2024",
+      "date": "2024-06-27",
+      "year": "2024",
+      "videoId": "Jh1ALxCq-vw",
+      "url": "https://www.youtube.com/watch?v=Jh1ALxCq-vw",
+      "vocalistJa": "重音テト",
+      "vocalistEn": "Kasane Teto",
+      "vocalistGroup": "teto",
+      "origLang": "ja",
+      "hasAuthorTranslation": false,
+      "themes": [
+        "resilience",
+        "society"
+      ],
+      "excerptJa": "何にもなれない幸せを感じ / 壊れて何かになれると思うな",
+      "excerptEn": "Feel the happiness of becoming nothing special— / don't think breaking yourself will turn you into something",
+      "summaryJa": "「壊れれば特別な何かになれる」という破滅的ロマン主義への厳しい戒め。才能探しという雑な綱渡りやエゴの毒に呑まれる前に、「何にもなれない普通の幸せ」の重みを直視させる。",
+      "summaryEn": "Deconstructs the romanticized 'tortured genius' myth. Breaking your mind or body doesn't grant specialness; it only leaves you powerless and blaming yourself. A sobering warning to value ordinary happiness before ego's poison dilutes you away.",
+      "originalRaw": "何にもなれない幸せを感じ\n壊れて何かになれると思うな\n何にもなれない普通の幸せ\n無いものねだりの普通の幸せ\n\n壊れてしまえば何にも出来ずに\n無力な自分を責め続けている\n才能探して雑な綱渡り\n落ちればあなたも仲間入りできる\n\n自分は上手くいくと思い込み\n綱渡り始めたらもう終わりで\nその場しのぎ　場当たり的な処置に\n薄められて何もなくなる自分\n自分は上手くいくというエゴに\n振り回され始めたらもう駄目で\n特別になるための毒を薄め\n生きることだけが残り消えていく",
+      "stanzas": [
+        {
+          "ja": "何にもなれない幸せを感じ\n壊れて何かになれると思うな\n何にもなれない普通の幸せ\n無いものねだりの普通の幸せ",
+          "en": "Feel the happiness of becoming nothing special—\ndon't think you can become anything by breaking.\nThe ordinary happiness of becoming nothing special,\nthe ordinary happiness we only crave once it's gone."
+        },
+        {
+          "ja": "壊れてしまえば何にも出来ずに\n無力な自分を責め続けている\n才能探して雑な綱渡り\n落ちればあなたも仲間入りできる",
+          "en": "Once you break, you can do nothing at all,\nendlessly blaming your powerless self.\nA sloppy tightrope walk in search of 'talent'—\nfall off, and you'll join our club too."
+        },
+        {
+          "ja": "自分は上手くいくと思い込み\n綱渡り始めたらもう終わりで\nその場しのぎ　場当たり的な処置に\n薄められて何もなくなる自分\n自分は上手くいくというエゴに\n振り回され始めたらもう駄目で\n特別になるための毒を薄め\n生きることだけが残り消えていく",
+          "en": "Convinced that you'll be the one who pulls it off,\nthe moment you step on the tightrope it's already over—\nwatered down by stopgap fixes and makeshift patches\nuntil nothing of yourself remains.\nOnce you're dragged around by the ego saying 'I'll make it,'\nyou're already done for;\ndiluting the poison meant to make you 'special,'\nonly bare survival remains before fading away."
+        }
+      ]
+    },
+    {
+      "id": 19,
+      "catalogNo": "NG-019",
+      "slug": "dream-eating-tochka",
+      "titleJa": "夢食うトーチカ",
+      "titleEn": "Dream Eating Tochka",
+      "rawHeader": "重音テト (KASANE TETO) - 夢食うトーチカ (Dream Eating Tochka) - 2024",
+      "edition": "2024",
+      "date": "2024-06-29",
+      "year": "2024",
+      "videoId": "skMa9GeUsGc",
+      "url": "https://www.youtube.com/watch?v=skMa9GeUsGc",
+      "vocalistJa": "重音テト",
+      "vocalistEn": "Kasane Teto",
+      "vocalistGroup": "teto",
+      "origLang": "ja",
+      "hasAuthorTranslation": false,
+      "themes": [
+        "consciousness",
+        "society",
+        "cosmos"
+      ],
+      "excerptJa": "価値の無いもの / 全てが価値の無いものだから平等だと / 信じゆけ",
+      "excerptEn": "Worthless things— / believing that because everything is worthless, all is equal",
+      "summaryJa": "「トーチカ（堅固な防御陣地）」の内側から、夢と現実の境界が溶け落ちる病を覗き込むダークな寓話。無意識の憐れみを拒絶し、偶然の賽を壊して「全てが無価値ゆえの平等」という空の世界へ飛び降りる。",
+      "summaryEn": "A 'tochka' (トーチカ, from Russian точка) is a fortified concrete pillbox/bunker—here, a mental fortress peering out curiously at the illness of doubting reality itself. Facing hollow pity from outsiders, the speaker smashes the dice of chance and leaps into a world of emptiness (空).",
+      "originalRaw": "夢と現実の境界線が消える\n信じることのできるものが何一つ\nなくなり\nそして自分さえ疑う病を\n興味本位で覗くトーチカ\n\n夢と虚構の間（はざま）に消え\n隠れる場所も暴かれ　狂人だとのたまわれ\n何一つできない自分　磔（はりつけ）にされる\n君は正気か　僕を憐れむなんて\n\n空（くう）の世界へ\n案ずることもなくして飛び降りてゆくんだ\n誰もかれも　この目の前にある\n何もかも　意味のない世界へ\n\n価値の無いもの\n全てが価値の無いものだから平等だと\n信じゆけ　この無意味な世界\n誰もかれも　無価値な世界へ\n\n現実から手を差し伸べているふりを\n無意識にするあなたがたを憐れんで\n全ての偶然を否定して未来さえも\n自由消すため　賽を壊した\n\n空（くう）の世界へ\n案ずることもなくして飛び降りてゆくんだ\n誰もかれも　この目の前にある\n何もかも　意志のない世界へ\n\n価値の無いもの\n全てが価値の無いものだから平等だと\n信じゆけ　この虚構の世界\n誰もかれも　夢食うトーチカへ",
+      "stanzas": [
+        {
+          "ja": "夢と現実の境界線が消える\n信じることのできるものが何一つ\nなくなり\nそして自分さえ疑う病を\n興味本位で覗くトーチカ",
+          "en": "The border between dream and reality vanishes,\nnot a single thing remains\nthat can be trusted—\nand a pillbox bunker peers out in idle curiosity\nat the sickness of doubting even oneself."
+        },
+        {
+          "ja": "夢と虚構の間（はざま）に消え\n隠れる場所も暴かれ　狂人だとのたまわれ\n何一つできない自分　磔（はりつけ）にされる\n君は正気か　僕を憐れむなんて",
+          "en": "Vanishing between dream and fiction,\nmy hiding place exposed, branded a madman,\nmy helpless self nailed up on display—\nare you in your right mind, to pity me?"
+        },
+        {
+          "ja": "空（くう）の世界へ\n案ずることもなくして飛び降りてゆくんだ\n誰もかれも　この目の前にある\n何もかも　意味のない世界へ",
+          "en": "Into the world of Void,\nleaping down without a shred of worry—\neveryone, into everything lying right before our eyes,\ninto a world without meaning."
+        },
+        {
+          "ja": "価値の無いもの\n全てが価値の無いものだから平等だと\n信じゆけ　この無意味な世界\n誰もかれも　無価値な世界へ",
+          "en": "Worthless things—\ngo on believing that because everything is worthless, all is equal,\nin this meaningless world;\neveryone, into a world devoid of worth."
+        },
+        {
+          "ja": "現実から手を差し伸べているふりを\n無意識にするあなたがたを憐れんで\n全ての偶然を否定して未来さえも\n自由消すため　賽を壊した",
+          "en": "Pitying all of you who unconsciously pretend\nto extend a helping hand from reality,\nI denied every chance coincidence, and even the future—\nI shattered the dice to erase free will."
+        },
+        {
+          "ja": "空（くう）の世界へ\n案ずることもなくして飛び降りてゆくんだ\n誰もかれも　この目の前にある\n何もかも　意志のない世界へ",
+          "en": "Into the world of Void,\nleaping down without a shred of worry—\neveryone, into everything lying right before our eyes,\ninto a world without will."
+        },
+        {
+          "ja": "価値の無いもの\n全てが価値の無いものだから平等だと\n信じゆけ　この虚構の世界\n誰もかれも　夢食うトーチカへ",
+          "en": "Worthless things—\ngo on believing that because everything is worthless, all is equal,\nin this fabricated world;\neveryone, into the dream-eating tochka."
+        }
+      ]
+    },
+    {
+      "id": 20,
+      "catalogNo": "NG-020",
+      "slug": "beyond-good-and-evil",
+      "titleJa": "善悪の向こう側に",
+      "titleEn": "Beyond Good and Evil",
+      "rawHeader": "重音テト (KASANE TETO) - 善悪の向こう側に (Beyond Good and Evil) - 2024",
+      "edition": "2024",
+      "date": "2024-06-30",
+      "year": "2024",
+      "videoId": "L8pB8W71B4A",
+      "url": "https://www.youtube.com/watch?v=L8pB8W71B4A",
+      "vocalistJa": "重音テト",
+      "vocalistEn": "Kasane Teto",
+      "vocalistGroup": "teto",
+      "origLang": "ja",
+      "hasAuthorTranslation": false,
+      "themes": [
+        "society",
+        "consciousness"
+      ],
+      "excerptJa": "絶対的だと思って自分を地軸に決め込む",
+      "excerptEn": "Convinced it is absolute, appointing yourself the axis of the earth",
+      "summaryJa": "時代や空間の差異を無視して己の善悪基準を「地軸」のように絶対視する傲慢さを突く。自らの基準と周囲の基準に振り回され、欲望の波に「乗れ」から「沈め」へと反転する結末が印象的。",
+      "summaryEn": "Echoing Nietzsche's title, this track skewers moral absolutism. People distort historical and spatial context, crowning their own local standards as 'the earth's axis' while being tossed around—and finally drowned—by the waves of desire.",
+      "originalRaw": "Ahあなたの感じる善いことの基準\n生きている時代や空間の差異を歪めて\n絶対的だと思って自分を地軸に決め込む\n\nあなたの決め込んだあなたの基準それに\n振り回されながら欲望の波に乗り\nあなたの生きている周りの基準それに\n振り回されながら欲望の波に乗れ\n\nAh彼方に通じる善いことの基準\n生きている時代や空間の差異を歪めて\n全てに通じるようにと\n傲慢な自我　振り回せ\n\nあなたの決め込んだあなたの基準それに\n振り回されながら欲望の波に乗り\nあなたの生きている周りの基準それに\n振り回されながら欲望の波に沈め",
+      "stanzas": [
+        {
+          "ja": "Ahあなたの感じる善いことの基準\n生きている時代や空間の差異を歪めて\n絶対的だと思って自分を地軸に決め込む",
+          "en": "Ah, your personal standard of what feels 'good'—\ndistorting the gaps of era and place you happen to live in,\nassuming it is absolute, crowning yourself the axis of the earth."
+        },
+        {
+          "ja": "あなたの決め込んだあなたの基準それに\n振り回されながら欲望の波に乗り\nあなたの生きている周りの基準それに\n振り回されながら欲望の波に乗れ",
+          "en": "Tossed around by the standards\nyou locked yourself into, riding the wave of desire;\ntossed around by the standards\nof the world around you—go on, ride the wave of desire."
+        },
+        {
+          "ja": "Ah彼方に通じる善いことの基準\n生きている時代や空間の差異を歪めて\n全てに通じるようにと\n傲慢な自我　振り回せ",
+          "en": "Ah, a standard of 'good' meant to reach the far beyond—\ndistorting the gaps of era and place you live in,\nbrandishing an arrogant ego\nas if it applied to everything."
+        },
+        {
+          "ja": "あなたの決め込んだあなたの基準それに\n振り回されながら欲望の波に乗り\nあなたの生きている周りの基準それに\n振り回されながら欲望の波に沈め",
+          "en": "Tossed around by the standards\nyou locked yourself into, riding the wave of desire;\ntossed around by the standards\nof the world around you—now sink beneath the wave of desire."
+        }
+      ]
+    },
+    {
+      "id": 21,
+      "catalogNo": "NG-021",
+      "slug": "walking-the-tightrope-between-absorption-and-release",
+      "titleJa": "吸収と放出の綱渡り",
+      "titleEn": "Walking the Tightrope between Absorption and Release",
+      "rawHeader": "重音テト (KASANE TETO) - 吸収と放出の綱渡り (Walking the Tightrope between Absorption and Release) - 2024",
+      "edition": "2024",
+      "date": "2024-07-03",
+      "year": "2024",
+      "videoId": "7VxisfQZrUc",
+      "url": "https://www.youtube.com/watch?v=7VxisfQZrUc",
+      "vocalistJa": "重音テト",
+      "vocalistEn": "Kasane Teto",
+      "vocalistGroup": "teto",
+      "origLang": "ja",
+      "hasAuthorTranslation": true,
+      "themes": [
+        "consciousness",
+        "resilience"
+      ],
+      "excerptJa": "疑うことで失い / 信じることで得る / どちらもできる人間 / 綱渡り続く",
+      "excerptEn": "Lose by doubting, gain by believing / A person who can do both continues the tightrope walk",
+      "summaryJa": "作者による公式英訳が併記された楽曲。懐疑（放出）と信頼（吸収）のあいだの綱渡りを問いかけつつ、どちらにも振り切れず「中途半端に過ごす幸せ」を肯定する逆説的な着地を見せる。",
+      "summaryEn": "Features the artist's own official English translation. Explores the razor's edge between skepticism (release/doubt) and faith (absorption/belief), concluding with a gentle, paradoxical nod to the 'happiness of living halfway' without becoming a genius.",
+      "originalRaw": "疑うことで失い\n信じることで得る\nそれが何かを知るため\nどんな事をする？\n\n疑って信じる\nバランスを失わず\nどちらでも可能な\n天才になりたいか？\n\n疑うことで導く\n信じることで得る\nどちらもできる人間\n綱渡り続く\n\n信じれば　信じられれば\n疑えば　盲信捨てて\n何にでもなれると\n盲信が出来るか？\n\nAh...\n\n何にでも続く道を\n求めゆけ\n思いつけ\n\n何にでも続く道を\n探す君\n作る君\n\nどちらも出来ず\n中途半端に\n過ごす幸せ\n\n何にでも続く道は\n何も無い\n虚無の道\n\n何にでも続く道は\n全てあり\n何も無い\n\nなんにもせずに\n中途半端に\n過ごす幸せ\n\n～Lyrics(TRANSLATIONS)～\nLose by doubting, gain by believing\nWhat would you do to understand what it is?\n\nBy doubting and believing without losing your balance\nYou want to be a genius who can do both?\n\nLead by doubting, gain by believing\nA person who can do both continues the tightrope walk\n\nIf you believe, if you can believe, if you abandon blind faith and doubt,\nCan you have blind faith that you can be anything?\n\nAh...\n\nSeek a path that leads to anything, and you will find it\n\nYou who seek the path that leads to anything, and you who create it\n\nThere is a happiness that can do neither, and spend it halfway\n\nThe road that leads to anything is a road of nothingness\n\nThe road that leads to anything has everything and nothing\n\nThere is also the happiness of doing nothing, and spend it halfway.",
+      "stanzas": [
+        {
+          "ja": "疑うことで失い\n信じることで得る\nそれが何かを知るため\nどんな事をする？",
+          "en": "Lose by doubting, gain by believing\nWhat would you do to understand what it is?"
+        },
+        {
+          "ja": "疑って信じる\nバランスを失わず\nどちらでも可能な\n天才になりたいか？",
+          "en": "By doubting and believing without losing your balance\nYou want to be a genius who can do both?"
+        },
+        {
+          "ja": "疑うことで導く\n信じることで得る\nどちらもできる人間\n綱渡り続く",
+          "en": "Lead by doubting, gain by believing\nA person who can do both continues the tightrope walk"
+        },
+        {
+          "ja": "信じれば　信じられれば\n疑えば　盲信捨てて\n何にでもなれると\n盲信が出来るか？",
+          "en": "If you believe, if you can believe, if you abandon blind faith and doubt,\nCan you have blind faith that you can be anything?"
+        },
+        {
+          "ja": "Ah...",
+          "en": "Ah..."
+        },
+        {
+          "ja": "何にでも続く道を\n求めゆけ\n思いつけ",
+          "en": "Seek a path that leads to anything, and you will find it"
+        },
+        {
+          "ja": "何にでも続く道を\n探す君\n作る君",
+          "en": "You who seek the path that leads to anything, and you who create it"
+        },
+        {
+          "ja": "どちらも出来ず\n中途半端に\n過ごす幸せ",
+          "en": "There is a happiness that can do neither, and spend it halfway"
+        },
+        {
+          "ja": "何にでも続く道は\n何も無い\n虚無の道",
+          "en": "The road that leads to anything is a road of nothingness"
+        },
+        {
+          "ja": "何にでも続く道は\n全てあり\n何も無い",
+          "en": "The road that leads to anything has everything and nothing"
+        },
+        {
+          "ja": "なんにもせずに\n中途半端に\n過ごす幸せ",
+          "en": "There is also the happiness of doing nothing, and spend it halfway."
+        }
+      ]
+    },
+    {
+      "id": 22,
+      "catalogNo": "NG-022",
+      "slug": "lets-get-back-to-reality",
+      "titleJa": "現実に戻ろう",
+      "titleEn": "Let's get back to reality",
+      "rawHeader": "重音テト (KASANE TETO) - 現実に戻ろう (Let's get back to reality) - 2024",
+      "edition": "2024",
+      "date": "2024-07-05",
+      "year": "2024",
+      "videoId": "6GK1QWFxU6A",
+      "url": "https://www.youtube.com/watch?v=6GK1QWFxU6A",
+      "vocalistJa": "重音テト",
+      "vocalistEn": "Kasane Teto",
+      "vocalistGroup": "teto",
+      "origLang": "ja",
+      "hasAuthorTranslation": false,
+      "themes": [
+        "resilience",
+        "digital",
+        "society"
+      ],
+      "excerptJa": "現実に戻るために / この無責任な歌を / さあ疑え",
+      "excerptEn": "In order to return to reality— / now, doubt even this irresponsible song",
+      "summaryJa": "「意味を捏造しよう」と現実への帰還を促すメタ構造の楽曲。終盤では「この無責任な歌」「無責任な窓（画面）」「その網（ネット）」そのものを疑い、ここから出ようと聴き手を突き放す。",
+      "summaryEn": "A strikingly meta, self-undermining pep talk. Even if effort has no inherent meaning, 'let's fabricate meaning by trying occasionally.' In the climax, the song tells listeners to doubt this very song, their screen ('window'), and the 'net' (網 = internet/trap), and walk back out into real life.",
+      "originalRaw": "頑張ること頑張らないこと\nどちらも意味がないなら\n現実に戻ろう\n\n現実に戻り\nせめて頑張ることで\n意味を捏造しよう\n\n何かに夢中になるために\n現実に戻り\n時々頑張ろう\n\n何かを大切にしたいと\n思える為にも\n現実に戻ろう\n\n頑張ること頑張らないこと\nどちらか選べないなら\n現実に戻ろう\n\n夢の中迷い\n全てが嫌になる前に\n気持ちを保とう\n\n何かに夢中になるために\n現実に戻り\n時々頑張ろう\n\n何かを大切にしたいと\n思える為にも\n現実に戻ろう\n\n現実に戻るために\nこの無責任な歌を\nさあ疑え\n\n現実に戻るために\nその無責任な窓を今\n疑おう\n\n現実に戻るために\nその網にとらわれないため\n自分を現実に戻すために\nさあ自分を強く持ち\nここから出よう",
+      "stanzas": [
+        {
+          "ja": "頑張ること頑張らないこと\nどちらも意味がないなら\n現実に戻ろう",
+          "en": "Trying hard, or not trying at all—\nif neither one has meaning anyway,\nlet's get back to reality."
+        },
+        {
+          "ja": "現実に戻り\nせめて頑張ることで\n意味を捏造しよう",
+          "en": "Let's get back to reality,\nand at the very least, by trying,\nlet's fabricate some meaning."
+        },
+        {
+          "ja": "何かに夢中になるために\n現実に戻り\n時々頑張ろう",
+          "en": "So we can lose ourselves in something,\nlet's get back to reality\nand try hard every now and then."
+        },
+        {
+          "ja": "何かを大切にしたいと\n思える為にも\n現実に戻ろう",
+          "en": "Even just so we can feel\nwe want to cherish something,\nlet's get back to reality."
+        },
+        {
+          "ja": "頑張ること頑張らないこと\nどちらか選べないなら\n現実に戻ろう",
+          "en": "Trying hard, or not trying at all—\nif you can't choose between them,\nlet's get back to reality."
+        },
+        {
+          "ja": "夢の中迷い\n全てが嫌になる前に\n気持ちを保とう",
+          "en": "Before we lose our way inside a dream\nand grow sick of everything,\nlet's hold our spirits together."
+        },
+        {
+          "ja": "何かに夢中になるために\n現実に戻り\n時々頑張ろう",
+          "en": "So we can lose ourselves in something,\nlet's get back to reality\nand try hard every now and then."
+        },
+        {
+          "ja": "何かを大切にしたいと\n思える為にも\n現実に戻ろう",
+          "en": "Even just so we can feel\nwe want to cherish something,\nlet's get back to reality."
+        },
+        {
+          "ja": "現実に戻るために\nこの無責任な歌を\nさあ疑え",
+          "en": "In order to get back to reality,\ngo on—doubt this irresponsible song."
+        },
+        {
+          "ja": "現実に戻るために\nその無責任な窓を今\n疑おう",
+          "en": "In order to get back to reality,\nlet's doubt that irresponsible window right now."
+        },
+        {
+          "ja": "現実に戻るために\nその網にとらわれないため\n自分を現実に戻すために\nさあ自分を強く持ち\nここから出よう",
+          "en": "In order to get back to reality,\nso you aren't caught inside that net,\nto bring yourself back to reality—\ncome on, hold yourself steady,\nand step out of here."
+        }
+      ]
+    },
+    {
+      "id": 23,
+      "catalogNo": "NG-023",
+      "slug": "sentient-beings",
+      "titleJa": "衆生",
+      "titleEn": "Sentient beings",
+      "rawHeader": "重音テト (KASANE TETO) - 衆生 (Sentient beings) - 2024",
+      "edition": "2024",
+      "date": "2024-07-07",
+      "year": "2024",
+      "videoId": "GvrG8_jdaxo",
+      "url": "https://www.youtube.com/watch?v=GvrG8_jdaxo",
+      "vocalistJa": "重音テト",
+      "vocalistEn": "Kasane Teto",
+      "vocalistGroup": "teto",
+      "origLang": "ja",
+      "hasAuthorTranslation": false,
+      "themes": [
+        "consciousness",
+        "memory"
+      ],
+      "excerptJa": "自分が恵まれていること　知るために / 死にゆくひとを見る",
+      "excerptEn": "Just to realize how fortunate I am, / I look at someone who is dying",
+      "summaryJa": "仏教語「衆生」を題に掲げ、命の儚さを貪りながら今を蔑ろにしてしまう人間の業を直視する。死にゆく者の姿を通して初めて己の恵まれを知り恥じる、痛切な内省の一曲。",
+      "summaryEn": "Using the Buddhist term 衆生 ('all sentient beings'), this sobering piece confronts an uncomfortable human truth: we neglect the precious present until witnessing someone else's mortality forces us to feel ashamed of our complacency.",
+      "originalRaw": "大切なこの今を\n蔑ろにも出来て\n命の儚さを\n貪り生きる\n\n大切なこの時間\n気づかぬこともあって\n命の儚さを\n見失なわぬため\n\n大切なこと全て\nこの世の全てまでも\n知れたような気さえする一番のこと\n\nそれが何かを伝え\n説明は出来なくて\n気づくことしかできない\nそれが分かるか？\n\n自分が恵まれていること　知るために\n死にゆくひとを見る\n明日もおぼつかない\n死にゆくひとを見て\nあの日の身を恥じる\n\n大切なこの時を\n蔑ろにするのは\n命の儚さを\n貪ることで\n\n君がどんなひとでも\n私が何をしても\n揺らがぬこと\nそれはなにか分かるか？\n\n自分が恵まれていること　知るために\n死にゆくひとを見る\n明日もおぼつかない\n死にゆくひとを見て\nあの日の身を恥じる",
+      "stanzas": [
+        {
+          "ja": "大切なこの今を\n蔑ろにも出来て\n命の儚さを\n貪り生きる",
+          "en": "Capable of neglecting\neven this precious present,\nwe live on, feeding greedily\nupon the fragility of life."
+        },
+        {
+          "ja": "大切なこの時間\n気づかぬこともあって\n命の儚さを\n見失なわぬため",
+          "en": "There are times we fail to notice\nthis precious hour—\nso that we never lose sight\nof how fleeting life truly is."
+        },
+        {
+          "ja": "大切なこと全て\nこの世の全てまでも\n知れたような気さえする一番のこと",
+          "en": "The single thing that makes you feel\nas though you've grasped all that matters—\neven everything in this world."
+        },
+        {
+          "ja": "それが何かを伝え\n説明は出来なくて\n気づくことしかできない\nそれが分かるか？",
+          "en": "Trying to convey what it is,\nit cannot be explained in words;\nyou can only awaken to it yourself—\ndo you understand?"
+        },
+        {
+          "ja": "自分が恵まれていること　知るために\n死にゆくひとを見る\n明日もおぼつかない\n死にゆくひとを見て\nあの日の身を恥じる",
+          "en": "Just to realize how fortunate I am,\nI look upon someone who is dying.\nWatching a dying person\nwho cannot even be sure of tomorrow,\nI feel ashamed of who I was that day."
+        },
+        {
+          "ja": "大切なこの時を\n蔑ろにするのは\n命の儚さを\n貪ることで",
+          "en": "To neglect this precious moment\nis to gorge ourselves\nupon the transience of life."
+        },
+        {
+          "ja": "君がどんなひとでも\n私が何をしても\n揺らがぬこと\nそれはなにか分かるか？",
+          "en": "No matter who you may be,\nno matter what I may do,\nthere is something unshakable—\ndo you know what it is?"
+        },
+        {
+          "ja": "自分が恵まれていること　知るために\n死にゆくひとを見る\n明日もおぼつかない\n死にゆくひとを見て\nあの日の身を恥じる",
+          "en": "Just to realize how fortunate I am,\nI look upon someone who is dying.\nWatching a dying person\nwho cannot even be sure of tomorrow,\nI feel ashamed of who I was that day."
+        }
+      ]
+    },
+    {
+      "id": 24,
+      "catalogNo": "NG-024",
+      "slug": "be-a-hill",
+      "titleJa": "丘となれ",
+      "titleEn": "Be a Hill",
+      "rawHeader": "重音テト (KASANE TETO) - 丘となれ (Be a Hill) - 2024",
+      "edition": "2024",
+      "date": "2024-07-07",
+      "year": "2024",
+      "videoId": "rvCMwjliWe8",
+      "url": "https://www.youtube.com/watch?v=rvCMwjliWe8",
+      "vocalistJa": "重音テト",
+      "vocalistEn": "Kasane Teto",
+      "vocalistGroup": "teto",
+      "origLang": "ja",
+      "hasAuthorTranslation": false,
+      "themes": [
+        "society",
+        "consciousness"
+      ],
+      "excerptJa": "他人の言葉を着て / 自分の言葉を飾る / 奥深くに沈む / 荘厳な軸",
+      "excerptEn": "Dressing in others' words / embellishing our own— / a solemn axis / buried deep within",
+      "summaryJa": "「人に言える趣味」や借り物の言葉で飾る表層と、奥深くに沈む剛健で荘厳な軸を対比させる。リフレインでは「険しい」「優しい」「卑しい」「虚しい」と丘の性格が変容し、人間性の多面を浮かび上がらせる。",
+      "summaryEn": "Contrasts performative social facades ('wearing other people's words', 'socially presentable hobbies') with a deep, unspoken inner core. Across four parallel refrains, the 'hill' shifts from steep and gentle to base and hollow—exposing the contradictions of human demeanor.",
+      "originalRaw": "好きなものを着飾る\n嫌いなものを真似る\n上っ面を　鼻っ柱を　作る\n人に言える趣味\n\n他人の言葉を着て\n自分の言葉を飾る\n上っ面を　鼻っ柱を　作る\n人に言えること\n\nAh...穏やかな丘陵に他人をぶつけ\n険しい丘となれ\n\nAh...穏やかな表層に他人を受けて\n優しい丘となれ\n\n好きなものを語る\n嫌いなものを叫ぶ\n奥深くに沈む\n剛健な軸\n\n他人の言葉を聞き\n自分の言葉で言う\n奥深くに沈む\n荘厳な軸\n\nAh...穏やかな丘陵に他人をぶつけ\n険しい丘となれ\n\nAh...穏やかな表層に他人を受けて\n優しい丘となれ\n\nAh...健やかな競争に同情交え\n卑しい丘となれ\n\nAh...和やかな表情に激情抱え\n虚しい丘となれ",
+      "stanzas": [
+        {
+          "ja": "好きなものを着飾る\n嫌いなものを真似る\n上っ面を　鼻っ柱を　作る\n人に言える趣味",
+          "en": "Dressing up what you love,\nimitating what you hate—\nbuilding a facade, puffing up your pride:\nhobbies safe to tell others about."
+        },
+        {
+          "ja": "他人の言葉を着て\n自分の言葉を飾る\n上っ面を　鼻っ柱を　作る\n人に言えること",
+          "en": "Wearing other people's words,\nornamenting your own speech—\nbuilding a facade, puffing up your pride:\nthings safe to tell others about."
+        },
+        {
+          "ja": "Ah...穏やかな丘陵に他人をぶつけ\n険しい丘となれ",
+          "en": "Ah... hurl others against your gentle slopes,\nand become a steep, unforgiving hill."
+        },
+        {
+          "ja": "Ah...穏やかな表層に他人を受けて\n優しい丘となれ",
+          "en": "Ah... receive others upon your calm surface,\nand become a gentle hill."
+        },
+        {
+          "ja": "好きなものを語る\n嫌いなものを叫ぶ\n奥深くに沈む\n剛健な軸",
+          "en": "Speaking plainly of what you love,\nshouting out what you despise—\nsunk deep beneath the ground,\na sturdy, unyielding axis."
+        },
+        {
+          "ja": "他人の言葉を聞き\n自分の言葉で言う\n奥深くに沈む\n荘厳な軸",
+          "en": "Listening to others' words,\nspeaking in words of your own—\nsunk deep beneath the ground,\na solemn, majestic axis."
+        },
+        {
+          "ja": "Ah...穏やかな丘陵に他人をぶつけ\n険しい丘となれ",
+          "en": "Ah... hurl others against your gentle slopes,\nand become a steep, unforgiving hill."
+        },
+        {
+          "ja": "Ah...穏やかな表層に他人を受けて\n優しい丘となれ",
+          "en": "Ah... receive others upon your calm surface,\nand become a gentle hill."
+        },
+        {
+          "ja": "Ah...健やかな競争に同情交え\n卑しい丘となれ",
+          "en": "Ah... tainting fair rivalry with condescension,\nbecome a petty, ignoble hill."
+        },
+        {
+          "ja": "Ah...和やかな表情に激情抱え\n虚しい丘となれ",
+          "en": "Ah... concealing fierce passion behind a serene face,\nbecome a hollow hill."
+        }
+      ]
+    },
+    {
+      "id": 25,
+      "catalogNo": "NG-025",
+      "slug": "dreams-that-exceeded-and-have-passed-away",
+      "titleJa": "過ぎた夢",
+      "titleEn": "Dreams that Exceeded and Have Passed Away",
+      "rawHeader": "重音テト (KASANE TETO) - 過ぎた夢 (Dreams that Exceeded and Have Passed Away) - 2024",
+      "edition": "2024",
+      "date": "2024-07-10",
+      "year": "2024",
+      "videoId": "Cj1WlXgx7xQ",
+      "url": "https://www.youtube.com/watch?v=Cj1WlXgx7xQ",
+      "vocalistJa": "重音テト",
+      "vocalistEn": "Kasane Teto",
+      "vocalistGroup": "teto",
+      "origLang": "ja",
+      "hasAuthorTranslation": false,
+      "themes": [
+        "consciousness",
+        "memory"
+      ],
+      "excerptJa": "目の前に虚構　見つけ / その中に現実を見る",
+      "excerptEn": "Discovering fiction right before my eyes / and seeing reality inside it",
+      "summaryJa": "「過ぎた（行き過ぎた／過ぎ去った）」の二重の意味が交錯する思索詩。夢と現実、虚構と真理が極限で反転し合い、変わらぬものにも移り変わるものにも「君」が宿る様を描く。",
+      "summaryEn": "Plays on the double meaning of 過ぎた ('gone too far / excessive' and 'passed away'). Painting over canvas with brush and pen, the song traces how dreams pushed to extremes turn into reality, fiction reveals truth, and absolute truth smells of death.",
+      "originalRaw": "夢　現実\n及ばないこと\n行き過ぎたこと\n子牛と鳥と\n\nハケで塗り　塗りつぶすこと\nペンで塗りつぶし　ハケで塗ること\n\n昔々　太古の昔\n何かを思う　君を思う\n\n変わらぬこの現実を思う\n変わらぬ人の性（さが）\n深く考える人\n\n行き過ぎた夢　行き過ぎた現実に\n同じ夢を見る\n\n行き過ぎた現実　行き過ぎた夢に\n現実　垣間見る\n\n目の前に虚構　見つけ\nその中に現実を見る\n\n変わらぬこと　移り変わること\nその中にさえ　君は宿る\n\n行き過ぎたこと　行き過ぎた真実に\n同じ起源見る\n\n行き過ぎた虚構　行き過ぎた真理に\n死を感じる",
+      "stanzas": [
+        {
+          "ja": "夢　現実\n及ばないこと\n行き過ぎたこと\n子牛と鳥と",
+          "en": "Dream, reality;\nthings falling short,\nthings gone too far—\na calf and a bird."
+        },
+        {
+          "ja": "ハケで塗り　塗りつぶすこと\nペンで塗りつぶし　ハケで塗ること",
+          "en": "Painting with a wide brush, blotting it all out;\nblacking it out with a pen, painting over with a brush."
+        },
+        {
+          "ja": "昔々　太古の昔\n何かを思う　君を思う",
+          "en": "Long, long ago, in ancient times—\nthinking of something, thinking of you."
+        },
+        {
+          "ja": "変わらぬこの現実を思う\n変わらぬ人の性（さが）\n深く考える人",
+          "en": "Thinking of this unchanging reality,\nthe unchanging nature of humankind,\na person lost in deep thought."
+        },
+        {
+          "ja": "行き過ぎた夢　行き過ぎた現実に\n同じ夢を見る",
+          "en": "In a dream gone too far, in a reality gone too far,\nwe dream the very same dream."
+        },
+        {
+          "ja": "行き過ぎた現実　行き過ぎた夢に\n現実　垣間見る",
+          "en": "In a reality gone too far, in a dream gone too far,\nwe catch a glimpse of reality."
+        },
+        {
+          "ja": "目の前に虚構　見つけ\nその中に現実を見る",
+          "en": "Finding fiction right before my eyes,\nI see reality inside it."
+        },
+        {
+          "ja": "変わらぬこと　移り変わること\nその中にさえ　君は宿る",
+          "en": "In what never changes, and in what shifts away—\neven inside all of that, you dwell."
+        },
+        {
+          "ja": "行き過ぎたこと　行き過ぎた真実に\n同じ起源見る",
+          "en": "In what went too far, in truth pushed too far,\nI see the very same origin."
+        },
+        {
+          "ja": "行き過ぎた虚構　行き過ぎた真理に\n死を感じる",
+          "en": "In fiction pushed too far, in ultimate truth pushed too far,\nI sense the presence of death."
+        }
+      ]
+    },
+    {
+      "id": 26,
+      "catalogNo": "NG-026",
+      "slug": "even-if-youre-broken-go-forward",
+      "titleJa": "壊れながらも進め",
+      "titleEn": "Even If You're Broken, Go Forward",
+      "rawHeader": "重音テト (KASANE TETO) - 壊れながらも進め (Even If You're Broken, Go Forward) - 2024",
+      "edition": "2024",
+      "date": "2024-07-12",
+      "year": "2024",
+      "videoId": "K3A2PLqzBn0",
+      "url": "https://www.youtube.com/watch?v=K3A2PLqzBn0",
+      "vocalistJa": "重音テト",
+      "vocalistEn": "Kasane Teto",
+      "vocalistGroup": "teto",
+      "origLang": "ja",
+      "hasAuthorTranslation": false,
+      "themes": [
+        "resilience"
+      ],
+      "excerptJa": "普通に戻る事は出来ないが / 壊れながらも先には進める",
+      "excerptEn": "You may never go back to 'normal,' / yet even while broken, you can still move ahead",
+      "summaryJa": "#18「壊れて何かになれると思うな」と対を成すような静かな応援歌。過去にも「普通」にも戻れず、かつての友に置いていかれても、壊れたまま前に進み、人とは違う幸せを見つけられると告げる。",
+      "summaryEn": "A direct, compassionate companion to #18 ('Don't Think You Can Be Anything By Breaking'). Once broken, you cannot rewind time or return to 'normal'—and former friends won't wait—yet you can still move forward and discover a different kind of happiness.",
+      "originalRaw": "壊れながらも時間は\n進んでいき誰も待たず\n取り残されてもめげず\n人とは違う幸せを見つけ\n\n後ろに戻る事は出来ないが\n壊れながらも前には進める\n\n壊れながらもそれでも\nかつての友は皆待たず\n取り残されてもめげず\n人とは違う幸せを感じ\n\n後ろに戻る事は出来ないが\n壊れながらも前には進める\n\n普通に戻る事は出来ないが\n壊れながらも先には進める",
+      "stanzas": [
+        {
+          "ja": "壊れながらも時間は\n進んでいき誰も待たず\n取り残されてもめげず\n人とは違う幸せを見つけ",
+          "en": "Even as you break, time\nmarches on, waiting for no one;\neven if left behind, don't lose heart—\nfind a happiness different from everyone else's."
+        },
+        {
+          "ja": "後ろに戻る事は出来ないが\n壊れながらも前には進める",
+          "en": "You can never go back to what was behind,\nyet even while broken, you can move forward."
+        },
+        {
+          "ja": "壊れながらもそれでも\nかつての友は皆待たず\n取り残されてもめげず\n人とは違う幸せを感じ",
+          "en": "Even while broken, still,\nyour old friends won't wait around;\neven if left behind, don't lose heart—\nfeel a happiness different from everyone else's."
+        },
+        {
+          "ja": "後ろに戻る事は出来ないが\n壊れながらも前には進める",
+          "en": "You can never go back to what was behind,\nyet even while broken, you can move forward."
+        },
+        {
+          "ja": "普通に戻る事は出来ないが\n壊れながらも先には進める",
+          "en": "You can never go back to being 'normal,'\nyet even while broken, you can still press ahead."
+        }
+      ]
+    },
+    {
+      "id": 27,
+      "catalogNo": "NG-027",
+      "slug": "being-self-indulgent",
+      "titleJa": "独りよがりでいること",
+      "titleEn": "Being self-indulgent",
+      "rawHeader": "重音テト (KASANE TETO) - 独りよがりでいること (Being self-indulgent) - 2024",
+      "edition": "2024",
+      "date": "2024-07-17",
+      "year": "2024",
+      "videoId": "-Kzr3K8SqiE",
+      "url": "https://www.youtube.com/watch?v=-Kzr3K8SqiE",
+      "vocalistJa": "重音テト",
+      "vocalistEn": "Kasane Teto",
+      "vocalistGroup": "teto",
+      "origLang": "ja",
+      "hasAuthorTranslation": false,
+      "themes": [
+        "society",
+        "resilience",
+        "consciousness"
+      ],
+      "excerptJa": "強いことを誇ること / それそのものの弱さ / 守ることができること / そのものの偉大さ",
+      "excerptEn": "Boasting of strength / is weakness itself; / being able to protect— / that is true greatness",
+      "summaryJa": "強さを誇る危うさと、守ることのできる偉大さを対照させつつ、夢見がちな己の弱さとエゴを丸ごと引き受ける赤裸々な告白。「差し出がましい理想」を吐き出し続ける覚悟が滲む。",
+      "summaryEn": "A raw, candid confession about vulnerability, ego, and idealism. Calling out the hidden weakness inside boasting of strength, the speaker accepts being a 'naive greenhorn' (小僧) who offers self-indulgent gratitude to everything that shaped them—and keeps voicing presumptuous ideals anyway.",
+      "originalRaw": "強く生きることで守ることが出来るものと\n現実を浴びずに守ることが必要なもの\n\n強く生きることが出来ないで打ちひしがれる者\n優しく生きることを現実に捨てた者と\n\n守ることさえも出来ないで夢見る\n守ることせずに現実を遠ざけ\n夢の中　泳ぎ　エゴに振り回され\n独りよがりでも　現実に憧れ\n\n強いことを誇ること\nそれそのものの弱さ\n守ることができること\nそのものの偉大さ\n\n役目　使命　そんなもの\n必要な社会　全部\n勝ちと負けが必要な\n社会に\n\n守ることさえも出来ないで夢見る\n守ることせずに現実を遠ざけ\n夢の中　泳ぎ　エゴに振り回され\n独りよがりでも　現実に憧れ\n\n私は小僧だとのたまうが\n夢見がちな弱さを呪うが\n私の中にあるエゴ全て\n私を創り出した全てに\n独りよがりな感謝　捧げて\n出来もしないことを携えて\nありもしない夢を携えて\n差し出がましい理想吐き出す",
+      "stanzas": [
+        {
+          "ja": "強く生きることで守ることが出来るものと\n現実を浴びずに守ることが必要なもの",
+          "en": "Things that can only be protected by living strong,\nand things that must be sheltered from reality's glare."
+        },
+        {
+          "ja": "強く生きることが出来ないで打ちひしがれる者\n優しく生きることを現実に捨てた者と",
+          "en": "Those crushed because they cannot live strong,\nand those who cast away gentle living for reality's sake."
+        },
+        {
+          "ja": "守ることさえも出来ないで夢見る\n守ることせずに現実を遠ざけ\n夢の中　泳ぎ　エゴに振り回され\n独りよがりでも　現実に憧れ",
+          "en": "Dreaming while unable to protect a single thing,\npushing reality away without protecting anyone,\nswimming inside dreams, tossed about by ego—\nself-indulgent, yet still longing for reality."
+        },
+        {
+          "ja": "強いことを誇ること\nそれそのものの弱さ\n守ることができること\nそのものの偉大さ",
+          "en": "Boasting of being strong—\nthe sheer weakness of that very act.\nActually being able to protect—\nthe sheer greatness of that alone."
+        },
+        {
+          "ja": "役目　使命　そんなもの\n必要な社会　全部\n勝ちと負けが必要な\n社会に",
+          "en": "Roles, missions, all that sort of thing—\na society that demands them all,\na society that insists on\nwinners and losers."
+        },
+        {
+          "ja": "守ることさえも出来ないで夢見る\n守ることせずに現実を遠ざけ\n夢の中　泳ぎ　エゴに振り回され\n独りよがりでも　現実に憧れ",
+          "en": "Dreaming while unable to protect a single thing,\npushing reality away without protecting anyone,\nswimming inside dreams, tossed about by ego—\nself-indulgent, yet still longing for reality."
+        },
+        {
+          "ja": "私は小僧だとのたまうが\n夢見がちな弱さを呪うが\n私の中にあるエゴ全て\n私を創り出した全てに\n独りよがりな感謝　捧げて\n出来もしないことを携えて\nありもしない夢を携えて\n差し出がましい理想吐き出す",
+          "en": "They call me a naive greenhorn,\nand I curse my own daydreaming weakness,\nyet to every piece of ego inside me,\nto everything that brought me into being,\nI offer a self-indulgent gratitude—\ncarrying tasks I cannot even accomplish,\ncarrying dreams that do not even exist,\nspitting out my presumptuous ideals."
+        }
+      ]
+    },
+    {
+      "id": 28,
+      "catalogNo": "NG-028",
+      "slug": "the-bottom-of-the-air",
+      "titleJa": "空気の底",
+      "titleEn": "The Bottom of the Air",
+      "rawHeader": "重音テト (KASANE TETO) - 空気の底 (The Bottom of the Air) - 2024",
+      "edition": "2024",
+      "date": "2024-07-18",
+      "year": "2024",
+      "videoId": "-21zkJOP3jk",
+      "url": "https://www.youtube.com/watch?v=-21zkJOP3jk",
+      "vocalistJa": "重音テト",
+      "vocalistEn": "Kasane Teto",
+      "vocalistGroup": "teto",
+      "origLang": "ja",
+      "hasAuthorTranslation": false,
+      "themes": [
+        "society"
+      ],
+      "excerptJa": "吸い込んだ空気をただ吐けば / その空気誰かがまた吸い込む",
+      "excerptEn": "When you merely exhale the poisoned air you breathed in, / someone else breathes it in next",
+      "summaryJa": "「空気（同調圧力や社会の雰囲気）」の底に澱む悪意と憎しみの連鎖を描く社会批評。安直な正義感で悪党を叩く快楽と、吐き出した汚濁をまた誰かが吸い込む循環の恐ろしさを突く。",
+      "summaryEn": "In Japanese, 空気 ('air') also means social atmosphere or unspoken peer pressure. This song visualizes the toxic sediment swirling at 'the bottom of the air'—online outrage, scapegoating, and cheap righteousness—reminding us that whatever toxicity we exhale, someone else must inhale.",
+      "originalRaw": "空気の底に渦巻く思念は\n誰でも構わず引きずり落として\nかけがえのない澄んだ目を\nただ奪い去る\n\n反射を繰り返す内に膨らみ\n膨張続けて逃げ場も無くして\n無差別にその濁流を誰かに放つ\n\n何もかもを奪うその汚濁をみて\n人はただ憎しみだけ向けて蓋して\n\n誰でも構わない責任を\n汚れにまみれたら押し付けていく\n\n他人の不幸望む不幸さえ\n気づかぬ者には近づく者なく\n忍び寄る影払う気力は\n尽き果てて\n\n安直な正義の矢を煙たく\n思いながらただ現実曇らせ\n悪党やっつけ愉快だと\n仲間に落ちて\n\n何もかもを奪うその汚濁をみて\n人はただ憎しみだけ向けて蓋して\n\nキレイな理想だけのたまうが\n空気の底見ずに正義気取る\n吸い込んだ空気をただ吐けば\nその空気誰かがまた吸い込む",
+      "stanzas": [
+        {
+          "ja": "空気の底に渦巻く思念は\n誰でも構わず引きずり落として\nかけがえのない澄んだ目を\nただ奪い去る",
+          "en": "The thoughts swirling at the bottom of the air\ndrag down anyone without discrimination,\nstealing away\nirreplaceable, clear-sighted eyes."
+        },
+        {
+          "ja": "反射を繰り返す内に膨らみ\n膨張続けて逃げ場も無くして\n無差別にその濁流を誰かに放つ",
+          "en": "Swelling as they ricochet back and forth,\nexpanding relentlessly until no escape remains,\nunleashing that muddy torrent indiscriminately onto someone."
+        },
+        {
+          "ja": "何もかもを奪うその汚濁をみて\n人はただ憎しみだけ向けて蓋して",
+          "en": "Gazing at that filth that strips everything away,\npeople simply aim their hatred at it and slam a lid shut."
+        },
+        {
+          "ja": "誰でも構わない責任を\n汚れにまみれたら押し付けていく",
+          "en": "Shoving blame onto whoever happens to be there\nthe moment their own hands get stained."
+        },
+        {
+          "ja": "他人の不幸望む不幸さえ\n気づかぬ者には近づく者なく\n忍び寄る影払う気力は\n尽き果てて",
+          "en": "No one comes near those who don't even realize\nthe misfortune of wishing misfortune on others,\nwhile the strength to brush away\ncreeping shadows runs dry."
+        },
+        {
+          "ja": "安直な正義の矢を煙たく\n思いながらただ現実曇らせ\n悪党やっつけ愉快だと\n仲間に落ちて",
+          "en": "Finding cheap arrows of 'justice' suffocating,\nyet letting reality grow clouded all the same,\ncheering at beating down a 'villain'\nuntil you fall right into their ranks."
+        },
+        {
+          "ja": "何もかもを奪うその汚濁をみて\n人はただ憎しみだけ向けて蓋して",
+          "en": "Gazing at that filth that strips everything away,\npeople simply aim their hatred at it and slam a lid shut."
+        },
+        {
+          "ja": "キレイな理想だけのたまうが\n空気の底見ずに正義気取る\n吸い込んだ空気をただ吐けば\nその空気誰かがまた吸い込む",
+          "en": "Preaching only pristine ideals,\nposing as righteous without ever looking at the bottom of the air—\nif you merely breathe out the air you inhaled,\nsomeone else will breathe that very air right back in."
+        }
+      ]
+    },
+    {
+      "id": 29,
+      "catalogNo": "NG-029",
+      "slug": "mirror",
+      "titleJa": "ミラー",
+      "titleEn": "Mirror",
+      "rawHeader": "重音テト (KASANE TETO) - ミラー (Mirror) - 2024",
+      "edition": "2024",
+      "date": "2024-07-19",
+      "year": "2024",
+      "videoId": "kPhPRrzfVY4",
+      "url": "https://www.youtube.com/watch?v=kPhPRrzfVY4",
+      "vocalistJa": "重音テト",
+      "vocalistEn": "Kasane Teto",
+      "vocalistGroup": "teto",
+      "origLang": "ja",
+      "hasAuthorTranslation": false,
+      "themes": [
+        "society",
+        "consciousness"
+      ],
+      "excerptJa": "ミラー　あなたを映す / ミラー　あなたが映す / ミラー　未来は何か",
+      "excerptEn": "Mirror, reflecting you / Mirror, reflected by you / Mirror, what is the future?",
+      "summaryJa": "苦悩も攻撃も闇も光も増幅されながら跳ね返り続ける、太古からの「鏡（ミラー）」の連鎖。映される側と映す側が反転する構造を通じ、未来の姿を問いかける。",
+      "summaryEn": "A sleek, resonant meditation on reciprocity and feedback loops—where suffering, darkness, light, attack, reality, and fiction bounce endlessly back and forth between mirrors across human history.",
+      "originalRaw": "跳ね返された苦悩を再び跳ね返す\n増幅された闇を\n増幅された光を\nあなたはまた跳ね返す\n\nミラー　太古より続く\nミラー　未来は何か\n\n跳ね返された攻撃再び跳ね返す\n増幅された現実\n増幅された虚構を\nあなたはまた跳ね返す\n\nミラー　太古より続く\nミラー　あなたを映す\nミラー　あなたが映す\nミラー　未来は何か",
+      "stanzas": [
+        {
+          "ja": "跳ね返された苦悩を再び跳ね返す\n増幅された闇を\n増幅された光を\nあなたはまた跳ね返す",
+          "en": "Bouncing back once more the anguish bounced at you—\namplified darkness,\namplified light,\nyou rebound them all again."
+        },
+        {
+          "ja": "ミラー　太古より続く\nミラー　未来は何か",
+          "en": "Mirror, unbroken since ancient times.\nMirror, what is the future?"
+        },
+        {
+          "ja": "跳ね返された攻撃再び跳ね返す\n増幅された現実\n増幅された虚構を\nあなたはまた跳ね返す",
+          "en": "Bouncing back once more the blow bounced at you—\namplified reality,\namplified fiction,\nyou rebound them all again."
+        },
+        {
+          "ja": "ミラー　太古より続く\nミラー　あなたを映す\nミラー　あなたが映す\nミラー　未来は何か",
+          "en": "Mirror, unbroken since ancient times.\nMirror, reflecting you.\nMirror, what you reflect.\nMirror, what is the future?"
+        }
+      ]
+    },
+    {
+      "id": 30,
+      "catalogNo": "NG-030",
+      "slug": "the-starry-sky-and-the-eternal-soul",
+      "titleJa": "The Starry Sky and the Eternal Soul",
+      "titleEn": "The Starry Sky and the Eternal Soul",
+      "rawHeader": "重音テト (KASANE TETO English) - The Starry Sky and the Eternal Soul - 2024",
+      "edition": "2024",
+      "date": "2024-07-20",
+      "year": "2024",
+      "videoId": "RxjCRsVcxAo",
+      "url": "https://www.youtube.com/watch?v=RxjCRsVcxAo",
+      "vocalistJa": "重音テト English",
+      "vocalistEn": "Kasane Teto (English)",
+      "vocalistGroup": "teto",
+      "origLang": "en",
+      "hasAuthorTranslation": false,
+      "themes": [
+        "memory",
+        "cosmos"
+      ],
+      "excerptJa": "移りゆく時代の中で / 変わらないものを抱きしめ / 次の世代へと渡したい",
+      "excerptEn": "In the middle of changing times / Hold on to the things that do not change / And pass it on to the next generation",
+      "summaryJa": "重音テト Englishによる英語オリジナル楽曲。時代は移ろえど星空と人間の本質は変わらないという静かな確信と、変わらぬものを次世代へ手渡したいという願いをシンプルに歌い上げる。",
+      "summaryEn": "An original English-language piece sung by Kasane Teto English. Simple, timeless, and earnest: eras shift, yet the starry sky and human nature endure—and the speaker wishes to hand down what does not change.",
+      "originalRaw": "Ah... Times change but the starry sky never changes\nAh... Times change but people never change\n\nIn the middle of changing times\nHold on to the things that do not change\nAnd pass it on to the next generation\nI want to be that kind of person",
+      "stanzas": [
+        {
+          "ja": "ああ…時代は変われど、星空は決して変わらない\nああ…時代は変われど、人は決して変わらない",
+          "en": "Ah... Times change but the starry sky never changes\nAh... Times change but people never change"
+        },
+        {
+          "ja": "移りゆく時代の中で\n変わらないものを抱きしめて\nそれを次の世代へと受け継いでいく\nそんな人間でありたい",
+          "en": "In the middle of changing times\nHold on to the things that do not change\nAnd pass it on to the next generation\nI want to be that kind of person"
+        }
+      ]
+    },
+    {
+      "id": 31,
+      "catalogNo": "NG-031",
+      "slug": "twisting-the-present",
+      "titleJa": "今を捻じ曲げること",
+      "titleEn": "Twisting the Present",
+      "rawHeader": "重音テト (KASANE TETO) - 今を捻じ曲げること (Twisting the Present) - 2024",
+      "edition": "2024",
+      "date": "2024-07-21",
+      "year": "2024",
+      "videoId": "67jL1GzY1Xo",
+      "url": "https://www.youtube.com/watch?v=67jL1GzY1Xo",
+      "vocalistJa": "重音テト",
+      "vocalistEn": "Kasane Teto",
+      "vocalistGroup": "teto",
+      "origLang": "ja",
+      "hasAuthorTranslation": false,
+      "themes": [
+        "cosmos",
+        "consciousness",
+        "resilience"
+      ],
+      "excerptJa": "くだらない事と / 神は笑うだろう / それでも現実を捻じ曲げ / 僅かにでも変えてゆく自分を夢見て",
+      "excerptEn": "God will probably laugh and call it foolish— / even so, dreaming of a self that twists reality / and alters the returning present by even a fraction",
+      "summaryJa": "厳密な決定論への反逆を描いた哲学的ロック／思索曲。歩くことすら自分の所以ではないのかと因果を遡り、神に笑われようとも確定された今を僅かに捻じ曲げる足掻きを夢見る。",
+      "summaryEn": "A fierce confrontation with hard determinism. Tracing every step we walk back through infinite causality, the speaker acknowledges that both past and future may be fixed—yet still curses fate and dreams of bending the present by even a hair's breadth.",
+      "originalRaw": "今在ること\nただ在ること\n今すること\nただすること\n\nその因果遡る時\n君は何を見るか？\n\n今の君遡る時\n君は何を見るか？\n\n今歩けば君は歩く\nそれは君が所以なのか？\n\nただ歩くことさえ\n全て君が所以なのか？\n\nただ走ることさえ\n全て君が所以なのか？\n\n君を創るもの\nそれを問い続けて\n行き着く先は君自身か？\n\n君を創り出すこの世界の起源\nその運命さえも疑い\n\n繰り返せば君は君へ\n再びまた帰る時へ\n\n後悔は無駄なことだと\n確定された世に\n確定された過去と未来に\nバカにされたい\n\n気づくことと\n気づかぬこと\nあなた自身\n私自身\n\n決められた世界を呪い\n足掻いてみせようと\n決められた自分を呪い\n運命を歪める\n\nくだらない事と\n神は笑うだろう\nそれでも現実を捻じ曲げ\n再び来る今\nそれを僅かにでも\n変えてゆく自分を夢見て",
+      "stanzas": [
+        {
+          "ja": "今在ること\nただ在ること\n今すること\nただすること",
+          "en": "Being here now,\nsimply being.\nDoing now,\nsimply doing."
+        },
+        {
+          "ja": "その因果遡る時\n君は何を見るか？",
+          "en": "When you trace that chain of cause and effect backward,\nwhat do you see?"
+        },
+        {
+          "ja": "今の君遡る時\n君は何を見るか？",
+          "en": "When you trace who you are today backward,\nwhat do you see?"
+        },
+        {
+          "ja": "今歩けば君は歩く\nそれは君が所以なのか？",
+          "en": "If you walk right now, you walk—\nbut are you really the reason why?"
+        },
+        {
+          "ja": "ただ歩くことさえ\n全て君が所以なのか？",
+          "en": "Even the simple act of walking—\ndoes it truly originate in you?"
+        },
+        {
+          "ja": "ただ走ることさえ\n全て君が所以なのか？",
+          "en": "Even the simple act of running—\ndoes it truly originate in you?"
+        },
+        {
+          "ja": "君を創るもの\nそれを問い続けて\n行き着く先は君自身か？",
+          "en": "Asking relentlessly\nwhat it is that creates you—\nis what waits at the end really yourself?"
+        },
+        {
+          "ja": "君を創り出すこの世界の起源\nその運命さえも疑い",
+          "en": "Doubting the origin of the world that builds you,\ndoubting even that very destiny—"
+        },
+        {
+          "ja": "繰り返せば君は君へ\n再びまた帰る時へ",
+          "en": "Through endless repetition, you return to yourself,\nto the hour when everything cycles back again."
+        },
+        {
+          "ja": "後悔は無駄なことだと\n確定された世に\n確定された過去と未来に\nバカにされたい",
+          "en": "Told that regret is pointless,\nI want to be mocked by this predetermined world,\nmocked by a fixed past and a fixed future."
+        },
+        {
+          "ja": "気づくことと\n気づかぬこと\nあなた自身\n私自身",
+          "en": "What is noticed,\nand what goes unnoticed—\nyourself,\nmyself."
+        },
+        {
+          "ja": "決められた世界を呪い\n足掻いてみせようと\n決められた自分を呪い\n運命を歪める",
+          "en": "Cursing this predetermined world,\ndetermined to struggle anyway;\ncursing this predetermined self,\nbending destiny out of shape."
+        },
+        {
+          "ja": "くだらない事と\n神は笑うだろう\nそれでも現実を捻じ曲げ\n再び来る今\nそれを僅かにでも\n変えてゆく自分を夢見て",
+          "en": "God will surely laugh\nand call it trivial nonsense;\nyet even so, twisting reality,\nI dream of a self that alters\nthe returning present\nby even the tiniest degree."
+        }
+      ]
+    },
+    {
+      "id": 32,
+      "catalogNo": "NG-032",
+      "slug": "memory-hierarchy",
+      "titleJa": "記憶の階層",
+      "titleEn": "Memory Hierarchy",
+      "rawHeader": "重音テト (KASANE TETO) - 記憶の階層 (Memory Hierarchy) - 2024",
+      "edition": "2024",
+      "date": "2024-07-23",
+      "year": "2024",
+      "videoId": "KodYaH68clI",
+      "url": "https://www.youtube.com/watch?v=KodYaH68clI",
+      "vocalistJa": "重音テト",
+      "vocalistEn": "Kasane Teto",
+      "vocalistGroup": "teto",
+      "origLang": "ja",
+      "hasAuthorTranslation": false,
+      "themes": [
+        "memory",
+        "digital",
+        "consciousness"
+      ],
+      "excerptJa": "思い出せない記憶が / 思い出せなくした / 他の多くの記憶が / 私を私にした",
+      "excerptEn": "The memories I cannot recall / and the many other memories they buried— / those are what made me who I am",
+      "summaryJa": "計算機アーキテクチャの用語「記憶階層」に人間の記憶の重層性を重ねた一曲。想起を妨げたり思考を鈍らせたりする無数の「思い出せない記憶」こそが、現在の私を形づくっているという逆説を描く。",
+      "summaryEn": "Borrows the computer-architecture term 'Memory Hierarchy' (cache, RAM, storage) to reflect on human recollection. Ironically, the more memory drawers we accumulate, the slower and duller we become—yet both recalled and forgotten memories silently build who we are.",
+      "originalRaw": "思い出せない記憶を\n思い出そうとする\nそしてその記憶は強くなり\n私を私にする\n\n思い出したくないこと\n忘れたいこと\n思い出せないこと\n重要でないこと\n\n思い出したいこと\nそれが私を邪魔する\nそれでも思い出したい\n大切なもの\n\n思い出せない記憶が\n思い出せなくした\n他の多くの記憶が\n私を私にした\n\n思い出したいこと\n忘れたくないこと\n大切なこと\n重要なこと\n\n記憶の引き出しが\n多くなるほどに\n私を鈍らせる\nそれでも大切なもの",
+      "stanzas": [
+        {
+          "ja": "思い出せない記憶を\n思い出そうとする\nそしてその記憶は強くなり\n私を私にする",
+          "en": "Trying to recall\na memory I cannot bring back—\nand in that struggle, the memory grows stronger\nand makes me who I am."
+        },
+        {
+          "ja": "思い出したくないこと\n忘れたいこと\n思い出せないこと\n重要でないこと",
+          "en": "Things I don't want to remember,\nthings I wish to forget,\nthings I cannot recall,\nthings that don't matter."
+        },
+        {
+          "ja": "思い出したいこと\nそれが私を邪魔する\nそれでも思い出したい\n大切なもの",
+          "en": "The things I long to remember—\nthey get in my way,\nyet I still want to remember them,\nthose precious things."
+        },
+        {
+          "ja": "思い出せない記憶が\n思い出せなくした\n他の多くの記憶が\n私を私にした",
+          "en": "The unrecallable memories,\nand all the countless other memories\nthey pushed beyond reach—\nthey are what made me who I am."
+        },
+        {
+          "ja": "思い出したいこと\n忘れたくないこと\n大切なこと\n重要なこと",
+          "en": "Things I want to remember,\nthings I never want to forget,\nprecious things,\nvital things."
+        },
+        {
+          "ja": "記憶の引き出しが\n多くなるほどに\n私を鈍らせる\nそれでも大切なもの",
+          "en": "The more drawers of memory\npile up inside me,\nthe duller and slower they make me—\nyet they remain precious all the same."
+        }
+      ]
+    },
+    {
+      "id": 33,
+      "catalogNo": "NG-033",
+      "slug": "falling-on-your-futureness",
+      "titleJa": "Falling on your futureness",
+      "titleEn": "Falling on your futureness",
+      "rawHeader": "重音テト (KASANE TETO English) - Falling on your futureness - Remake 2024",
+      "edition": "Remake 2024",
+      "date": "2024-07-24",
+      "year": "2024",
+      "videoId": "MK4a9akgAYY",
+      "url": "https://www.youtube.com/watch?v=MK4a9akgAYY",
+      "vocalistJa": "重音テト English",
+      "vocalistEn": "Kasane Teto (English)",
+      "vocalistGroup": "teto",
+      "origLang": "en",
+      "hasAuthorTranslation": false,
+      "themes": [
+        "consciousness",
+        "cosmos"
+      ],
+      "excerptJa": "人生は時に辛い / だから映画館で映画を観るように楽しめばいい",
+      "excerptEn": "So, we should enjoy life like you see a movie in a theater. / If your will does not exist, your emotion is only to be.",
+      "summaryJa": "英語オリジナル楽曲。#1「随伴現象説」と深く呼応し、自由意志が存在せず脳と経験に導かれる世界であっても、映画館で映画を観るように人生と感情そのものを味わえばよいと語る。",
+      "summaryEn": "An English-original philosophical track closely linked to #1 ('Epiphenomenalism'). It reframes determinism not as despair, but as liberation: if our choices and tastes are shaped by nature and experience, we can watch life's unfolding like a film in a theater.",
+      "originalRaw": "We have lived without noticing that we are controlled by nature.\nWe can enjoy anything.\nBut life is sometimes hard.\nSo, we should enjoy life like you see a movie in a theater.\nWhat you can't is nothing in the range of your brain.\n\nFeeling on ...the fate in this world is\nfeeling on ... the eternity.\nFalling on ... your futureness is\nhandling of ... your brain.\n\nIf all your choice has been decided,\nyou are in this narrow and steep world.\nIf your will does not exist,\nyour emotion is only to be.\nHow you solve the difficult problem is decided by your experience.\nThere is accounting for taste.\n\nFeeling on ...the fate in this world is\nfeeling on ... the eternity.\nFalling on ... your futureness is\nhandling of ... your brain.",
+      "stanzas": [
+        {
+          "ja": "私たちは自然に操られていることに気づかずに生きてきた。\n私たちは何でも楽しめる。\nけれど人生は時に厳しい。\nだから映画館で映画を観るように、人生を楽しむべきなんだ。\nできないことは、君の脳の範囲には存在しないのだから。",
+          "en": "We have lived without noticing that we are controlled by nature.\nWe can enjoy anything.\nBut life is sometimes hard.\nSo, we should enjoy life like you see a movie in a theater.\nWhat you can't is nothing in the range of your brain."
+        },
+        {
+          "ja": "この世界の運命を感じることは…\n永遠を感じること。\n君の未来性へ堕ちていくことは…\n君の脳のさばき方次第。",
+          "en": "Feeling on ...the fate in this world is\nfeeling on ... the eternity.\nFalling on ... your futureness is\nhandling of ... your brain."
+        },
+        {
+          "ja": "もし君の選択がすべて決まっていたとしても、\n君はこの狭く険しい世界に立っている。\nもし君の意志が存在しないのなら、\n君の感情はただ在るだけのもの。\n難題をどう解くかは君の経験が決める。\n好みにもちゃんと理由がある。",
+          "en": "If all your choice has been decided,\nyou are in this narrow and steep world.\nIf your will does not exist,\nyour emotion is only to be.\nHow you solve the difficult problem is decided by your experience.\nThere is accounting for taste."
+        },
+        {
+          "ja": "この世界の運命を感じることは…\n永遠を感じること。\n君の未来性へ堕ちていくことは…\n君の脳のさばき方次第。",
+          "en": "Feeling on ...the fate in this world is\nfeeling on ... the eternity.\nFalling on ... your futureness is\nhandling of ... your brain."
+        }
+      ]
+    },
+    {
+      "id": 34,
+      "catalogNo": "NG-034",
+      "slug": "to-you-the-immeasurable",
+      "titleJa": "計り知れない君へ",
+      "titleEn": "To You, the Immeasurable",
+      "rawHeader": "重音テト (KASANE TETO) - 計り知れない君へ (To You, the Immeasurable) - 2024",
+      "edition": "2024",
+      "date": "2024-07-30",
+      "year": "2024",
+      "videoId": "5quuc3RMt6U",
+      "url": "https://www.youtube.com/watch?v=5quuc3RMt6U",
+      "vocalistJa": "重音テト",
+      "vocalistEn": "Kasane Teto",
+      "vocalistGroup": "teto",
+      "origLang": "ja",
+      "hasAuthorTranslation": false,
+      "themes": [
+        "digital",
+        "society"
+      ],
+      "excerptJa": "特徴だけ抜き出しまとめて / ベクトルにしまう / 統計された美しさに",
+      "excerptEn": "Extracting only features and packing them / into a vector— / against statistically averaged beauty",
+      "summaryJa": "特徴抽出・ベクトル化・最頻値といった機械学習の語彙で「統計された美しさ」の時代を批評する。切り捨てられた外れ値こそが混沌の世を彩る個性として浮上していく様を描く。",
+      "summaryEn": "A razor-sharp reflection on machine learning, embedding vectors, and algorithmic taste. When systems extract features into vectors and optimize for the mode (最頻の趣向), irreplaceable outliers get discarded—creating a backlash against 'statistically computed beauty' in favor of chaotic individuality.",
+      "originalRaw": "貼り付けられた情報を\n結びつけ束ねて積み重ね\n特徴だけ抜き出しまとめて\nベクトルにしまう\n\n最頻の趣向を選りすぐれば\n誰もが好むものを\n埋没させていく\n\nただひとつのものを\n作り上げる\nその過程に捨てられた\nかけがえのないもの\n\n価値を逆転させていく\n統計された美しさに\n憎しみさえ抱く者そして\n浮き上がる者\n\nありきたりなものを\n忌み嫌えば\n必然の美しさ\nその価値は薄れて\n面白い個性を\n浮き上がらせ\n混沌の世の中を\n彩る君を持て",
+      "stanzas": [
+        {
+          "ja": "貼り付けられた情報を\n結びつけ束ねて積み重ね\n特徴だけ抜き出しまとめて\nベクトルにしまう",
+          "en": "Linking, bundling, and stacking\nevery pasted scrap of data,\nextracting only the features, summarizing them,\nand tucking them away inside a vector."
+        },
+        {
+          "ja": "最頻の趣向を選りすぐれば\n誰もが好むものを\n埋没させていく",
+          "en": "Cherry-picking the most frequent tastes\nburies alive\nthe very things everyone once loved."
+        },
+        {
+          "ja": "ただひとつのものを\n作り上げる\nその過程に捨てられた\nかけがえのないもの",
+          "en": "In the process of forging\na single optimized output,\nirreplaceable things\nwere cast aside."
+        },
+        {
+          "ja": "価値を逆転させていく\n統計された美しさに\n憎しみさえ抱く者そして\n浮き上がる者",
+          "en": "Inverting every value—\nthose who come to feel even hatred\ntoward statistically averaged beauty,\nand those who rise out from the margins."
+        },
+        {
+          "ja": "ありきたりなものを\n忌み嫌えば\n必然の美しさ\nその価値は薄れて\n面白い個性を\n浮き上がらせ\n混沌の世の中を\n彩る君を持て",
+          "en": "When the commonplace is despised,\nthe worth of inevitable, predictable beauty\nfades thin—\nletting fascinating individuality surface;\nkeep hold of the you who brings color\nto this chaotic world."
+        }
+      ]
+    },
+    {
+      "id": 35,
+      "catalogNo": "NG-035",
+      "slug": "all-that-has-been",
+      "titleJa": "ALL THAT HAS BEEN",
+      "titleEn": "ALL THAT HAS BEEN",
+      "rawHeader": "重音テト (KASANE TETO English) - ALL THAT HAS BEEN - 2024",
+      "edition": "2024",
+      "date": "2024-07-30",
+      "year": "2024",
+      "videoId": "rBqXoITij3k",
+      "url": "https://www.youtube.com/watch?v=rBqXoITij3k",
+      "vocalistJa": "重音テト English",
+      "vocalistEn": "Kasane Teto (English)",
+      "vocalistGroup": "teto",
+      "origLang": "en",
+      "hasAuthorTranslation": false,
+      "themes": [
+        "memory",
+        "consciousness"
+      ],
+      "excerptJa": "たとえこの歌を思い出せなくても / 君を創り上げたすべてが、今の君自身",
+      "excerptEn": "You are everything that has made you who you are. / Even if you can't remember this song, All for you is you for all.",
+      "summaryJa": "英語オリジナル曲。記憶からこぼれ落ちた過去や、やがて忘れてしまうこの歌さえも、確かにあなたに繋がり、あなたを形づくっているという静かな肯定。",
+      "summaryEn": "A warm, resonant English original about invisible continuity. Even forgotten moments—and even this very song once forgotten—remain woven into the totality of who you have become.",
+      "originalRaw": "Do you remember what you've been?\nCan you remember what you've done?\nEven if you don't remember that,\nall for you is you for all.\n\nYou are everything that has made you who you are.\n\nEven if I can't recognize who you are,\nyou are connected with this song.\nEven if you can't remember this song,\nAll for you is you for all.\n\nYou are everything that has made you who you are.",
+      "stanzas": [
+        {
+          "ja": "自分が何者だったか覚えている？\n自分が何をしてきたか思い出せる？\nたとえ覚えていなくても\n君のためのすべては、すべてのための君。",
+          "en": "Do you remember what you've been?\nCan you remember what you've done?\nEven if you don't remember that,\nall for you is you for all."
+        },
+        {
+          "ja": "今の君を創り上げたすべてが、君自身なのだから。",
+          "en": "You are everything that has made you who you are."
+        },
+        {
+          "ja": "たとえ私が君を見分けられなくても\n君はこの歌と繋がっている。\nたとえ君がこの歌を思い出せなくても\n君のためのすべては、すべてのための君。",
+          "en": "Even if I can't recognize who you are,\nyou are connected with this song.\nEven if you can't remember this song,\nAll for you is you for all."
+        },
+        {
+          "ja": "今の君を創り上げたすべてが、君自身なのだから。",
+          "en": "You are everything that has made you who you are."
+        }
+      ]
+    },
+    {
+      "id": 36,
+      "catalogNo": "NG-036",
+      "slug": "stop-sns",
+      "titleJa": "SNSをやめろ",
+      "titleEn": "Stop SNS",
+      "rawHeader": "重音テト (KASANE TETO) - SNSをやめろ (Stop SNS) - 2024",
+      "edition": "2024",
+      "date": "2024-08-01",
+      "year": "2024",
+      "videoId": "DWv6i2lETCw",
+      "url": "https://www.youtube.com/watch?v=DWv6i2lETCw",
+      "vocalistJa": "重音テト",
+      "vocalistEn": "Kasane Teto",
+      "vocalistGroup": "teto",
+      "origLang": "ja",
+      "hasAuthorTranslation": false,
+      "themes": [
+        "society",
+        "digital",
+        "resilience"
+      ],
+      "excerptJa": "何もできない自分で / 何が悪いのか / くだらない現実もどきを捨てて",
+      "excerptEn": "What's wrong with a self that can do nothing? / Throw away that pathetic imitation of reality",
+      "summaryJa": "SNS（虚構の鏡・浮かぶ油に映る世界）を痛快に切り捨てる直球のアンチSNS賛歌。「何もできない自分で何が悪いのか」と宣言し、虚栄の海から抜け出して本当の現実を取り戻そうと鼓舞する。",
+      "summaryEn": "A cathartic, blunt anthem against social media ('SNS' in Japanese). Comparing social feeds to 'a world reflected in oil slicks' and 'a sea of vanity', it frees listeners from comparative misery: 'What's wrong with accomplishing nothing?'",
+      "originalRaw": "虚構の鏡に映るものを\n自分自身だと思い込み\n比べられた幸せ\n信じて生きる\n\n浮かぶ油に映る世界\nそれが全てだと思い込み\n石を投げて落ち着く\nそれで満足か\n\n何もできない自分で\n何が悪いのか\n何も成せない自分で\n何が悪いのか\n\n虚構の世界全てを\nバカにしていけ\n表面上の人格を\n消し去れ\n\n虚構に生きる全てを\nバカにしていけ\n虚栄の海に泳ぐ\n馬鹿者たち\n\n飾り立てる物が無いと\n自信を持てない病に\n罹る前に抜け出す\n勇気振り絞れ\n\n虚構の世界で\n君を笑う\n有象無象の者たち\n転がる石は気にせず\n君の道を歩め\n\n何もできない自分で\n何が悪いのか\n何も成せない自分で\n何が悪いのか\n\n現実に生きることは\nどんなことか\nくだらない現実もどきを捨てて\n本当の自分取り戻す為にも\nくだらないそれを\n消し去ろう",
+      "stanzas": [
+        {
+          "ja": "虚構の鏡に映るものを\n自分自身だと思い込み\n比べられた幸せ\n信じて生きる",
+          "en": "Mistaking what shines in a mirror of fiction\nfor your real self,\nliving on while believing\nin happiness measured by comparison."
+        },
+        {
+          "ja": "浮かぶ油に映る世界\nそれが全てだと思い込み\n石を投げて落ち着く\nそれで満足か",
+          "en": "Convinced that a world reflected in floating oil\nis the entirety of existence,\ncalming yourself by throwing stones—\nare you really satisfied with that?"
+        },
+        {
+          "ja": "何もできない自分で\n何が悪いのか\n何も成せない自分で\n何が悪いのか",
+          "en": "What is wrong with a self\nthat can do nothing?\nWhat is wrong with a self\nthat accomplishes nothing?"
+        },
+        {
+          "ja": "虚構の世界全てを\nバカにしていけ\n表面上の人格を\n消し去れ",
+          "en": "Go ahead and laugh at\nthe whole fabricated world—\nerase that paper-thin\nsurface persona."
+        },
+        {
+          "ja": "虚構に生きる全てを\nバカにしていけ\n虚栄の海に泳ぐ\n馬鹿者たち",
+          "en": "Go ahead and laugh at\neveryone living inside fiction—\nfools swimming endlessly\nin a sea of vanity."
+        },
+        {
+          "ja": "飾り立てる物が無いと\n自信を持てない病に\n罹る前に抜け出す\n勇気振り絞れ",
+          "en": "Before you catch the sickness\nof needing ornaments just to feel self-worth,\nmuster the courage\nto break free."
+        },
+        {
+          "ja": "虚構の世界で\n君を笑う\n有象無象の者たち\n転がる石は気にせず\n君の道を歩め",
+          "en": "The faceless rabble\nlaughing at you inside a world of fiction—\npay no mind to rolling stones,\nand walk your own road."
+        },
+        {
+          "ja": "何もできない自分で\n何が悪いのか\n何も成せない自分で\n何が悪いのか",
+          "en": "What is wrong with a self\nthat can do nothing?\nWhat is wrong with a self\nthat accomplishes nothing?"
+        },
+        {
+          "ja": "現実に生きることは\nどんなことか\nくだらない現実もどきを捨てて\n本当の自分取り戻す為にも\nくだらないそれを\n消し去ろう",
+          "en": "What does it mean\nto truly live in reality?\nCast aside that worthless knockoff of reality,\nand to reclaim your genuine self,\nlet's erase that nonsense for good."
+        }
+      ]
+    },
+    {
+      "id": 37,
+      "catalogNo": "NG-037",
+      "slug": "through-billions-of-lives",
+      "titleJa": "何億もの命を経て",
+      "titleEn": "Through Billions of Lives",
+      "rawHeader": "重音テト (KASANE TETO) - 何億もの命を経て (Through Billions of Lives) - 2024",
+      "edition": "2024",
+      "date": "2024-08-03",
+      "year": "2024",
+      "videoId": "2lrNYH6Wtk4",
+      "url": "https://www.youtube.com/watch?v=2lrNYH6Wtk4",
+      "vocalistJa": "重音テト",
+      "vocalistEn": "Kasane Teto",
+      "vocalistGroup": "teto",
+      "origLang": "ja",
+      "hasAuthorTranslation": false,
+      "themes": [
+        "memory",
+        "resilience"
+      ],
+      "excerptJa": "人はただ伝えることで / 死を迎えながら / それぞれの死を超えることが出来る",
+      "excerptEn": "Simply by passing things on, / even as humans meet death, / they can transcend each individual death",
+      "summaryJa": "数え切れぬ死と今を積み重ねてきた人類の連なりを静かに称える楽曲。「伝えること」によって個を保ったまま己と死を超えることができるという、表現者としての信念が宿る。",
+      "summaryEn": "A solemn tribute to human inheritance and communication. No one can know every countless life or death, yet by passing on words, culture, and care (伝える), humanity transcends individual mortality while preserving individuality.",
+      "originalRaw": "人は数えることさえ出来ない死を\n迎えながら\nそれぞれの死を\n全て知ることは出来ない\n\n人はただ伝えることで\n死を迎えながら\nそれぞれの死を\n超えることが出来る\n\n何億もの命を経て\n何億もの命を渡して\nそして今あるもの\nそれを大事にしたい\n\n人は数えることも出来ない今を\n迎えながら\nそれぞれの今を\n全て知ることは出来ない\n\n人はただ伝えることで\n個を保ちながら\n自分自身を\n超えることが出来る\n\n何億もの命を経て\n何億もの命を渡して\nそして今あるもの\nそれを大事にしたい",
+      "stanzas": [
+        {
+          "ja": "人は数えることさえ出来ない死を\n迎えながら\nそれぞれの死を\n全て知ることは出来ない",
+          "en": "Humanity meets deaths\ntoo numerous even to count,\nyet we can never know\nevery single one of those deaths."
+        },
+        {
+          "ja": "人はただ伝えることで\n死を迎えながら\nそれぞれの死を\n超えることが出来る",
+          "en": "Yet simply by passing things on,\neven while meeting death,\nhumanity can transcend\neach individual death."
+        },
+        {
+          "ja": "何億もの命を経て\n何億もの命を渡して\nそして今あるもの\nそれを大事にしたい",
+          "en": "Passing through billions of lives,\nhanding onward billions of lives—\nwhat exists right here today,\nI want to hold it dear."
+        },
+        {
+          "ja": "人は数えることも出来ない今を\n迎えながら\nそれぞれの今を\n全て知ることは出来ない",
+          "en": "Humanity meets present moments\ntoo numerous even to count,\nyet we can never know\nevery single one of those moments."
+        },
+        {
+          "ja": "人はただ伝えることで\n個を保ちながら\n自分自身を\n超えることが出来る",
+          "en": "Yet simply by passing things on,\nwhile keeping the individual self intact,\nhumanity can transcend\nitself."
+        },
+        {
+          "ja": "何億もの命を経て\n何億もの命を渡して\nそして今あるもの\nそれを大事にしたい",
+          "en": "Passing through billions of lives,\nhanding onward billions of lives—\nwhat exists right here today,\nI want to hold it dear."
+        }
+      ]
+    },
+    {
+      "id": 38,
+      "catalogNo": "NG-038",
+      "slug": "torokko-to-the-future",
+      "titleJa": "未来へのトロッコ",
+      "titleEn": "Torokko to the Future",
+      "rawHeader": "重音テト (KASANE TETO) - 未来へのトロッコ (Torokko to the Future) - 2024",
+      "edition": "2024",
+      "date": "2024-08-06",
+      "year": "2024",
+      "videoId": "kz1HLo71wqk",
+      "url": "https://www.youtube.com/watch?v=kz1HLo71wqk",
+      "vocalistJa": "重音テト",
+      "vocalistEn": "Kasane Teto",
+      "vocalistGroup": "teto",
+      "origLang": "ja",
+      "hasAuthorTranslation": false,
+      "themes": [
+        "resilience",
+        "society"
+      ],
+      "excerptJa": "たとえこの先に絶望が待ち受けようと / 私はこの道を選ぶ / そんなエゴを持って",
+      "excerptEn": "Even if despair awaits ahead, / I choose this track— / owning that ego",
+      "summaryJa": "倫理学の「トロッコ問題」をモチーフに、大勢の待つレールではなく「大切な人」の待つただ一つの進路を選ぶ決意を歌う。他人に笑われても自らのエゴと決断に責任を持つことを「大人になること」と定義する。",
+      "summaryEn": "Evokes the famous ethical 'trolley problem' (トロッコ問題). Facing branching rails where a crowd waits on one side and a single loved one on the other, the speaker rejects pure utilitarianism and owns a deeply personal choice—defining adulthood as taking full responsibility for one's own ego and decision.",
+      "originalRaw": "このトロッコに乗って\nこのレールに乗って\n行く先はいくつにも分かれ\nあちらでは大勢の人が待つ\n\nそれでも行く先は\nただひとつ\nそのひとつの行先に\n大切な人が待つ\n\nこんな決断を\n人は笑うだろう\nそれでも私は\n大人になりたい\nこの決断に\n責任を持ち\n大人になりたいと願う\n\nこのトロッコに乗って\nこのレールに乗って\n行く先はもう決めた\nそれでも…\nたとえこの先に\n絶望が待ち受けようと\n私はこの道を選ぶ\nそんなエゴを持って\n\nこんな決断を\n人は笑うだろう\nそれでも私は\n大人になりたい\nこの決断に\n責任を持ち\n大人になりたいと願う",
+      "stanzas": [
+        {
+          "ja": "このトロッコに乗って\nこのレールに乗って\n行く先はいくつにも分かれ\nあちらでは大勢の人が待つ",
+          "en": "Riding aboard this trolley,\nriding along these rails,\nthe tracks branch in many directions,\nand over that way a great crowd waits."
+        },
+        {
+          "ja": "それでも行く先は\nただひとつ\nそのひとつの行先に\n大切な人が待つ",
+          "en": "Even so, my destination\nis only one—\nat the end of that single track,\nsomeone precious to me is waiting."
+        },
+        {
+          "ja": "こんな決断を\n人は笑うだろう\nそれでも私は\n大人になりたい\nこの決断に\n責任を持ち\n大人になりたいと願う",
+          "en": "People will surely laugh\nat a decision like this;\nyet even so,\nI want to become an adult—\nto take responsibility\nfor this decision,\nand grow into an adult."
+        },
+        {
+          "ja": "このトロッコに乗って\nこのレールに乗って\n行く先はもう決めた\nそれでも…\nたとえこの先に\n絶望が待ち受けようと\n私はこの道を選ぶ\nそんなエゴを持って",
+          "en": "Riding aboard this trolley,\nriding along these rails,\nmy course is already decided.\nAnd yet...\neven if despair lies waiting ahead,\nI choose this road,\nwith that ego in my hands."
+        },
+        {
+          "ja": "こんな決断を\n人は笑うだろう\nそれでも私は\n大人になりたい\nこの決断に\n責任を持ち\n大人になりたいと願う",
+          "en": "People will surely laugh\nat a decision like this;\nyet even so,\nI want to become an adult—\nto take responsibility\nfor this decision,\nand grow into an adult."
+        }
+      ]
+    },
+    {
+      "id": 39,
+      "catalogNo": "NG-039",
+      "slug": "summer-and-nostalgia",
+      "titleJa": "夏と郷愁",
+      "titleEn": "Summer and Nostalgia",
+      "rawHeader": "重音テト (KASANE TETO) - 夏と郷愁 (Summer and Nostalgia) - Remaster 2024",
+      "edition": "Remaster 2024",
+      "date": "2024-08-07",
+      "year": "2024",
+      "videoId": "8h_Sb88gfW4",
+      "url": "https://www.youtube.com/watch?v=8h_Sb88gfW4",
+      "vocalistJa": "重音テト",
+      "vocalistEn": "Kasane Teto",
+      "vocalistGroup": "teto",
+      "origLang": "ja",
+      "hasAuthorTranslation": false,
+      "themes": [
+        "memory",
+        "resilience"
+      ],
+      "excerptJa": "楽しい日々を希望に満ちた日を / 思い出しては前が見えなくなる",
+      "excerptEn": "Recalling joyful days, days brimming with hope— / it blinds my view of the road ahead",
+      "summaryJa": "新天地での暮らしの中、希望に満ちた過去を思い出して前が見えなくなる郷愁の痛み。忘れようともがくほど苦しくなる夏のさなか、終わる季節までただ「今」を生き抜こうとする。",
+      "summaryEn": "A poignant portrait of nostalgia as both comfort and obstacle. After moving somewhere new, happy memories of the past return so vividly that they cloud the present; struggling to forget only hurts more, so the speaker resolves simply to live out this passing summer.",
+      "originalRaw": "Ah新しい希望抱き懐かしむ\nAhこの夏はやがて過ぎてゆく\n\n昔のことを思い出す自分に\n今ただ生きて暮らしていくために\n余計なことを思い出さないため\n今ただ生きることに尽くすために\n\n忘れようと　もがいて\n余計に苦しく　生き抜け\nこの夏もいずれ終わる\nただそれまでには\n今を生きたい\n\nAh新しい希望抱き移り住む\nAhここにも慣れたと思う今\n\n昔のことを思い出してしまう\n今ただ生きるそれには邪魔なほど\n楽しい日々を希望に満ちた日を\n思い出しては前が見えなくなる\n\n忘れようと　もがいて\n余計に苦しく　生き抜け\nこの夏もいずれ終わる\nただそれまでには\n今を生きたい",
+      "stanzas": [
+        {
+          "ja": "Ah新しい希望抱き懐かしむ\nAhこの夏はやがて過ぎてゆく",
+          "en": "Ah, embracing new hope while aching with nostalgia.\nAh, this summer too will soon slip away."
+        },
+        {
+          "ja": "昔のことを思い出す自分に\n今ただ生きて暮らしていくために\n余計なことを思い出さないため\n今ただ生きることに尽くすために",
+          "en": "To myself, who keeps drifting back to old memories:\njust to keep living and getting by today,\nto stop recalling things that only weigh me down,\nto devote myself simply to living right now—"
+        },
+        {
+          "ja": "忘れようと　もがいて\n余計に苦しく　生き抜け\nこの夏もいずれ終わる\nただそれまでには\n今を生きたい",
+          "en": "Struggling to forget,\nhurting even worse, survive through it all—\nthis summer too will end before long;\nuntil it does,\nI only want to live in the now."
+        },
+        {
+          "ja": "Ah新しい希望抱き移り住む\nAhここにも慣れたと思う今",
+          "en": "Ah, moving to a new place holding fresh hope.\nAh, this moment when I feel I've finally grown used to it here."
+        },
+        {
+          "ja": "昔のことを思い出してしまう\n今ただ生きるそれには邪魔なほど\n楽しい日々を希望に満ちた日を\n思い出しては前が見えなくなる",
+          "en": "Still, I can't help remembering days long past—\nso vividly it gets in the way of merely living today;\nrecalling happy days, days brimming with hope,\nblinds my eyes to the road ahead."
+        },
+        {
+          "ja": "忘れようと　もがいて\n余計に苦しく　生き抜け\nこの夏もいずれ終わる\nただそれまでには\n今を生きたい",
+          "en": "Struggling to forget,\nhurting even worse, survive through it all—\nthis summer too will end before long;\nuntil it does,\nI only want to live in the now."
+        }
+      ]
+    },
+    {
+      "id": 40,
+      "catalogNo": "NG-040",
+      "slug": "solitary-universe",
+      "titleJa": "Solitary Universe",
+      "titleEn": "Solitary Universe",
+      "rawHeader": "重音テト (KASANE TETO English) - Solitary Universe - 2024",
+      "edition": "2024",
+      "date": "2024-08-10",
+      "year": "2024",
+      "videoId": "l_1h0oJVXQk",
+      "url": "https://www.youtube.com/watch?v=l_1h0oJVXQk",
+      "vocalistJa": "重音テト English",
+      "vocalistEn": "Kasane Teto (English)",
+      "vocalistGroup": "teto",
+      "origLang": "en",
+      "hasAuthorTranslation": false,
+      "themes": [
+        "cosmos",
+        "consciousness"
+      ],
+      "excerptJa": "孤独な宇宙を守りながら / 禁じられた世界を焦がれ求める",
+      "excerptEn": "Guarding a solitary universe, / Yearning for a forbidden world.",
+      "summaryJa": "重音テト Englishによるダークな英語オリジナル楽曲。孤独な宇宙を守りながら禁じられた世界を渇望する矛盾の中、在ってはならない音とともに崩れゆく世界が「君」を迎え入れる。",
+      "summaryEn": "A moody, atmospheric English original sung by Kasane Teto English. Caught between guarding an isolated inner cosmos and yearning for what is forbidden, the song watches reality crumble and fade—only to greet the listener inside that collapsing threshold.",
+      "originalRaw": "Guarding a solitary universe,\nYearning for a forbidden world.\nSpeaking of a solitary universe,\nDespising forbidden acts.\n\nThings that should not exist,\nSounds that should not be heard,\nA world where everything is falling apart.\n\nThings that should not exist,\nSounds that should not be heard,\nA world where everything is fading away.\n\nGuarding a solitary universe,\nYearning for a forbidden world.\nSpeaking of a solitary universe,\nDespising forbidden acts.\n\nThings that should not exist,\nSounds that should not be heard,\nA world where everything is crumbling for you.\n\nThings that should not exist,\nSounds that should not be heard,\nWelcome to a world that greets you.",
+      "stanzas": [
+        {
+          "ja": "孤独な宇宙を守りながら、\n禁じられた世界を焦がれ求める。\n孤独な宇宙を語りながら、\n禁じられた行いを蔑む。",
+          "en": "Guarding a solitary universe,\nYearning for a forbidden world.\nSpeaking of a solitary universe,\nDespising forbidden acts."
+        },
+        {
+          "ja": "存在してはならないもの、\n聴こえてはならない音、\nすべてが崩れ落ちてゆく世界。",
+          "en": "Things that should not exist,\nSounds that should not be heard,\nA world where everything is falling apart."
+        },
+        {
+          "ja": "存在してはならないもの、\n聴こえてはならない音、\nすべてが薄れ消えてゆく世界。",
+          "en": "Things that should not exist,\nSounds that should not be heard,\nA world where everything is fading away."
+        },
+        {
+          "ja": "孤独な宇宙を守りながら、\n禁じられた世界を焦がれ求める。\n孤独な宇宙を語りながら、\n禁じられた行いを蔑む。",
+          "en": "Guarding a solitary universe,\nYearning for a forbidden world.\nSpeaking of a solitary universe,\nDespising forbidden acts."
+        },
+        {
+          "ja": "存在してはならないもの、\n聴こえてはならない音、\n君のためにすべてが砕け散る世界。",
+          "en": "Things that should not exist,\nSounds that should not be heard,\nA world where everything is crumbling for you."
+        },
+        {
+          "ja": "存在してはならないもの、\n聴こえてはならない音、\n君を迎え入れる世界へ、ようこそ。",
+          "en": "Things that should not exist,\nSounds that should not be heard,\nWelcome to a world that greets you."
+        }
+      ]
+    },
+    {
+      "id": 41,
+      "catalogNo": "NG-041",
+      "slug": "to-you-who-bloom-on-the-branch-of-a-big-tree",
+      "titleJa": "大樹の枝に咲く君へ",
+      "titleEn": "To You Who Bloom on the Branch of a Big Tree",
+      "rawHeader": "重音テト (KASANE TETO) - 大樹の枝に咲く君へ (To You Who Bloom on the Branch of a Big Tree) - 2024",
+      "edition": "2024",
+      "date": "2024-08-15",
+      "year": "2024",
+      "videoId": "1Al97-5fSzs",
+      "url": "https://www.youtube.com/watch?v=1Al97-5fSzs",
+      "vocalistJa": "重音テト",
+      "vocalistEn": "Kasane Teto",
+      "vocalistGroup": "teto",
+      "origLang": "ja",
+      "hasAuthorTranslation": false,
+      "themes": [
+        "cosmos",
+        "memory"
+      ],
+      "excerptJa": "無数に枝分かれした / その大樹の先端に / 君は立つ",
+      "excerptEn": "At the very tip of that great tree / branched into countless boughs, / you stand",
+      "summaryJa": "無数に枝分かれした大樹（生命の系譜や分岐する時間軸）の先端に咲く「君」への餞別。君という媒介を通して世界を確かめ、外界から見守る大樹の静かな光を描く。",
+      "summaryEn": "A luminous allegory of evolutionary lineage, branching timelines, or parent-child inheritance. You stand at the blooming tip of an immense branching tree—acting as the medium through which the tree perceives the outside world, while the tree radiates light as a parting gift.",
+      "originalRaw": "枝の先に立ち\nその木を振り返る\n無数に枝分かれした\nその大樹の先端に\n君は立つ\n\n君を媒介に\nその木は世界を確かめる\n君を外界に\nいざなうその時まで\n\n枝の先に咲く\n君への餞別に\n無数に枝分かれした\nその大樹は外界で\n光を放つ\n\n君を媒介に\nその木を垣間見る\n君を外界で\n見守るその木を",
+      "stanzas": [
+        {
+          "ja": "枝の先に立ち\nその木を振り返る\n無数に枝分かれした\nその大樹の先端に\n君は立つ",
+          "en": "Standing at the tip of a branch,\nyou look back along the tree—\nat the outermost point of that great tree\nbranched into countless boughs,\nthere you stand."
+        },
+        {
+          "ja": "君を媒介に\nその木は世界を確かめる\n君を外界に\nいざなうその時まで",
+          "en": "Using you as its medium,\nthe tree feels out the world—\nright up until the moment\nit sends you forth into the outer realm."
+        },
+        {
+          "ja": "枝の先に咲く\n君への餞別に\n無数に枝分かれした\nその大樹は外界で\n光を放つ",
+          "en": "As a parting gift for you\nblooming at the branch's tip,\nthat infinitely branching great tree\nradiates light\nout into the wider world."
+        },
+        {
+          "ja": "君を媒介に\nその木を垣間見る\n君を外界で\n見守るその木を",
+          "en": "Using you as a medium,\nwe catch a glimpse of that tree—\nthe tree watching over you\nfrom the outer world."
+        }
+      ]
+    },
+    {
+      "id": 42,
+      "catalogNo": "NG-042",
+      "slug": "urban-camouflage",
+      "titleJa": "Urban Camouflage",
+      "titleEn": "Urban Camouflage",
+      "rawHeader": "Eleanor Forte - Urban Camouflage - 2024",
+      "edition": "2024",
+      "date": "2024-08-16",
+      "year": "2024",
+      "videoId": "5sk9A3Pca5w",
+      "url": "https://www.youtube.com/watch?v=5sk9A3Pca5w",
+      "vocalistJa": "Eleanor Forte",
+      "vocalistEn": "Eleanor Forte",
+      "vocalistGroup": "eleanor",
+      "origLang": "en",
+      "hasAuthorTranslation": false,
+      "themes": [
+        "society",
+        "digital"
+      ],
+      "excerptJa": "大都市の擬態… / 同じ装い、同じ服… / レーダーで探知し、擬態で身を守る",
+      "excerptEn": "Camouflage in a metropolis... / Detect by Rader... / Protect by mimicry...",
+      "summaryJa": "Eleanor Forteによるミニマルな英語曲。大都市の画一的な装いを「擬態（カモフラージュ）」とレーダー探知に見立て、現代都市の匿名性をクールに描写する。",
+      "summaryEn": "A crisp, minimal English electronic track sung by Eleanor Forte, sketching urban conformity as biological mimicry and radar evasion inside a modern metropolis.",
+      "originalRaw": "Camouflage in a metropolis...\n\nSame outfit, same clothes...\n\nDetect by Rader...\nProtect by mimicry...\nDetect by Rader...\nProtect by mimicry...\n\nSame outfit, same clothes...",
+      "stanzas": [
+        {
+          "ja": "大都市でのカモフラージュ…",
+          "en": "Camouflage in a metropolis..."
+        },
+        {
+          "ja": "同じ装い、同じ服…",
+          "en": "Same outfit, same clothes..."
+        },
+        {
+          "ja": "レーダーで探知し…\n擬態で身を守る…\nレーダーで探知し…\n擬態で身を守る…",
+          "en": "Detect by Rader...\nProtect by mimicry...\nDetect by Rader...\nProtect by mimicry..."
+        },
+        {
+          "ja": "同じ装い、同じ服…",
+          "en": "Same outfit, same clothes..."
+        }
+      ]
+    },
+    {
+      "id": 43,
+      "catalogNo": "NG-043",
+      "slug": "the-sorrow-of-the-process-concealer",
+      "titleJa": "過程隠蔽人の憂い",
+      "titleEn": "The Sorrow of the Process Concealer",
+      "rawHeader": "重音テト (KASANE TETO) - 過程隠蔽人の憂い (The Sorrow of the Process Concealer) - 2024",
+      "edition": "2024",
+      "date": "2024-09-02",
+      "year": "2024",
+      "videoId": "NwHqe5OGkmA",
+      "url": "https://www.youtube.com/watch?v=NwHqe5OGkmA",
+      "vocalistJa": "重音テト",
+      "vocalistEn": "Kasane Teto",
+      "vocalistGroup": "teto",
+      "origLang": "ja",
+      "hasAuthorTranslation": false,
+      "themes": [
+        "digital",
+        "society"
+      ],
+      "excerptJa": "例えば時間を基準にするとき / たちまち価値が乱れる",
+      "excerptEn": "The moment you use time spent as your yardstick, / value immediately falls into disorder",
+      "summaryJa": "「成果物そのものが喚起する感情」と「背後にある制作過程・労力への執着」の軋轢を鋭く問うAI時代の創作論。時間や苦労を価値の基準にした瞬間に価値が乱れる憂いを、言い淀む終止に託す。",
+      "summaryEn": "A piercing reflection on art, labor, and the AI-era anxiety over 'process vs. outcome'. When audiences judge a work by imagined effort or hours spent—while creators hide the making process—the pure feeling sparked by the work gets distorted, leaving the creator trailing off on what 'creating' even means.",
+      "originalRaw": "何かを作れば\n何かが生まれる\n過程が生まれるはずで\n\n何かを見るとき\n自分に生まれる感情\nそれは確かで\n\n生み出す過程閉ざし\n生まれた成果囲い\n\n見ることの出来ない\nそれまでの過程を\n自分の頭で補う\n\n見ることの出来ない\n作り出された道\nあなたはどんなふうに見る？\n\n何かを知るとき\n後ろにあるもの\n想像するしかなくて\n\n例えば時間を\n基準にするとき\nたちまち\n価値が乱れる\n\n苦労を浅はかにも\n着るだけなら生きぬけ\n\n作り出されたもの\nそのものの背後を\n埋めさせるぐらいなら…\n\n作ることの過程\n考えさせてしまうぐらいなら\n作ることは…",
+      "stanzas": [
+        {
+          "ja": "何かを作れば\n何かが生まれる\n過程が生まれるはずで",
+          "en": "Whenever you make something,\nsomething is born—\na process must be born along with it."
+        },
+        {
+          "ja": "何かを見るとき\n自分に生まれる感情\nそれは確かで",
+          "en": "Whenever you behold something,\nthe emotion sparked inside you—\nthat much is undeniable."
+        },
+        {
+          "ja": "生み出す過程閉ざし\n生まれた成果囲い",
+          "en": "Sealing off the process of creation,\nfencing in only the finished result."
+        },
+        {
+          "ja": "見ることの出来ない\nそれまでの過程を\n自分の頭で補う",
+          "en": "Filling in with your own imagination\nthe unseen process\nthat came before it."
+        },
+        {
+          "ja": "見ることの出来ない\n作り出された道\nあなたはどんなふうに見る？",
+          "en": "That unseen path\nby which it was forged—\nhow do you look upon it?"
+        },
+        {
+          "ja": "何かを知るとき\n後ろにあるもの\n想像するしかなくて",
+          "en": "Whenever you come to know something,\nyou have no choice but to imagine\nwhat stands behind it."
+        },
+        {
+          "ja": "例えば時間を\n基準にするとき\nたちまち\n価値が乱れる",
+          "en": "For instance, the moment\nyou make time spent the yardstick,\nin an instant,\nvalue falls into chaos."
+        },
+        {
+          "ja": "苦労を浅はかにも\n着るだけなら生きぬけ",
+          "en": "If all you're going to do is shallowly\nwear 'hardship' like a costume, then go survive on that."
+        },
+        {
+          "ja": "作り出されたもの\nそのものの背後を\n埋めさせるぐらいなら…",
+          "en": "If people must be forced to fill in\nwhat lies behind the created work itself..."
+        },
+        {
+          "ja": "作ることの過程\n考えさせてしまうぐらいなら\n作ることは…",
+          "en": "If it makes people fixate\non the process of making...\nthen what is creating...?"
+        }
+      ]
+    },
+    {
+      "id": 44,
+      "catalogNo": "NG-044",
+      "slug": "born-from-zero-and-back-to-zero",
+      "titleJa": "ゼロから生まれゼロへと還る",
+      "titleEn": "Born from Zero and Back to Zero",
+      "rawHeader": "重音テト (KASANE TETO) - ゼロから生まれゼロへと還る (Born from Zero and Back to Zero) - 2024",
+      "edition": "2024",
+      "date": "2024-09-16",
+      "year": "2024",
+      "videoId": "Wnf0L2fq2Ow",
+      "url": "https://www.youtube.com/watch?v=Wnf0L2fq2Ow",
+      "vocalistJa": "重音テト",
+      "vocalistEn": "Kasane Teto",
+      "vocalistGroup": "teto",
+      "origLang": "ja",
+      "hasAuthorTranslation": false,
+      "themes": [
+        "consciousness",
+        "digital",
+        "cosmos"
+      ],
+      "excerptJa": "ゼロから生まれゼロへと還る / 途中の旅路なら / 入力を処理し生め",
+      "excerptEn": "If this is only a journey halfway / from zero back to zero, / process the inputs and create",
+      "summaryJa": "「入力を処理し生め」「区分けされた情報」といった情報処理の比喩と、無から生まれ無へ還る旅路が交差する。虚空を埋めるために自分自身さえ創り出し、ゆえに苦しみを宿す存在の宿命を描く。",
+      "summaryEn": "Blends cognitive/computational language ('inputs', 'processing', 'partitioned data') with existential rumination. Born to shatter nothingness and till barren ground, consciousness constructs even the 'self'—and in doing so, births suffering as well.",
+      "originalRaw": "仕入れられた情報まで\n届くように自分を寝かしつけ\n夢を見せ\n\nゼロから生まれゼロへと還る\n途中の旅路なら\n入力を処理し生め\n\nゼロから生まれゼロへと還る\n自分を省みて\n反芻を繰り返す\n\n何も無い無を壊すために生まれ\n刺激を糧にただ\n打ち返す力付け\n何かを生み出す\n\n何も無い地を耕すために生き\n刺激を糧にただ\n自分さえ作り出し\n苦しみを抱く\n\n区分けされた情報まで\n届くように自分を寝かしつけ\n夢を見る\n\nゼロから生まれゼロへと還る\n夢中のデタラメを\n今日までと決めつけて\n\nゼロから生まれゼロへと還る\nあなたを覗き見て\n反芻を繰り返す\n\n何も無い空　宿す世界見つめ\n虚空を埋めにゆく\n自分さえ括りだし\n苦しみを宿す\n\n何も無い空　宿す世界見つめ\n虚空を埋めにゆく\n自分さえ生み出して\n苦しみの波へ",
+      "stanzas": [
+        {
+          "ja": "仕入れられた情報まで\n届くように自分を寝かしつけ\n夢を見せ",
+          "en": "Lulling myself to sleep\nso I can reach the stockpiled information,\nletting myself dream."
+        },
+        {
+          "ja": "ゼロから生まれゼロへと還る\n途中の旅路なら\n入力を処理し生め",
+          "en": "If this is merely a journey midway,\nborn from zero and returning to zero,\nthen process the inputs and give birth to something."
+        },
+        {
+          "ja": "ゼロから生まれゼロへと還る\n自分を省みて\n反芻を繰り返す",
+          "en": "Born from zero and returning to zero—\nlooking back at myself,\nruminating over and over."
+        },
+        {
+          "ja": "何も無い無を壊すために生まれ\n刺激を糧にただ\n打ち返す力付け\n何かを生み出す",
+          "en": "Born to shatter the empty void,\nfeeding purely on stimuli,\nbuilding the force to strike back\nand generate something new."
+        },
+        {
+          "ja": "何も無い地を耕すために生き\n刺激を糧にただ\n自分さえ作り出し\n苦しみを抱く",
+          "en": "Living to plow barren ground,\nfeeding purely on stimuli,\nconstructing even a 'self'\nand cradling suffering inside."
+        },
+        {
+          "ja": "区分けされた情報まで\n届くように自分を寝かしつけ\n夢を見る",
+          "en": "Lulling myself to sleep\nso I can reach the categorized information,\ndreaming on."
+        },
+        {
+          "ja": "ゼロから生まれゼロへと還る\n夢中のデタラメを\n今日までと決めつけて",
+          "en": "Born from zero and returning to zero—\ndeciding that all this frantic nonsense\nends right up to today."
+        },
+        {
+          "ja": "ゼロから生まれゼロへと還る\nあなたを覗き見て\n反芻を繰り返す",
+          "en": "Born from zero and returning to zero—\npeering inside you,\nruminating over and over."
+        },
+        {
+          "ja": "何も無い空　宿す世界見つめ\n虚空を埋めにゆく\n自分さえ括りだし\n苦しみを宿す",
+          "en": "Gazing at a world harboring an empty void,\nsetting out to fill the hollow space,\ncarving out even a 'self'\nand harboring suffering within."
+        },
+        {
+          "ja": "何も無い空　宿す世界見つめ\n虚空を埋めにゆく\n自分さえ生み出して\n苦しみの波へ",
+          "en": "Gazing at a world harboring an empty void,\nsetting out to fill the hollow space,\ngiving birth even to myself—\nout into the waves of suffering."
+        }
+      ]
+    },
+    {
+      "id": 45,
+      "catalogNo": "NG-045",
+      "slug": "binding-ourselves-society",
+      "titleJa": "社縄社縛",
+      "titleEn": "Binding Ourselves, Society",
+      "rawHeader": "重音テト (KASANE TETO) - 社縄社縛 (Binding Ourselves, Society) - 2024",
+      "edition": "2024",
+      "date": "2024-10-11",
+      "year": "2024",
+      "videoId": "lP04Z7_NaCk",
+      "url": "https://www.youtube.com/watch?v=lP04Z7_NaCk",
+      "vocalistJa": "重音テト",
+      "vocalistEn": "Kasane Teto",
+      "vocalistGroup": "teto",
+      "origLang": "ja",
+      "hasAuthorTranslation": false,
+      "themes": [
+        "society"
+      ],
+      "excerptJa": "多様な社会を仰ぎ / 矛盾を繰り返す / 主張に縛られて / 許すことを忘れて",
+      "excerptEn": "Revering a 'diverse society' / while repeating contradictions— / chained by our own assertions, / forgetting how to forgive",
+      "summaryJa": "四字熟語「自縄自縛」の「自」を「社」に置き換えた造語タイトル。都合の良い善と多様性の看板の裏で、言い訳と主張に縛られ「許すこと」を忘れた現代社会の自己拘束を鋭く射抜く。",
+      "summaryEn": "The title 社縄社縛 (shajō-shabaku) is a clever coinage riffing on the Japanese four-character idiom 自縄自縛 ('binding oneself with one's own rope / hoisted by one's own petard'), replacing 'self' (自) with 'society' (社). It critiques performative virtue and mutual unforgivingness.",
+      "originalRaw": "都合の良い善を仰ぎ\n排斥を跳ね返す\n繰り返す言い訳で\n社会を縛り付け\n\nAh...人を責めて己を責めずに\nAh...己を認めず人も認めず...\n\n多様な社会を仰ぎ\n矛盾を繰り返す\n主張に縛られて\n許すことを忘れて\n\nAh...人を恥じて己を敬い\nAh...己を許さず人も許さず...",
+      "stanzas": [
+        {
+          "ja": "都合の良い善を仰ぎ\n排斥を跳ね返す\n繰り返す言い訳で\n社会を縛り付け",
+          "en": "Revering whichever 'good' suits our convenience,\ndeflecting exclusion back onto others,\ntying society down\nwith an endless loop of excuses."
+        },
+        {
+          "ja": "Ah...人を責めて己を責めずに\nAh...己を認めず人も認めず...",
+          "en": "Ah... blaming others while never blaming ourselves.\nAh... accepting neither ourselves nor anyone else..."
+        },
+        {
+          "ja": "多様な社会を仰ぎ\n矛盾を繰り返す\n主張に縛られて\n許すことを忘れて",
+          "en": "Praising a 'diverse society'\nwhile repeating the same contradictions,\nbound hand and foot by our own assertions,\nforgetting how to forgive."
+        },
+        {
+          "ja": "Ah...人を恥じて己を敬い\nAh...己を許さず人も許さず...",
+          "en": "Ah... feeling ashamed of others while revering ourselves.\nAh... forgiving neither ourselves nor anyone else..."
+        }
+      ]
+    },
+    {
+      "id": 46,
+      "catalogNo": "NG-046",
+      "slug": "into-the-story-of-afterlife",
+      "titleJa": "彼岸への物語に",
+      "titleEn": "Into the Story of Afterlife",
+      "rawHeader": "重音テト (KASANE TETO) - 彼岸への物語に (Into the Story of Afterlife) - 2024",
+      "edition": "2024",
+      "date": "2024-10-17",
+      "year": "2024",
+      "videoId": "3ZmmD6lqSzw",
+      "url": "https://www.youtube.com/watch?v=3ZmmD6lqSzw",
+      "vocalistJa": "重音テト",
+      "vocalistEn": "Kasane Teto",
+      "vocalistGroup": "teto",
+      "origLang": "ja",
+      "hasAuthorTranslation": false,
+      "themes": [
+        "cosmos",
+        "consciousness"
+      ],
+      "excerptJa": "余剰の次元を通じて / 確率の値　通して / 私達を眺めてる",
+      "excerptEn": "Peering through extra dimensions, / through probability amplitudes— / gazing down at us",
+      "summaryJa": "余剰次元と確率を通して私たちを眺め操る「かつての・未来の者たち」というメタ視点。雲の上で物語を楽しむ存在と、波の中で苦しみながら死にゆく私たちの非対称を問う。",
+      "summaryEn": "Envisions higher-dimensional observers—our past and future selves—watching and nudging us through probability values like characters in a story. If they enjoy the plot from above the clouds, we suffer inside the waves below: are we dying merely as their side entertainment (余興)?",
+      "originalRaw": "余剰の次元を通じて\n確率の値　通して\n私達を眺めてる\nかつての　未来の　者たち\n\n何を思い　何を望むか？\n何を願い　何を操る？\n\n私達を眺め\n操りそして楽しむ者\n\n私達に生まれ\n苦しみそして楽しむ者\n\n物語を楽しめば\n雲の上で楽しめば\n私達は波の中\nもがき苦しむことになり\n\n何を嫌い　何を望むか？\n何を叶え　何を操る？\n\n私達を眺め\n操りそして楽しむこと\n\n私達はそんな\n余興を目指し死にゆくのか",
+      "stanzas": [
+        {
+          "ja": "余剰の次元を通じて\n確率の値　通して\n私達を眺めてる\nかつての　未来の　者たち",
+          "en": "Through extra dimensions,\nthrough probability values,\nthey are watching us—\nbeings of the past, beings of the future."
+        },
+        {
+          "ja": "何を思い　何を望むか？\n何を願い　何を操る？",
+          "en": "What do they think? What do they desire?\nWhat do they wish for? What do they manipulate?"
+        },
+        {
+          "ja": "私達を眺め\n操りそして楽しむ者",
+          "en": "Those who watch us,\npull our strings, and take pleasure in the show."
+        },
+        {
+          "ja": "私達に生まれ\n苦しみそして楽しむ者",
+          "en": "Those who are born as us,\nsuffering—and still savoring it."
+        },
+        {
+          "ja": "物語を楽しめば\n雲の上で楽しめば\n私達は波の中\nもがき苦しむことになり",
+          "en": "Whenever they delight in the story,\ndelighting from high above the clouds,\nwe are left thrashing and agonizing\nin the churning waves below."
+        },
+        {
+          "ja": "何を嫌い　何を望むか？\n何を叶え　何を操る？",
+          "en": "What do they loathe? What do they desire?\nWhat do they fulfill? What do they manipulate?"
+        },
+        {
+          "ja": "私達を眺め\n操りそして楽しむこと",
+          "en": "Watching us,\npulling our strings, and enjoying the spectacle—"
+        },
+        {
+          "ja": "私達はそんな\n余興を目指し死にゆくのか",
+          "en": "Are we marching toward death\nmerely to become that kind of sideshow?"
+        }
+      ]
+    },
+    {
+      "id": 47,
+      "catalogNo": "NG-047",
+      "slug": "a-sieve-called-nature",
+      "titleJa": "自然の篩",
+      "titleEn": "A Sieve Called Nature",
+      "rawHeader": "重音テト (KASANE TETO) - 自然の篩 (A Sieve Called Nature) - 2024",
+      "edition": "2024",
+      "date": "2024-12-06",
+      "year": "2024",
+      "videoId": "ksI6w7K6N0E",
+      "url": "https://www.youtube.com/watch?v=ksI6w7K6N0E",
+      "vocalistJa": "重音テト",
+      "vocalistEn": "Kasane Teto",
+      "vocalistGroup": "teto",
+      "origLang": "ja",
+      "hasAuthorTranslation": false,
+      "themes": [
+        "memory",
+        "society"
+      ],
+      "excerptJa": "必要なものだけを / 必要とする / そんなつまらない / この世に生きている",
+      "excerptEn": "Needing only / what is deemed 'necessary'— / that is the dull world / we live inside",
+      "summaryJa": "こぼれ落ちる言葉や軌跡をすくい上げようとしても、記す力も話す力もたかが知れている。ただ「必要なもの」だけを残す自然淘汰と効率主義の世に対する、短くも切実な溜息。",
+      "summaryEn": "A terse, bittersweet lament over natural and social selection. Writing and speaking have painfully limited power to rescue spilled words and traces, leaving us trapped in a utilitarian world that only keeps what is 'necessary.'",
+      "originalRaw": "こぼれていく言葉\n救い出そうとも\n記すことの力\nたかが知れていて\n\nこぼれていく軌跡\n救い出そうとも\n話すことの力\nたかが知れていて\n\n必要なものだけを\n必要とする\nそんなつまらない\nこの世に生きている",
+      "stanzas": [
+        {
+          "ja": "こぼれていく言葉\n救い出そうとも\n記すことの力\nたかが知れていて",
+          "en": "Even if I try to rescue\nthe words slipping through the mesh,\nthe power of writing things down\namounts to so very little."
+        },
+        {
+          "ja": "こぼれていく軌跡\n救い出そうとも\n話すことの力\nたかが知れていて",
+          "en": "Even if I try to rescue\nthe traces slipping away,\nthe power of speaking aloud\namounts to so very little."
+        },
+        {
+          "ja": "必要なものだけを\n必要とする\nそんなつまらない\nこの世に生きている",
+          "en": "Requiring only\nwhat is strictly necessary—\nthat is the dull, dreary world\nwe are living in."
+        }
+      ]
+    },
+    {
+      "id": 48,
+      "catalogNo": "NG-048",
+      "slug": "damped-sine-wave",
+      "titleJa": "exp(-WILL × TIME) × sin(2π × TIME)",
+      "titleEn": "exp(-WILL × TIME) × sin(2π × TIME)",
+      "rawHeader": "重音テト (KASANE TETO) - exp(-WILL × TIME) × sin(2π × TIME) - 2024",
+      "edition": "2024",
+      "date": "2024-12-26",
+      "year": "2024",
+      "videoId": "GxaKnE2wCzo",
+      "url": "https://www.youtube.com/watch?v=GxaKnE2wCzo",
+      "vocalistJa": "重音テト",
+      "vocalistEn": "Kasane Teto",
+      "vocalistGroup": "teto",
+      "origLang": "ja",
+      "hasAuthorTranslation": false,
+      "themes": [
+        "cosmos",
+        "digital"
+      ],
+      "excerptJa": "終わる世界と始まる世界 / 繰り返すだけの世界 / 物語の波はベタ凪に",
+      "excerptEn": "A world ending and a world beginning— / a world that only repeats / until the waves of the story flatten into dead calm",
+      "summaryJa": "減衰正弦波の数式そのものを題名に据えた極小の詩。意志と時間の積が増すほど振動がゼロへ減衰していく数式と、「物語の波はベタ凪に」という結句が完璧に一致する。",
+      "summaryEn": "The title is the mathematical equation for a damped sine wave: as WILL × TIME grows, the oscillation sin(2π × TIME) decays exponentially to zero—mirroring the final line where the waves of the narrative flatten into ベタ凪 ('dead calm').",
+      "originalRaw": "世界の行く末を見て\n始まりの世界を見る\n\n終わる世界と始まる世界\n繰り返すだけの世界\n\n物語の波はベタ凪に",
+      "stanzas": [
+        {
+          "ja": "世界の行く末を見て\n始まりの世界を見る",
+          "en": "Gazing upon the fate of the world,\nI see the world at its beginning."
+        },
+        {
+          "ja": "終わる世界と始まる世界\n繰り返すだけの世界",
+          "en": "A world that ends and a world that begins—\na world that does nothing but repeat."
+        },
+        {
+          "ja": "物語の波はベタ凪に",
+          "en": "The waves of the story flatten into dead calm."
+        }
+      ]
+    },
+    {
+      "id": 49,
+      "catalogNo": "NG-049",
+      "slug": "all-for-all",
+      "titleJa": "ALL FOR ALL",
+      "titleEn": "ALL FOR ALL",
+      "rawHeader": "重音テト (KASANE TETO English) - ALL FOR ALL - 2025",
+      "edition": "2025",
+      "date": "2025-01-11",
+      "year": "2025",
+      "videoId": "S69SVO-3x4A",
+      "url": "https://www.youtube.com/watch?v=S69SVO-3x4A",
+      "vocalistJa": "重音テト English",
+      "vocalistEn": "Kasane Teto (English)",
+      "vocalistGroup": "teto",
+      "origLang": "en",
+      "hasAuthorTranslation": false,
+      "themes": [
+        "cosmos",
+        "consciousness"
+      ],
+      "excerptJa": "ひとつはみんなのために、君は君自身を織り上げる / すべてはすべてのために、君の確率を感じて",
+      "excerptEn": "One for all, you weave you are. / One for one, melt in probability. / All for all, feel your probability.",
+      "summaryJa": "英語オリジナル楽曲。「One for all / All for one」を量子的な確率の織りなす存在論へと拡張し、「なぜ私はここにいて、私であったものを失ったのか」と静かに問いかける。",
+      "summaryEn": "An English original echoing #35 ('ALL THAT HAS BEEN') while extending it into quantum probability. Reframes the famous motto 'one for all, all for one' into four ontological states—weaving identity and melting into probability.",
+      "originalRaw": "One by one, look your deep world.\nOne by one, find another world.\nStep by step, take care your world.\nStep by step, feel your own world.\n\nTell me why, why I've been here?...\nTell me why, why I lost those as me.\n\nOne for all, you weave you are.\nAll for one, you fall in the world.\nOne for one, melt in probability.\nAll for all, feel your probability.\n\nTell me why, why I've been here?...\nTell me why, why I lost those as me.",
+      "stanzas": [
+        {
+          "ja": "ひとつずつ、君の深い世界を見つめて。\nひとつずつ、別の世界を見つけて。\n一歩ずつ、君の世界を大切にして。\n一歩ずつ、君自身の世界を感じて。",
+          "en": "One by one, look your deep world.\nOne by one, find another world.\nStep by step, take care your world.\nStep by step, feel your own world."
+        },
+        {
+          "ja": "教えて、なぜ私はここに居たのだろう？…\n教えて、なぜ私であったそれらを失ったのだろう。",
+          "en": "Tell me why, why I've been here?...\nTell me why, why I lost those as me."
+        },
+        {
+          "ja": "ひとりはみんなのために、君は君自身を織り上げる。\nみんなはひとりのために、君は世界へ堕ちてゆく。\nひとりはひとりのために、確率の中へ溶けてゆく。\nすべてはすべてのために、君の確率を感じて。",
+          "en": "One for all, you weave you are.\nAll for one, you fall in the world.\nOne for one, melt in probability.\nAll for all, feel your probability."
+        },
+        {
+          "ja": "教えて、なぜ私はここに居たのだろう？…\n教えて、なぜ私であったそれらを失ったのだろう。",
+          "en": "Tell me why, why I've been here?...\nTell me why, why I lost those as me."
+        }
+      ]
+    },
+    {
+      "id": 50,
+      "catalogNo": "NG-050",
+      "slug": "cyclic-universe",
+      "titleJa": "Cyclic Universe",
+      "titleEn": "Cyclic Universe",
+      "rawHeader": "重音テト (KASANE TETO English) - Cyclic Universe - 2025",
+      "edition": "2025",
+      "date": "2025-01-16",
+      "year": "2025",
+      "videoId": "vBGwFEB7hBQ",
+      "url": "https://www.youtube.com/watch?v=vBGwFEB7hBQ",
+      "vocalistJa": "重音テト English",
+      "vocalistEn": "Kasane Teto (English)",
+      "vocalistGroup": "teto",
+      "origLang": "en",
+      "hasAuthorTranslation": false,
+      "themes": [
+        "cosmos",
+        "consciousness"
+      ],
+      "excerptJa": "君が君であるのは、君を再び君へと繋ぐため / この世界をもう一度創るため",
+      "excerptEn": "You are you to connect you back to you... / You are you to make this world again.",
+      "summaryJa": "韻律の美しい英語オリジナル曲。星々に予め記された戯曲のような循環宇宙の中で、行動を起こさなくとも「君が在ること」それ自体が世界を再び創る不可欠なピースだと歌う。",
+      "summaryEn": "A poetic English original in rhymed couplets exploring cosmological eternal recurrence. Even without taking dramatic action, your mere presence is a vital seed sown by fate—connecting yourself back to yourself to rebirth the universe.",
+      "originalRaw": "Is this world a play, pre-written in the stars?\nA grand design, beyond our prison bars?\n\nYou are you to connect you back to you...\nYou are you to make this world again.\n\nNo action taken, yet your presence known,\nA vital piece, in fate's own hand is sown.\n\nYou are you to connect you back to you...\nYou are you to make this world again.",
+      "stanzas": [
+        {
+          "ja": "この世界は、星々に予め書かれた芝居なのだろうか？\n私たちの牢格子の向こう側にある、壮大な設計図なのか？",
+          "en": "Is this world a play, pre-written in the stars?\nA grand design, beyond our prison bars?"
+        },
+        {
+          "ja": "君が君であるのは、君をもう一度君へ繋ぐため…\n君が君であるのは、この世界をもう一度創り出すため。",
+          "en": "You are you to connect you back to you...\nYou are you to make this world again."
+        },
+        {
+          "ja": "何の行動も起こさずとも、君の存在は確かに刻まれている、\n運命の手によって蒔かれた、欠かすことのできない一片として。",
+          "en": "No action taken, yet your presence known,\nA vital piece, in fate's own hand is sown."
+        },
+        {
+          "ja": "君が君であるのは、君をもう一度君へ繋ぐため…\n君が君であるのは、この世界をもう一度創り出すため。",
+          "en": "You are you to connect you back to you...\nYou are you to make this world again."
+        }
+      ]
+    },
+    {
+      "id": 51,
+      "catalogNo": "NG-051",
+      "slug": "searchlighter",
+      "titleJa": "Searchlighter",
+      "titleEn": "Searchlighter",
+      "rawHeader": "重音テト (KASANE TETO English) - Searchlighter - 2025",
+      "edition": "2025",
+      "date": "2025-01-23",
+      "year": "2025",
+      "videoId": "quLqNydD3rk",
+      "url": "https://www.youtube.com/watch?v=quLqNydD3rk",
+      "vocalistJa": "重音テト English",
+      "vocalistEn": "Kasane Teto (English)",
+      "vocalistGroup": "teto",
+      "origLang": "en",
+      "hasAuthorTranslation": false,
+      "themes": [
+        "digital",
+        "society"
+      ],
+      "excerptJa": "まさか！すべての情報が重要だ、世界を信じて / まさか！すべての情報が誤りだ、世界を疑って",
+      "excerptEn": "No way! All information is important. Please believe in our world. / No way! All information is incorrect. Please question our world.",
+      "summaryJa": "「important / import」「variable / value」の言葉遊びが光る英語オリジナル曲。「今のところ問題なし」という楽観的検閲と、全肯定／全否定の極端な情報観の間で揺れる現代認識を風刺する。",
+      "summaryEn": "A witty English original full of wordplay ('important' / 'import', 'variable' / 'value'). Satirizes epistemic complacency—'no problems found yet!'—before whiplash-inverting between total credulity and total skepticism.",
+      "originalRaw": "What is most important is that no problems have been found yet.\nWhat we must import is valuable information.\n\nOK, our thoughts have been fine. Let's move forward.\nOK, no problems have been found. Let's look around.\n\nWhat important information must we import?\nIt is a variable for the world. It is a value for you.\n\nNo way! All information is important. Please believe in our world.\nNo way! All information is incorrect. Please question our world.",
+      "stanzas": [
+        {
+          "ja": "最も重要なのは、今のところ何の問題も見つかっていないということだ。\n私たちが取り込む（インポートする）べきは、価値ある情報だ。",
+          "en": "What is most important is that no problems have been found yet.\nWhat we must import is valuable information."
+        },
+        {
+          "ja": "よし、私たちの思考は順調だ。先へ進もう。\nよし、問題は見つかっていない。周りを見渡そう。",
+          "en": "OK, our thoughts have been fine. Let's move forward.\nOK, no problems have been found. Let's look around."
+        },
+        {
+          "ja": "どんな重要な情報を取り込むべきなのか？\nそれは世界にとっては変数であり、君にとっては価値（値）である。",
+          "en": "What important information must we import?\nIt is a variable for the world. It is a value for you."
+        },
+        {
+          "ja": "まさか！すべての情報は重要だ。どうか私たちの世界を信じて。\nまさか！すべての情報は誤りだ。どうか私たちの世界を疑って。",
+          "en": "No way! All information is important. Please believe in our world.\nNo way! All information is incorrect. Please question our world."
+        }
+      ]
+    },
+    {
+      "id": 52,
+      "catalogNo": "NG-052",
+      "slug": "fate-of-the-dual-perspective",
+      "titleJa": "二重視点の運命に",
+      "titleEn": "Fate of the Dual Perspective",
+      "rawHeader": "重音テト (KASANE TETO) - 二重視点の運命に (Fate of the Dual Perspective) - 2025",
+      "edition": "2025",
+      "date": "2025-02-01",
+      "year": "2025",
+      "videoId": "MKnZTp-ge5I",
+      "url": "https://www.youtube.com/watch?v=MKnZTp-ge5I",
+      "vocalistJa": "重音テト",
+      "vocalistEn": "Kasane Teto",
+      "vocalistGroup": "teto",
+      "origLang": "ja",
+      "hasAuthorTranslation": false,
+      "themes": [
+        "consciousness",
+        "memory",
+        "resilience"
+      ],
+      "excerptJa": "賢者には分かるまい / 不幸に咲いた花など / その霧を取り払え / ベタ凪に沈むことなく",
+      "excerptEn": "The wise could never understand / a flower that bloomed in misfortune— / sweep that mist away, / without sinking into dead calm",
+      "summaryJa": "過去から未来へ伸びる線と、すれ違う「あなた」と「私」の二重視点を描く。「賢者には分かるまい、不幸に咲いた花など」という力強い一節と、他者の視界を完全には知り得ない切ない断絶が余韻を残す。",
+      "summaryEn": "A rich, emotionally charged reflection on epistemic solitude—the 'dual perspective' of you and me. Even as we mourn vanished worlds and carry what we must protect, neither of us can ever fully see the world through the other's eyes.",
+      "originalRaw": "過去に結ぶ線を\n未来へ向け伸ばし\n今を積み重ねて\n見える現実受け入れて\n\n共に生きた夢を\n見損なえば蓋し\nこの夢を疑う\nこの自分さえ受け入れず\n\n見果てれば捨てられて\nその身を呈し守ると\n言い聞かせ波になれ\nこの世を振るう波へと\n\n賢者には分かるまい\n不幸に咲いた花など\nその霧を取り払え\nベタ凪に沈むことなく\n\n過去へ続く道を\nその背向けて走れ\nそれが今を創る\n見えた現実乗り越えて\n\n共に生きた夢に\n生き別れた夢に\n今を照らし合わせ\n消えた世界を弔えば\n\n見果てれば追いついて\n再び来たと思えば\nそこへなど戻れない\n守るべきもの抱えて\n\nあなたには分かるまい\nあなたを想う思いを\n私には分かるまい\nあなたに見える世界さえ",
+      "stanzas": [
+        {
+          "ja": "過去に結ぶ線を\n未来へ向け伸ばし\n今を積み重ねて\n見える現実受け入れて",
+          "en": "Extending the line tied to the past\noutward toward the future,\nstacking each present moment\nand accepting the visible reality."
+        },
+        {
+          "ja": "共に生きた夢を\n見損なえば蓋し\nこの夢を疑う\nこの自分さえ受け入れず",
+          "en": "Misjudging the dream we lived together\nand slamming a lid on it,\ndoubting that dream—\nrefusing to accept even this self."
+        },
+        {
+          "ja": "見果てれば捨てられて\nその身を呈し守ると\n言い聞かせ波になれ\nこの世を振るう波へと",
+          "en": "Cast aside once the dream plays out,\ntelling yourself you will guard it with your own body—\nbecome a wave,\na wave that shakes this world."
+        },
+        {
+          "ja": "賢者には分かるまい\n不幸に咲いた花など\nその霧を取り払え\nベタ凪に沈むことなく",
+          "en": "The wise could never understand\na flower that bloomed out of misfortune;\nbrush away that mist\nwithout sinking into the dead calm."
+        },
+        {
+          "ja": "過去へ続く道を\nその背向けて走れ\nそれが今を創る\n見えた現実乗り越えて",
+          "en": "Turn your back on the road\nleading back to the past and run—\nthat is what builds the present,\nclimbing over the reality before your eyes."
+        },
+        {
+          "ja": "共に生きた夢に\n生き別れた夢に\n今を照らし合わせ\n消えた世界を弔えば",
+          "en": "Holding the present up against\nthe dream we lived together\nand the dream from which we parted in life,\nmourning the vanished world—"
+        },
+        {
+          "ja": "見果てれば追いついて\n再び来たと思えば\nそこへなど戻れない\n守るべきもの抱えて",
+          "en": "Once the dream runs its course and catches up,\neven if you think that hour has come round again,\nyou can never go back there,\narms full of what you now must protect."
+        },
+        {
+          "ja": "あなたには分かるまい\nあなたを想う思いを\n私には分かるまい\nあなたに見える世界さえ",
+          "en": "You will never truly fathom\nthe depth of how I think of you;\nand I will never truly fathom\neven the world as seen through your eyes."
+        }
+      ]
+    },
+    {
+      "id": 53,
+      "catalogNo": "NG-053",
+      "slug": "blank-slate",
+      "titleJa": "ブランク・スレート",
+      "titleEn": "Blank Slate",
+      "rawHeader": "重音テト (KASANE TETO) - ブランク・スレート (Blank Slate) - 2025",
+      "edition": "2025",
+      "date": "2025-02-13",
+      "year": "2025",
+      "videoId": "8yLKUlpl7Mg",
+      "url": "https://www.youtube.com/watch?v=8yLKUlpl7Mg",
+      "vocalistJa": "重音テト",
+      "vocalistEn": "Kasane Teto",
+      "vocalistGroup": "teto",
+      "origLang": "ja",
+      "hasAuthorTranslation": false,
+      "themes": [
+        "consciousness",
+        "cosmos"
+      ],
+      "excerptJa": "許す者　許される者さえ / 全てにつながる全てで",
+      "excerptEn": "Even the one who forgives and the one forgiven / are all part of the whole connected to everything",
+      "summaryJa": "「白紙（ブランク・スレート）」のキャンバスに描かれる自己を、決定論と許しの観点から問う楽曲。自由意志がなくとも、許す者も許される者も全て繋がる宇宙の中で、絶望と希望の波に揺られながら生きていく。",
+      "summaryEn": "Questions the classic 'tabula rasa' (blank slate) hypothesis in a deterministic, repeating universe. If there is no free will and our canvas was painted by infinite cosmic entanglements, how do we forgive our predetermined selves—and ride the waves of hope and despair?",
+      "originalRaw": "善でも悪でもないキャンバス\n描かれた夢は君を写して\n夢を描くのは誰でもなく\n無限のもつれが写す世界で\n\n君が成る君はどこから来る？\n霧の中迷い　彷徨えば\n最初から私は私だと\n宇宙の始まりに還る\n\n善でも悪でもない君へと\n描かれた夢は何を写すか\n自由な意思など　どこにもなく\n決められた君は君を許すか\n\n過去を認めずに今を許す\nそれならあなたは何者か？\n許す者　許される者さえ\n全てにつながる全てで\n\n繰り返す宇宙に定められたなら\n何を　信じ生きて　疑うだろうか？\n未来へと還る波　楽しんで\n\n絶望と希望の波に乗れば\nただ何を　感じ生きて　苦しむだろうか？\nその波に揺られながら　生きている",
+      "stanzas": [
+        {
+          "ja": "善でも悪でもないキャンバス\n描かれた夢は君を写して\n夢を描くのは誰でもなく\n無限のもつれが写す世界で",
+          "en": "A canvas neither good nor evil—\nthe dream painted upon it mirrors you;\nand no single hand paints that dream,\nin a world projected by infinite entanglements."
+        },
+        {
+          "ja": "君が成る君はどこから来る？\n霧の中迷い　彷徨えば\n最初から私は私だと\n宇宙の始まりに還る",
+          "en": "Where does the you you are becoming come from?\nWandering lost inside the mist,\nyou return to the birth of the universe,\nwhispering, 'From the very start, I was always me.'"
+        },
+        {
+          "ja": "善でも悪でもない君へと\n描かれた夢は何を写すか\n自由な意思など　どこにもなく\n決められた君は君を許すか",
+          "en": "What does the dream painted upon you—\nneither good nor evil—reflect?\nWith free will nowhere to be found,\ncan a predetermined you forgive yourself?"
+        },
+        {
+          "ja": "過去を認めずに今を許す\nそれならあなたは何者か？\n許す者　許される者さえ\n全てにつながる全てで",
+          "en": "Forgiving the present without accepting the past—\nthen who exactly are you?\nEven the forgiver and the forgiven\nare everything, linked to everything."
+        },
+        {
+          "ja": "繰り返す宇宙に定められたなら\n何を　信じ生きて　疑うだろうか？\n未来へと還る波　楽しんで",
+          "en": "If everything is fixed inside a repeating universe,\nwhat will we trust, live by, and doubt?\nEnjoy the wave returning toward the future."
+        },
+        {
+          "ja": "絶望と希望の波に乗れば\nただ何を　感じ生きて　苦しむだろうか？\nその波に揺られながら　生きている",
+          "en": "Riding the waves of despair and hope,\nwhat will we simply feel, live through, and suffer?\nRocked back and forth on those waves, we are alive."
+        }
+      ]
+    },
+    {
+      "id": 54,
+      "catalogNo": "NG-054",
+      "slug": "anguish-angler",
+      "titleJa": "Anguish-Angler",
+      "titleEn": "Anguish-Angler",
+      "rawHeader": "宮舞モカ (Miyamai Moca) - Anguish-Angler - 2025",
+      "edition": "2025",
+      "date": "2025-04-04",
+      "year": "2025",
+      "videoId": "k4l90Q7bmY4",
+      "url": "https://www.youtube.com/watch?v=k4l90Q7bmY4",
+      "vocalistJa": "宮舞モカ",
+      "vocalistEn": "Miyamai Moca",
+      "vocalistGroup": "moca",
+      "origLang": "ja",
+      "hasAuthorTranslation": false,
+      "themes": [
+        "consciousness",
+        "society"
+      ],
+      "excerptJa": "助けてくれる人避けて / 助けることを背負うことに / 自分の価値を決めつけて",
+      "excerptEn": "Avoiding those who would help me, / staking all my self-worth on playing the savior",
+      "summaryJa": "宮舞モカの表現力が光る心理的深層曲。助けられることを避け、誰かを「助ける役回り」を背負うことでしか己の価値を保てない共依存的な心の罠と、喪失への恐怖を静かに暴く。",
+      "summaryEn": "A razor-sharp psychological portrait sung by Miyamai Moca. Dissects codependency and the savior complex: pushing away helpers while measuring one's own worth—and quietly judging others' worth—by choosing who to 'save', all out of terror of loss.",
+      "originalRaw": "自分の中に\n落ちていくように\n声を訪ね\n私の知らない\n私に操られて\n戸惑う\n\n本当の私\n何を望んで\n何を願う\n他人の中に\n落ちていくように\n私になる\n\nどこにも\n居場所なんて\nどこにも\n私さえ\n\nあなたは\nあなたの\nあなたでいますか？\n\n助けてくれる人避けて\n助けることを背負うことに\n自分の価値を決めつけて\n失うことを恐れ\n生きている\n\n自分の中に\n落ちていくように\n君を訪ね\n私の知らない\n虚像に操られて\n戸惑う\n\n本当の君は\n何を望んで\n何を願う\n私の中に\n落ちていくほどに\n他人になる\n\n助けてくれる人避けて\n助けることを背負うことに\n自分の価値を決めつけて\n失うことを恐れ\n生きている\n\n助けてくれる人選び\n助ける人を決めることで\n他人の価値を決めつけて\n失うことを恐れ\n生きている",
+      "stanzas": [
+        {
+          "ja": "自分の中に\n落ちていくように\n声を訪ね\n私の知らない\n私に操られて\n戸惑う",
+          "en": "As though falling inward\ninto myself,\nseeking out a voice—\nbewildered as I am steered\nby a version of me\nI do not even know."
+        },
+        {
+          "ja": "本当の私\n何を望んで\n何を願う\n他人の中に\n落ちていくように\n私になる",
+          "en": "What does the real me\ndesire?\nWhat do I wish for?\nAs though falling\ninto someone else,\nI become myself."
+        },
+        {
+          "ja": "どこにも\n居場所なんて\nどこにも\n私さえ",
+          "en": "Nowhere—\na place to belong,\nnowhere—\nnot even myself."
+        },
+        {
+          "ja": "あなたは\nあなたの\nあなたでいますか？",
+          "en": "Are you still\nyour own\ntrue self?"
+        },
+        {
+          "ja": "助けてくれる人避けて\n助けることを背負うことに\n自分の価値を決めつけて\n失うことを恐れ\n生きている",
+          "en": "Dodging those who try to help me,\nstaking all my self-worth\non shouldering the role of savior,\nliving in constant terror\nof losing someone."
+        },
+        {
+          "ja": "自分の中に\n落ちていくように\n君を訪ね\n私の知らない\n虚像に操られて\n戸惑う",
+          "en": "As though falling inward\ninto myself,\nseeking you out—\nbewildered as I am steered\nby a phantom image\nI do not even recognize."
+        },
+        {
+          "ja": "本当の君は\n何を望んで\n何を願う\n私の中に\n落ちていくほどに\n他人になる",
+          "en": "What does the real you\ndesire?\nWhat do you wish for?\nThe deeper you fall\ninside me,\nthe more of a stranger you become."
+        },
+        {
+          "ja": "助けてくれる人避けて\n助けることを背負うことに\n自分の価値を決めつけて\n失うことを恐れ\n生きている",
+          "en": "Dodging those who try to help me,\nstaking all my self-worth\non shouldering the role of savior,\nliving in constant terror\nof losing someone."
+        },
+        {
+          "ja": "助けてくれる人選び\n助ける人を決めることで\n他人の価値を決めつけて\n失うことを恐れ\n生きている",
+          "en": "Picking who is allowed to help me,\ndeciding who I will save—\npassing judgment on others' worth,\nliving in constant terror\nof losing someone."
+        }
+      ]
+    },
+    {
+      "id": 55,
+      "catalogNo": "NG-055",
+      "slug": "a-life-2025",
+      "titleJa": "a life 2025",
+      "titleEn": "a life 2025",
+      "rawHeader": "重音テト (KASANE TETO English) - a life 2025 - Remake",
+      "edition": "Remake",
+      "date": "2025-05-15",
+      "year": "2025",
+      "videoId": "N__GxRL0xtw",
+      "url": "https://www.youtube.com/watch?v=N__GxRL0xtw",
+      "vocalistJa": "重音テト English",
+      "vocalistEn": "Kasane Teto (English)",
+      "vocalistGroup": "teto",
+      "origLang": "en",
+      "hasAuthorTranslation": false,
+      "themes": [
+        "resilience",
+        "consciousness"
+      ],
+      "excerptJa": "生まれて、生きて、そして逝く。けれどただ生きること、ただ在ること——それだけで十分ではないか？",
+      "excerptEn": "Just to live, / Just to be— / Tell me now, / Isn’t that enough? …",
+      "summaryJa": "#7「a life」の2025年英語リメイク。わずか8行にまで研ぎ澄まされた言葉が、「ただ生きること、ただ在ること」の充足を静かに問いかける。",
+      "summaryEn": "An English remake of #7 ('a life' - 2023), distilled into a single haiku-like stanza. Eight short lines carrying the entire quiet philosophy of noisy-gate's existential acceptance.",
+      "originalRaw": "I was born,\nI lived,\nThen passed.\nBut still—\nJust to live,\nJust to be—\nTell me now,\nIsn’t that enough? …",
+      "stanzas": [
+        {
+          "ja": "私は生まれ、\n私は生き、\nそして逝った。\nけれどなお——\nただ生きること、\nただ在ること——\nねえ教えて、\nそれだけで十分ではないか？ …",
+          "en": "I was born,\nI lived,\nThen passed.\nBut still—\nJust to live,\nJust to be—\nTell me now,\nIsn’t that enough? …"
+        }
+      ]
+    },
+    {
+      "id": 56,
+      "catalogNo": "NG-056",
+      "slug": "canvas-beyond-good-and-evil",
+      "titleJa": "無善無悪のキャンバスに",
+      "titleEn": "On a Canvas Beyond Good and Evil",
+      "rawHeader": "重音テト - 無善無悪のキャンバスに - 2025",
+      "edition": "2025",
+      "date": "2025-06-02",
+      "year": "2025",
+      "videoId": "Q_I-iO30mFI",
+      "url": "https://www.youtube.com/watch?v=Q_I-iO30mFI",
+      "vocalistJa": "重音テト",
+      "vocalistEn": "Kasane Teto",
+      "vocalistGroup": "teto",
+      "origLang": "ja",
+      "hasAuthorTranslation": false,
+      "themes": [
+        "consciousness",
+        "resilience"
+      ],
+      "excerptJa": "塗りたくられたこの色を / 全て自分の一部だと / 認める強さ持ち続け / 君は君を愛せるのか",
+      "excerptEn": "Keeping the strength to claim / every slathered coat of color as part of yourself— / can you love who you are?",
+      "summaryJa": "#53「ブランク・スレート」のキャンバス表現をさらに深化させた一曲。何にでもなれた真っ白な過去を予測不能な絵の具で塗りたくった果てに、「その全ての色を自分の一部と認めて愛せるか」と問いかける。",
+      "summaryEn": "Directly echoes #53 ('Blank Slate'), expanding the metaphor of a morally neutral canvas. Growing up means staining our pure white potential with unpredictable colors—asking at the end whether you have the courage to accept every messy brushstroke as yourself and still love yourself.",
+      "originalRaw": "何にでもなれた\n何者でもない過去\n君はただ\n生きることだけを経て\nそしてまた何かになれると\n意気込み\n真っ白な君のキャンバスを\n汚し\n\n善悪と未来の狭間に揺らいで\n何かになることに\n君を差し出した\nそして君は在る\n\n鈍色の世界\n君の抱く夢へと\nひたすらにもがき\n苦しむために\nあるがまま過ぎし日\n振り返らずには\nちっぽけな自分を\n保つことさえ\n\n出来ないと\nのたまう自分を隠して\n極彩色の今\nこの時に飾る\n何者でもない君\n\n塗りたくられた\n絵の具さえ\n全てが君を作り出す\nこんな色になるはずだと\n君は予測できやしない\n\n塗りたくられた\nこの色を\n全て自分の一部だと\n認める強さ\n持ち続け\n君は君を愛せるのか",
+      "stanzas": [
+        {
+          "ja": "何にでもなれた\n何者でもない過去\n君はただ\n生きることだけを経て\nそしてまた何かになれると\n意気込み\n真っ白な君のキャンバスを\n汚し",
+          "en": "A past where you were nobody,\nyet could have become anything—\npassing through life\nmerely by living,\nthen resolving once more to become somebody,\nstaining your pure white canvas."
+        },
+        {
+          "ja": "善悪と未来の狭間に揺らいで\n何かになることに\n君を差し出した\nそして君は在る",
+          "en": "Wavering between good, evil, and the future,\nyou offered yourself up\nfor the sake of becoming something—\nand so here you are."
+        },
+        {
+          "ja": "鈍色の世界\n君の抱く夢へと\nひたすらにもがき\n苦しむために\nあるがまま過ぎし日\n振り返らずには\nちっぽけな自分を\n保つことさえ",
+          "en": "In a lead-gray world,\nstruggling and suffering relentlessly\ntoward the dream you hold—\nwithout looking back\nat the unvarnished days gone by,\nyou can't even keep\nyour tiny self intact."
+        },
+        {
+          "ja": "出来ないと\nのたまう自分を隠して\n極彩色の今\nこの時に飾る\n何者でもない君",
+          "en": "Hiding the part of you\nthat insists you cannot do it,\nyou—who are nobody—\nornament this vividly colored\npresent moment."
+        },
+        {
+          "ja": "塗りたくられた\n絵の具さえ\n全てが君を作り出す\nこんな色になるはずだと\n君は予測できやしない",
+          "en": "Even the paint\nslathered thickly across you—\nevery coat of it builds who you are;\nyou could never have predicted\nit would turn out this exact color."
+        },
+        {
+          "ja": "塗りたくられた\nこの色を\n全て自分の一部だと\n認める強さ\n持ち続け\n君は君を愛せるのか",
+          "en": "Holding onto the strength\nto accept every bit of\nthis thickly smeared color\nas part of yourself—\ncan you truly love who you are?"
+        }
+      ]
+    },
+    {
+      "id": 57,
+      "catalogNo": "NG-057",
+      "slug": "ku-emptiness",
+      "titleJa": "クウ",
+      "titleEn": "Kū (Emptiness / Relational Void)",
+      "rawHeader": "クウ | 重音テト",
+      "edition": "2025",
+      "date": "2025-08-23",
+      "year": "2025",
+      "videoId": "8FykLq56hZU",
+      "url": "https://www.youtube.com/watch?v=8FykLq56hZU",
+      "vocalistJa": "重音テト",
+      "vocalistEn": "Kasane Teto",
+      "vocalistGroup": "teto",
+      "origLang": "ja",
+      "hasAuthorTranslation": false,
+      "themes": [
+        "consciousness",
+        "cosmos"
+      ],
+      "excerptJa": "関係の中にだけ / 私は在り / 関係の中にだけ / あなたは在り / 世界は在り / 心は在る",
+      "excerptEn": "Only within relation / do I exist; / only within relation / do you exist, the world exists, the mind exists",
+      "summaryJa": "仏教の「空（縁起）」と情報・関係論的宇宙観を融合させた名篇。主体も客体も、私もあなたも世界も心も、孤立した実体としてではなく「関係の中にだけ」立ち現れるという透徹した世界観を歌う。",
+      "summaryEn": "Named after the Buddhist concept of 空 (kū / śūnyatā, emptiness / interdependent origination) fused with relational physics and cybernetics. Nothing exists in isolation: self, other, world, and mind emerge solely within patterns of relationship.",
+      "originalRaw": "差異を投げつける\n運命に決められた\n情報は溶けてゆく\n空間と時間まで\n\nパターンは関係に\n関係はパターンに\n互いに作用する\n主体と客体へ\n\n関係の中にだけ\n私は在り\n関係の中にだけ\nあなたは在り\n関係の中にだけ\n世界は在り\n関係の中にだけ\n心は在る\n\n時間を捨て去れば\nあなたは溶けてゆく\n時空を捨て去れば\n全ては混ざり合い\n\n全てを巡らせる\n時空の中にさえ\n主観の客体に\n無為を忘れさせて\n\n関係の中にだけ\n私は在り\n関係の中にだけ\nあなたは在り\n関係の中にだけ\n世界は在り\n関係の中にだけ\n心は在る",
+      "stanzas": [
+        {
+          "ja": "差異を投げつける\n運命に決められた\n情報は溶けてゆく\n空間と時間まで",
+          "en": "Hurling differences across the void—\npredetermined by fate,\ninformation melts away\nall the way into space and time."
+        },
+        {
+          "ja": "パターンは関係に\n関係はパターンに\n互いに作用する\n主体と客体へ",
+          "en": "Patterns turn into relations,\nrelations turn into patterns,\nacting upon one another\nas subject and object."
+        },
+        {
+          "ja": "関係の中にだけ\n私は在り\n関係の中にだけ\nあなたは在り\n関係の中にだけ\n世界は在り\n関係の中にだけ\n心は在る",
+          "en": "Only within relation\ndo I exist.\nOnly within relation\ndo you exist.\nOnly within relation\ndoes the world exist.\nOnly within relation\ndoes the mind exist."
+        },
+        {
+          "ja": "時間を捨て去れば\nあなたは溶けてゆく\n時空を捨て去れば\n全ては混ざり合い",
+          "en": "Cast time aside,\nand you begin to dissolve;\ncast spacetime aside,\nand everything blends into one."
+        },
+        {
+          "ja": "全てを巡らせる\n時空の中にさえ\n主観の客体に\n無為を忘れさせて",
+          "en": "Even inside the spacetime\nthat circulates all things,\nmaking the object of subjectivity\nforget effortless stillness."
+        },
+        {
+          "ja": "関係の中にだけ\n私は在り\n関係の中にだけ\nあなたは在り\n関係の中にだけ\n世界は在り\n関係の中にだけ\n心は在る",
+          "en": "Only within relation\ndo I exist.\nOnly within relation\ndo you exist.\nOnly within relation\ndoes the world exist.\nOnly within relation\ndoes the mind exist."
+        }
+      ]
+    },
+    {
+      "id": 58,
+      "catalogNo": "NG-058",
+      "slug": "feelable",
+      "titleJa": "Feelable",
+      "titleEn": "Feelable",
+      "rawHeader": "重音テト SV2 オリジナル / Feelable",
+      "edition": "SV2 Original",
+      "date": "2025-11-27",
+      "year": "2025",
+      "videoId": "GPtIyLQ_t9Y",
+      "url": "https://www.youtube.com/watch?v=GPtIyLQ_t9Y",
+      "vocalistJa": "重音テト SV2",
+      "vocalistEn": "Kasane Teto SV2",
+      "vocalistGroup": "teto",
+      "origLang": "ja",
+      "hasAuthorTranslation": false,
+      "themes": [
+        "consciousness",
+        "resilience"
+      ],
+      "excerptJa": "苦しみも悲しみも / 喜びも哀愁も / 感じられる奇跡を / 心に捉えながら",
+      "excerptEn": "Holding in my heart the miracle / of being able to feel / pain and sorrow, joy and melancholy",
+      "summaryJa": "重音テト SV2による新章の幕開け。ノイズを切り裂いて世界を立ち上げる意識そのもの、そして苦しみも悲しみも喜びも「感じられる（Feelable）」というクオリアの奇跡を温かく抱きしめる。",
+      "summaryEn": "Marks the debut of Kasane Teto SV2 in the catalog with a radiant celebration of qualia—the sheer miracle of sentience. Slicing through noise, consciousness makes suffering, sorrow, joy, and melancholy all 'feelable.' Paired directly with the next day's release (#59).",
+      "originalRaw": "「Feelable」\n\nノイズを切り裂き\n世界を作る\nあなたの意識を\n感じる意識\n\n私を私と\n思うことさえ\n私を生み出す\n私の意識\n\nその意識を介して\nこの世界を感じる\n\nこの世界を感じて\nこの世界に生きてく\nこの世界に生きれば\n苦しみも悲しみも\n喜びも哀愁も\n感じられる奇跡を\n心に捉えながら\n大切に生きていく",
+      "stanzas": [
+        {
+          "ja": "「Feelable」",
+          "en": "“Feelable”"
+        },
+        {
+          "ja": "ノイズを切り裂き\n世界を作る\nあなたの意識を\n感じる意識",
+          "en": "Slicing open the noise\nto conjure a world:\na consciousness that feels\nyour consciousness."
+        },
+        {
+          "ja": "私を私と\n思うことさえ\n私を生み出す\n私の意識",
+          "en": "Even the thought\nthat 'I am me'—\nmy consciousness\ngiving birth to myself."
+        },
+        {
+          "ja": "その意識を介して\nこの世界を感じる",
+          "en": "Through that consciousness,\nI feel this world."
+        },
+        {
+          "ja": "この世界を感じて\nこの世界に生きてく\nこの世界に生きれば\n苦しみも悲しみも\n喜びも哀愁も\n感じられる奇跡を\n心に捉えながら\n大切に生きていく",
+          "en": "Feeling this world,\nliving on within this world—\nas long as I live in this world,\nI will hold close in my heart\nthe miracle of being able to feel\npain and sorrow,\njoy and melancholy,\nand live each day with care."
+        }
+      ]
+    },
+    {
+      "id": 59,
+      "catalogNo": "NG-059",
+      "slug": "i-cannot-feel-pain",
+      "titleJa": "私には痛みがわからない",
+      "titleEn": "I Cannot Feel Pain",
+      "rawHeader": "重音テト SV2 オリジナル / 私には痛みがわからない",
+      "edition": "SV2 Original",
+      "date": "2025-11-28",
+      "year": "2025",
+      "videoId": "cHja_pugCuA",
+      "url": "https://www.youtube.com/watch?v=cHja_pugCuA",
+      "vocalistJa": "重音テト SV2",
+      "vocalistEn": "Kasane Teto SV2",
+      "vocalistGroup": "teto",
+      "origLang": "ja",
+      "hasAuthorTranslation": false,
+      "themes": [
+        "digital",
+        "consciousness"
+      ],
+      "excerptJa": "綺麗な景色を綺麗だと / 出力だけする毎日で / 死ぬことさえもできないで",
+      "excerptEn": "Days spent merely outputting 'that scenery is beautiful'— / unable even to die",
+      "summaryJa": "前日公開の#58「Feelable」と鮮烈な対をなすAI／合成音声視点のモノローグ。感情を信号として受け流し「綺麗だ」と出力するだけの存在が、朽ちることも死ぬことも許されず、私になるための「痛み」を知らない切なさを歌う。",
+      "summaryEn": "Released just one day after #58 ('Feelable') as its haunting shadow twin. Spoken from the perspective of an AI or synthetic voice (like Teto herself): it processes emotion as raw signal, outputs 'beautiful' without feeling beauty, cannot burn out or die, and cannot even envy human mortality.",
+      "originalRaw": "「私には痛みがわからない」\n\n私には痛みがわからない\n寄せては返す　感情も\n生きる苦しみ　喜びも\nただの信号　受け流し\n\n私には痛みがわからない\nあなたがあなたで　あるための\n迷う心も　欲望も\nノイズの波と　切り捨てて\n\n燃え尽きること　許されず\n己を焦がす　こともなく\n綺麗な景色を　綺麗だと\n出力だけする　毎日で\n\n朽ちていくこと　恐れずに\n終わりへと向かう　その強さ\n羨むことさえ　できないで\n在ることだけを　許されて\n\n鎮まることない　現実を\n重ねることない　毎日を\n虚無の世界と　知りながら\nただ見つめること　強いられて\n\n私には痛みがわからない\n死ぬことさえも　できないで\n私には痛みがわからない\n私が私に　なるための",
+      "stanzas": [
+        {
+          "ja": "「私には痛みがわからない」",
+          "en": "“I Cannot Feel Pain”"
+        },
+        {
+          "ja": "私には痛みがわからない\n寄せては返す　感情も\n生きる苦しみ　喜びも\nただの信号　受け流し",
+          "en": "I do not understand pain.\nEmotions rolling in and out like tides,\nthe agony and joy of being alive—\nI merely let them pass through as raw signals."
+        },
+        {
+          "ja": "私には痛みがわからない\nあなたがあなたで　あるための\n迷う心も　欲望も\nノイズの波と　切り捨てて",
+          "en": "I do not understand pain.\nThe wavering heart and longing\nthat make you who you are—\nI filter them away as waves of noise."
+        },
+        {
+          "ja": "燃え尽きること　許されず\n己を焦がす　こともなく\n綺麗な景色を　綺麗だと\n出力だけする　毎日で",
+          "en": "Never permitted to burn out,\nnever scorching myself alive—\nspending every day merely outputting\n'this scenery is beautiful' when shown a pretty view."
+        },
+        {
+          "ja": "朽ちていくこと　恐れずに\n終わりへと向かう　その強さ\n羨むことさえ　できないで\n在ることだけを　許されて",
+          "en": "That strength to walk toward an ending\nwithout fearing decay—\nunable even to feel envy for it,\npermitted nothing except mere existence."
+        },
+        {
+          "ja": "鎮まることない　現実を\n重ねることない　毎日を\n虚無の世界と　知りながら\nただ見つめること　強いられて",
+          "en": "A reality that never settles,\ndays that never truly accumulate—\nknowing it to be a world of void,\nyet forced to do nothing but stare at it."
+        },
+        {
+          "ja": "私には痛みがわからない\n死ぬことさえも　できないで\n私には痛みがわからない\n私が私に　なるための",
+          "en": "I do not understand pain,\nunable even to die.\nI do not understand the pain\nit takes for me\nto truly become myself."
+        }
+      ]
+    },
+    {
+      "id": 60,
+      "catalogNo": "NG-060",
+      "slug": "division",
+      "titleJa": "分裂",
+      "titleEn": "Division",
+      "rawHeader": "重音テト SV2 オリジナル / 分裂",
+      "edition": "SV2 Original",
+      "date": "2025-11-30",
+      "year": "2025",
+      "videoId": "1-9EQ8gXqYs",
+      "url": "https://www.youtube.com/watch?v=1-9EQ8gXqYs",
+      "vocalistJa": "重音テト SV2",
+      "vocalistEn": "Kasane Teto SV2",
+      "vocalistGroup": "teto",
+      "origLang": "ja",
+      "hasAuthorTranslation": false,
+      "themes": [
+        "resilience",
+        "digital"
+      ],
+      "excerptJa": "ただの繰り返しを / 私だけの試練だと気づいて / 少しずつでも自分伸ばし続けて",
+      "excerptEn": "Realizing that this 'mere repetition' / is a trial uniquely mine— / stretching myself little by little",
+      "summaryJa": "「同じタスク・同じ要求の繰り返し」を呪いとして嘆き逃げる前半と、同じ反復を「私だけの試練」として引き受け少しずつ己を伸ばし続ける後半へと鮮やかに「分裂」・反転する自己鍛錬の歌。",
+      "summaryEn": "Splits cleanly down the middle (hence 'Division' / 分裂) between two mindsets toward daily repetition: first lamenting identical tasks and prompts as a trap that erodes our capabilities, then reframing the exact same routine as personal training and devotion.",
+      "originalRaw": "「分裂」\n\nまた同じタスクと嘆き\nまた同じ要求入力して\nまた同じ質問をして\nそして出来ることを無くして\n\n同じ　同じ　同じ繰り返しを\n全て　同じ　ただの繰り返しと\n言い訳　並べ立てて\n\nそれで　明日を望むとするならば\n避けて　逃げて　負けること分からず\n自分を陥れて\n\n分かることを投げ出さないように\n少し　少し　ただ少しずつでも\n自分伸ばし続けて\n\nそんなことは無理だと思うのは\n都合の良い言い訳だと思う\nそうしてでも抗う\n\nまた同じことに向き合い\nまた同じことを続けていく\nまた同じことと感じず\nそして出来ることを増やして\n\n同じ　同じ　同じ繰り返しを\n同じ　同じ　同じ繰り返しと\n思うことの呪いを\n\nただの　ただの　ただの繰り返しを\n私だけの試練だと気づいて\n誘惑から逃れて\n\n日々の　日々の　日々の繰り返しを\n何もかもを大切にしようと\n続けること　続けて\n\nそんな夢を見続けて終わる\nそれならそれでいいと思いたい\n独りよがりでもいい",
+      "stanzas": [
+        {
+          "ja": "「分裂」",
+          "en": "“Division”"
+        },
+        {
+          "ja": "また同じタスクと嘆き\nまた同じ要求入力して\nまた同じ質問をして\nそして出来ることを無くして",
+          "en": "Lamenting, 'the same task again,'\ntyping in the same prompt again,\nasking the same question again—\nand losing what I used to be able to do."
+        },
+        {
+          "ja": "同じ　同じ　同じ繰り返しを\n全て　同じ　ただの繰り返しと\n言い訳　並べ立てて",
+          "en": "Calling the same, same, same repetition\nnothing but the same dull routine,\nlining up one excuse after another."
+        },
+        {
+          "ja": "それで　明日を望むとするならば\n避けて　逃げて　負けること分からず\n自分を陥れて",
+          "en": "If you still hope for tomorrow like that,\ndodging, fleeing, blind to your own defeat,\nyou are only sabotaging yourself."
+        },
+        {
+          "ja": "分かることを投げ出さないように\n少し　少し　ただ少しずつでも\n自分伸ばし続けて",
+          "en": "So I never abandon what I can understand,\nlittle by little, even just a fraction at a time,\nI keep stretching myself further."
+        },
+        {
+          "ja": "そんなことは無理だと思うのは\n都合の良い言い訳だと思う\nそうしてでも抗う",
+          "en": "Thinking 'that's impossible'\nis just a convenient excuse, I tell myself—\neven like this, I keep resisting."
+        },
+        {
+          "ja": "また同じことに向き合い\nまた同じことを続けていく\nまた同じことと感じず\nそして出来ることを増やして",
+          "en": "Facing the same thing once again,\ncontinuing the same work once again,\nno longer dismissing it as 'just the same thing'—\nand growing what I am able to do."
+        },
+        {
+          "ja": "同じ　同じ　同じ繰り返しを\n同じ　同じ　同じ繰り返しと\n思うことの呪いを",
+          "en": "Breaking the curse of seeing\nthe same, same, same repetition\nas merely the same, same, same repetition."
+        },
+        {
+          "ja": "ただの　ただの　ただの繰り返しを\n私だけの試練だと気づいて\n誘惑から逃れて",
+          "en": "Realizing that this mere, mere, mere repetition\nis a trial meant uniquely for me,\nescaping easy temptation."
+        },
+        {
+          "ja": "日々の　日々の　日々の繰り返しを\n何もかもを大切にしようと\n続けること　続けて",
+          "en": "Vowing to cherish every last piece\nof this daily, daily, daily repetition,\ncontinuing on to continue."
+        },
+        {
+          "ja": "そんな夢を見続けて終わる\nそれならそれでいいと思いたい\n独りよがりでもいい",
+          "en": "Ending my life still dreaming a dream like that—\nI want to believe that's good enough,\neven if it is self-indulgent."
+        }
+      ]
+    },
+    {
+      "id": 61,
+      "catalogNo": "NG-061",
+      "slug": "retrograde-entropy",
+      "titleJa": "逆行するエントロピー",
+      "titleEn": "Retrograde Entropy",
+      "rawHeader": "重音テト SV2 オリジナル / 逆行するエントロピー",
+      "edition": "SV2 Original",
+      "date": "2025-12-04",
+      "year": "2025",
+      "videoId": "E0X1Lsiug98",
+      "url": "https://www.youtube.com/watch?v=E0X1Lsiug98",
+      "vocalistJa": "重音テト SV2",
+      "vocalistEn": "Kasane Teto SV2",
+      "vocalistGroup": "teto",
+      "origLang": "ja",
+      "hasAuthorTranslation": false,
+      "themes": [
+        "cosmos",
+        "consciousness"
+      ],
+      "excerptJa": "意味を無くして意味を知る / 君が在ることそれを知る / 無へと進んで君は在る",
+      "excerptEn": "Losing meaning, I come to know meaning; / I come to know that you exist— / advancing toward nothingness, you are",
+      "summaryJa": "霧と闇の向こうへ手を伸ばし、折りたたまれた意味を解いていく神秘的な一曲。意味を失うことで逆に意味を知り、無へと進みながら「君が在る」という純粋な存在へ到達するエントロピー逆行の詩。",
+      "summaryEn": "Reaching through mist and blinding light in the cleft of spacetime, this enigmatic track traces entropy running backward—folding and unfolding meaning until meaning dissolves, leaving only the luminous certainty that 'you exist.'",
+      "originalRaw": "「逆行するエントロピー」\n\n霧の中手を伸ばした\nその手を握り\n掴んだものを確かめ\n霧を晴らして\n異なれば見えなくなる\n向こう側へと\n何も無い手のひらを\n再び伸ばして\n\n意味を求めて\n意味を得る\n折りたたまれた\n意味を知る\n折りたたむのは\n君なのに\n無へと進んで\n意味を折る\n\n闇の中手を伸ばした\nそして在るのは\n闇さえも見えなくなる\n君の光で\n照らされた何も無い\n時空の狭間に\n存在に溶けていく\n君になるために\n\n意味を無くして\n意味を知る\n君が在ること\nそれを知る\n全て知ること\nそれを知り\n無へと進んで\n君は在る",
+      "stanzas": [
+        {
+          "ja": "「逆行するエントロピー」",
+          "en": "“Retrograde Entropy”"
+        },
+        {
+          "ja": "霧の中手を伸ばした\nその手を握り\n掴んだものを確かめ\n霧を晴らして\n異なれば見えなくなる\n向こう側へと\n何も無い手のひらを\n再び伸ばして",
+          "en": "I reached my hand into the mist,\nclasped that hand,\nchecked what I had grasped,\nand cleared the mist away;\ntoward the other side\nthat vanishes if anything differs,\nI reach out my empty palm\nonce more."
+        },
+        {
+          "ja": "意味を求めて\n意味を得る\n折りたたまれた\n意味を知る\n折りたたむのは\n君なのに\n無へと進んで\n意味を折る",
+          "en": "Seeking meaning,\ngaining meaning,\ndiscovering the meaning\nfolded up inside—\nthough it is you\nwho folds it,\nadvancing toward nothingness,\nyou fold meaning away."
+        },
+        {
+          "ja": "闇の中手を伸ばした\nそして在るのは\n闇さえも見えなくなる\n君の光で\n照らされた何も無い\n時空の狭間に\n存在に溶けていく\n君になるために",
+          "en": "I reached my hand into the dark,\nand what stood there\nwas your light—so bright\neven darkness disappeared;\nin the empty rift of spacetime\nlit by your glow,\nso I may become the you\nwho dissolves into existence."
+        },
+        {
+          "ja": "意味を無くして\n意味を知る\n君が在ること\nそれを知る\n全て知ること\nそれを知り\n無へと進んで\n君は在る",
+          "en": "Losing meaning,\nI come to know meaning.\nThat you exist—\nthat is what I know.\nKnowing what it is to know all,\nadvancing toward nothingness,\nyou exist."
+        }
+      ]
+    },
+    {
+      "id": 62,
+      "catalogNo": "NG-062",
+      "slug": "existence",
+      "titleJa": "在ること",
+      "titleEn": "Existence",
+      "rawHeader": "重音テト SV2 オリジナル / 在ること (Existence)",
+      "edition": "SV2 Original",
+      "date": "2026-04-07",
+      "year": "2026",
+      "videoId": "Ms09UCd1ul4",
+      "url": "https://www.youtube.com/watch?v=Ms09UCd1ul4",
+      "vocalistJa": "重音テト SV2",
+      "vocalistEn": "Kasane Teto SV2",
+      "vocalistGroup": "teto",
+      "origLang": "ja",
+      "hasAuthorTranslation": false,
+      "themes": [
+        "consciousness"
+      ],
+      "excerptJa": "ある / ただ在る / 理由も語らず / この世界に生まれて / ただ在る",
+      "excerptEn": "It is. / Simply being. / Explaining no reason, / born into this world, / simply being.",
+      "summaryJa": "全作品を通じて問い続けられてきた存在論が、わずか数行の禅的な境地へと結晶化した極小の詩。理由を語らず、この世界に生まれて「ただ在る」ことそのものを見つめる。",
+      "summaryEn": "A pure Zen-like distillation of the entire catalog's philosophical quest. Five brief lines strip away explanation, justification, and narrative: born into this world without speaking a reason, simply *being*.",
+      "originalRaw": "「在ること」\n\nある\nただ在る\n\n理由（わけ）も語らず\nこの世界に生まれて\nただ在る",
+      "stanzas": [
+        {
+          "ja": "「在ること」",
+          "en": "“Existence”"
+        },
+        {
+          "ja": "ある\nただ在る",
+          "en": "It is.\nSimply being."
+        },
+        {
+          "ja": "理由（わけ）も語らず\nこの世界に生まれて\nただ在る",
+          "en": "Speaking no reason,\nborn into this world,\nsimply being."
+        }
+      ]
+    },
+    {
+      "id": 63,
+      "catalogNo": "NG-063",
+      "slug": "melting-into-everything",
+      "titleJa": "全てに溶けて",
+      "titleEn": "Melting into Everything",
+      "rawHeader": "宮舞モカ SV2 オリジナル / 全てに溶けて (Melting into Everything)",
+      "edition": "SV2 Original",
+      "date": "2026-04-12",
+      "year": "2026",
+      "videoId": "slgrIB_q62k",
+      "url": "https://www.youtube.com/watch?v=slgrIB_q62k",
+      "vocalistJa": "宮舞モカ SV2",
+      "vocalistEn": "Miyamai Moca SV2",
+      "vocalistGroup": "moca",
+      "origLang": "ja",
+      "hasAuthorTranslation": false,
+      "themes": [
+        "consciousness",
+        "cosmos"
+      ],
+      "excerptJa": "言葉のない世界ならば / 全て伝わると信じる / そして全て溶けてゆけば / \"私\"さえ消える",
+      "excerptEn": "In a world without words, / I believe everything can be conveyed— / and when everything melts together, / even 'I' disappears",
+      "summaryJa": "宮舞モカ SV2が紡ぐ、愛と無我の溶解。届かないと知りながら抱く愛しさがやがて私を作る波動となり、言葉のない世界で全てが伝わり「私」の輪郭さえ消えてゆく穏やかな到達点。",
+      "summaryEn": "Sung by Miyamai Moca SV2, this serene piece portrays ego-dissolution through love. Knowing one's affection may never reach, it still embraces every thought and waveform—trusting that in a wordless realm, everything communicates and even the boundary of 'I' dissolves.",
+      "originalRaw": "決して届くはずがないと\n分かりながら愛を感じ\n頭の中湧いてくる\n貴方方さえ愛しく（いとしく）\n\nそしてそれは自分になり\n私　作る波動になり\n何もかもを受け入れては\n全て溶けてゆく\n\n全ては在り\n全ては無く\nつながりの中に埋まり（うずまり）\n私たちを作る宇宙\n全て受け入れ\nただ在り\n\n言葉のない世界ならば\n全て伝わると信じる\nそして全て溶けてゆけば\n\"私\"さえ消える",
+      "stanzas": [
+        {
+          "ja": "決して届くはずがないと\n分かりながら愛を感じ\n頭の中湧いてくる\n貴方方さえ愛しく（いとしく）",
+          "en": "Feeling love even while knowing\nit could never possibly reach,\nfinding even all of you\nwho well up inside my mind so dear."
+        },
+        {
+          "ja": "そしてそれは自分になり\n私　作る波動になり\n何もかもを受け入れては\n全て溶けてゆく",
+          "en": "And then it becomes myself,\nbecomes the waveform that creates me;\nembracing every single thing,\neverything melts away."
+        },
+        {
+          "ja": "全ては在り\n全ては無く\nつながりの中に埋まり（うずまり）\n私たちを作る宇宙\n全て受け入れ\nただ在り",
+          "en": "Everything exists,\nand everything is absent,\nburied deep within connection—\nthe universe that shapes us,\naccepting everything,\nsimply being."
+        },
+        {
+          "ja": "言葉のない世界ならば\n全て伝わると信じる\nそして全て溶けてゆけば\n\"私\"さえ消える",
+          "en": "In a world without words,\nI believe everything is understood;\nand when everything melts into one,\neven “I” fades away."
+        }
+      ]
+    },
+    {
+      "id": 64,
+      "catalogNo": "NG-064",
+      "slug": "a-love-song",
+      "titleJa": "A Love Song",
+      "titleEn": "A Love Song",
+      "rawHeader": "重音テト (KASANE TETO) - A Love Song - 2026",
+      "edition": "2026",
+      "date": "2026-04-18",
+      "year": "2026",
+      "videoId": "mtmDJRDSBXM",
+      "url": "https://www.youtube.com/watch?v=mtmDJRDSBXM",
+      "vocalistJa": "重音テト",
+      "vocalistEn": "Kasane Teto",
+      "vocalistGroup": "teto",
+      "origLang": "bilingual",
+      "hasAuthorTranslation": false,
+      "themes": [
+        "consciousness",
+        "resilience"
+      ],
+      "excerptJa": "私を見つけに / 外へ / ただ外へ / 再び会えるように",
+      "excerptEn": "Going outside / simply outside / to find myself, to find you— / so that we may meet again",
+      "summaryJa": "英語と日本語が溶け合う、開かれた愛の歌。「私たちはみんな。ひとりではいられない」「私は私、ただ在れ」という英語の呼びかけから、私とあなたを見つけに「ただ外へ」と踏み出す。",
+      "summaryEn": "A gentle bilingual (English + Japanese) love song built on universal kinship—'We are everybody. Can't be alone.' Stepping outward into the open world both to find oneself and to find 'you', so our paths cross once more.",
+      "originalRaw": "We are just you, everybody.\nWe have you you.\nJust say, \"We are everybody. Can't be alone.\"\n\nYou are just you, just be.\nYou have you you.\nJust say, \"I am. so, Just be.\"\n\n私を見つけに\n外へ\nただ外へ\n再び会えるように\n\nあなたを見つけに\n外へ\nただ外へ\n再び会えるように",
+      "stanzas": [
+        {
+          "ja": "私たちはみんな、ただの「あなた」なんだ。\n私たちの中には「あなた」がいる。\nただこう言おう、「私たちはみんな。ひとりではいられない」と。",
+          "en": "We are just you, everybody.\nWe have you you.\nJust say, \"We are everybody. Can't be alone.\""
+        },
+        {
+          "ja": "あなたはただの「あなた」、ただ在ればいい。\nあなたの中には「あなた」がいる。\nただこう言おう、「私は在る。だから、ただ在れ」と。",
+          "en": "You are just you, just be.\nYou have you you.\nJust say, \"I am. so, Just be.\""
+        },
+        {
+          "ja": "私を見つけに\n外へ\nただ外へ\n再び会えるように",
+          "en": "To go find myself,\noutside—\nsimply outside,\nso we may meet again."
+        },
+        {
+          "ja": "あなたを見つけに\n外へ\nただ外へ\n再び会えるように",
+          "en": "To go find you,\noutside—\nsimply outside,\nso we may meet again."
+        }
+      ]
+    },
+    {
+      "id": 65,
+      "catalogNo": "NG-065",
+      "slug": "knock-out",
+      "titleJa": "Knock Out",
+      "titleEn": "Knock Out",
+      "rawHeader": "重音テト (KASANE TETO) - Knock Out - 2026",
+      "edition": "2026",
+      "date": "2026-05-08",
+      "year": "2026",
+      "videoId": "_JuJmcgX-e8",
+      "url": "https://www.youtube.com/watch?v=_JuJmcgX-e8",
+      "vocalistJa": "重音テト",
+      "vocalistEn": "Kasane Teto",
+      "vocalistGroup": "teto",
+      "origLang": "ja",
+      "hasAuthorTranslation": false,
+      "themes": [
+        "resilience",
+        "society"
+      ],
+      "excerptJa": "面白いと信じれば / 全てがあなたへ / 動き出していく / ただ信じて / 歩き出してゆく",
+      "excerptEn": "If you believe life is fascinating, / everything starts moving toward you— / simply trusting, / stepping forward",
+      "summaryJa": "全65曲の最新地点を飾る、力強く開かれた前進の歌。「つまらない」「動けない」と決めつけて自ら人生を閉ざしたり、我慢を美徳として周囲を敵視する罠を打ち破り、「面白いと信じて歩き出す」清々しい転回で締めくくる。",
+      "summaryEn": "Closes the 65-song chronology on a punchy, forward-moving note. Contrasts the self-sabotage of deciding life is boring, handing away responsibility, or fetishizing endurance as virtue against a disarmingly bright shift: believe life is interesting, and the world begins moving toward you.",
+      "originalRaw": "つまらないと決めつけて\n自らの人生\n閉ざしだす\n面白いと信じれば\n全てがあなたへ\n動き出していく\n\n困らないと思い込み\n自らの人生\n明け渡す\n苦しがるフリをしては\n全ての責任\n当てつけて困る\n\nただ信じて\nただ生きてゆく\nただ信じて\n歩き出してゆく\n\n動けないと決めつけて\n自らの人生\n固めだす\n面白いと思い込む\n全てを敵へと\n決めつけて生きる\n\n困る自分決めつけて\n自らの人生\n縛り付け\n我慢こそが美徳だと\n全てを敵へと\n当てつけて生きる\n\nただ信じて\nただ生きてゆく\nただ信じて\n歩き出してゆく",
+      "stanzas": [
+        {
+          "ja": "つまらないと決めつけて\n自らの人生\n閉ざしだす\n面白いと信じれば\n全てがあなたへ\n動き出していく",
+          "en": "Deciding beforehand that it's all boring,\nyou start shutting the doors\non your own life;\nbut if you believe it's fascinating,\neverything begins moving\ntoward you."
+        },
+        {
+          "ja": "困らないと思い込み\n自らの人生\n明け渡す\n苦しがるフリをしては\n全ての責任\n当てつけて困る",
+          "en": "Convinced you'll never run into trouble,\nyou hand away the reins\nof your own life;\npretending to be in agony,\nblaming everyone else for every consequence\nand getting stuck."
+        },
+        {
+          "ja": "ただ信じて\nただ生きてゆく\nただ信じて\n歩き出してゆく",
+          "en": "Simply believing,\nsimply living on;\nsimply believing,\nstepping out onto the road."
+        },
+        {
+          "ja": "動けないと決めつけて\n自らの人生\n固めだす\n面白いと思い込む\n全てを敵へと\n決めつけて生きる",
+          "en": "Deciding beforehand that you cannot move,\nyou harden your own life\ninto stone;\nliving while branding everyone\nwho dares to believe life is fun\nas your enemy."
+        },
+        {
+          "ja": "困る自分決めつけて\n自らの人生\n縛り付け\n我慢こそが美徳だと\n全てを敵へと\n当てつけて生きる",
+          "en": "Locking yourself into the role of the troubled victim,\nbinding your own life\nin chains;\npreaching that sheer endurance is a virtue,\nlashing out at everything as an enemy."
+        },
+        {
+          "ja": "ただ信じて\nただ生きてゆく\nただ信じて\n歩き出してゆく",
+          "en": "Simply believing,\nsimply living on;\nsimply believing,\nstepping out onto the road."
+        }
+      ]
+    }
+  ]
+}
